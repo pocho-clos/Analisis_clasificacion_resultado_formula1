@@ -1,0 +1,30 @@
+circuitId,circuitRef,location,TipoCircuitoId
+1,albert_park,Melbourne,1
+3,bahrain,Sakhir,1
+4,catalunya,Montmeló,1
+5,istanbul,Istanbul,1
+6,monaco,Monte-Carlo,2
+7,villeneuve,Montreal,1
+9,silverstone,Silverstone,1
+11,hungaroring,Budapest,1
+13,spa,Spa,1
+14,monza,Monza,1
+15,marina_bay,Marina Bay,2
+17,shanghai,Shanghai,1
+18,interlagos,São Paulo,1
+21,imola,Imola,1
+22,suzuka,Suzuka,1
+80,vegas,Las Vegas,2
+24,yas_marina,Abu Dhabi,2
+32,rodriguez,Mexico City,1
+34,ricard,Le Castellet,1
+39,zandvoort,Zandvoort,1
+44,las_vegas,Nevada,2
+69,americas,Austin,1
+70,red_bull_ring,Spielberg,1
+71,sochi,Sochi,2
+73,baku,Baku,2
+75,portimao,Portimão,1
+77,jeddah,Jeddah,2
+78,losail,Al Daayen,1
+79,miami,Miami,2

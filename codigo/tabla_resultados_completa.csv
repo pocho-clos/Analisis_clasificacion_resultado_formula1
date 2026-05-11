@@ -1,0 +1,2115 @@
+year,location,raceId,driverRef,code,grid,position,Zona_largada_num,Zona_llegada_num,Zona_largada,Zona_llegada
+2021,Al Daayen,1051,hamilton,HAM,1,1,1,1,lar.Alta,lle.Alta
+2021,Al Daayen,1051,max_verstappen,VER,7,2,2,1,lar.Media_alta,lle.Alta
+2021,Al Daayen,1051,alonso,ALO,3,3,1,1,lar.Alta,lle.Alta
+2021,Al Daayen,1051,perez,PER,11,4,3,1,lar.Media_baja,lle.Alta
+2021,Al Daayen,1051,ocon,OCO,9,5,2,1,lar.Media_alta,lle.Alta
+2021,Al Daayen,1051,stroll,STR,12,6,3,2,lar.Media_baja,lle.Media_alta
+2021,Al Daayen,1051,sainz,SAI,5,7,1,2,lar.Alta,lle.Media_alta
+2021,Al Daayen,1051,leclerc,LEC,13,8,3,2,lar.Media_baja,lle.Media_alta
+2021,Al Daayen,1051,norris,NOR,4,9,1,2,lar.Alta,lle.Media_alta
+2021,Al Daayen,1051,vettel,VET,10,10,2,2,lar.Media_alta,lle.Media_alta
+2021,Al Daayen,1051,gasly,GAS,2,11,1,3,lar.Alta,lle.Media_baja
+2021,Al Daayen,1051,ricciardo,RIC,14,12,3,3,lar.Media_baja,lle.Media_baja
+2021,Al Daayen,1051,tsunoda,TSU,8,13,2,3,lar.Media_alta,lle.Media_baja
+2021,Al Daayen,1051,mick_schumacher,MSC,19,16,4,4,lar.Baja,lle.Baja
+2021,Al Daayen,1051,russell,RUS,15,17,3,4,lar.Media_baja,lle.Baja
+2021,Al Daayen,1051,latifi,LAT,17,0,4,,lar.Baja,
+2021,Al Daayen,1051,bottas,BOT,6,0,2,,lar.Media_alta,
+2021,Sakhir,1052,hamilton,HAM,2,1,1,1,lar.Alta,lle.Alta
+2021,Sakhir,1052,max_verstappen,VER,1,2,1,1,lar.Alta,lle.Alta
+2021,Sakhir,1052,bottas,BOT,3,3,1,1,lar.Alta,lle.Alta
+2021,Sakhir,1052,norris,NOR,7,4,2,1,lar.Media_alta,lle.Alta
+2021,Sakhir,1052,perez,PER,11,5,3,1,lar.Media_baja,lle.Alta
+2021,Sakhir,1052,leclerc,LEC,4,6,1,2,lar.Alta,lle.Media_alta
+2021,Sakhir,1052,ricciardo,RIC,6,7,2,2,lar.Media_alta,lle.Media_alta
+2021,Sakhir,1052,sainz,SAI,8,8,2,2,lar.Media_alta,lle.Media_alta
+2021,Sakhir,1052,tsunoda,TSU,13,9,3,2,lar.Media_baja,lle.Media_alta
+2021,Sakhir,1052,stroll,STR,10,10,2,2,lar.Media_alta,lle.Media_alta
+2021,Sakhir,1052,ocon,OCO,16,13,4,3,lar.Baja,lle.Media_baja
+2021,Sakhir,1052,russell,RUS,15,14,3,3,lar.Media_baja,lle.Media_baja
+2021,Sakhir,1052,vettel,VET,20,15,4,3,lar.Baja,lle.Media_baja
+2021,Sakhir,1052,mick_schumacher,MSC,18,16,4,4,lar.Baja,lle.Baja
+2021,Sakhir,1052,gasly,GAS,5,17,1,4,lar.Alta,lle.Baja
+2021,Sakhir,1052,latifi,LAT,17,18,4,4,lar.Baja,lle.Baja
+2021,Sakhir,1052,alonso,ALO,9,0,2,,lar.Media_alta,
+2021,Imola,1053,max_verstappen,VER,3,1,1,1,lar.Alta,lle.Alta
+2021,Imola,1053,hamilton,HAM,1,2,1,1,lar.Alta,lle.Alta
+2021,Imola,1053,norris,NOR,7,3,2,1,lar.Media_alta,lle.Alta
+2021,Imola,1053,leclerc,LEC,4,4,1,1,lar.Alta,lle.Alta
+2021,Imola,1053,sainz,SAI,11,5,3,1,lar.Media_baja,lle.Alta
+2021,Imola,1053,ricciardo,RIC,6,6,2,2,lar.Media_alta,lle.Media_alta
+2021,Imola,1053,gasly,GAS,5,7,1,2,lar.Alta,lle.Media_alta
+2021,Imola,1053,stroll,STR,10,8,2,2,lar.Media_alta,lle.Media_alta
+2021,Imola,1053,ocon,OCO,9,9,2,2,lar.Media_alta,lle.Media_alta
+2021,Imola,1053,alonso,ALO,15,10,3,2,lar.Media_baja,lle.Media_alta
+2021,Imola,1053,perez,PER,2,11,1,3,lar.Alta,lle.Media_baja
+2021,Imola,1053,tsunoda,TSU,20,12,4,3,lar.Baja,lle.Media_baja
+2021,Imola,1053,vettel,VET,13,15,3,3,lar.Media_baja,lle.Media_baja
+2021,Imola,1053,mick_schumacher,MSC,18,16,4,4,lar.Baja,lle.Baja
+2021,Imola,1053,bottas,BOT,8,0,2,,lar.Media_alta,
+2021,Imola,1053,russell,RUS,12,0,3,,lar.Media_baja,
+2021,Imola,1053,latifi,LAT,14,0,3,,lar.Media_baja,
+2021,Portimão,1054,hamilton,HAM,2,1,1,1,lar.Alta,lle.Alta
+2021,Portimão,1054,max_verstappen,VER,3,2,1,1,lar.Alta,lle.Alta
+2021,Portimão,1054,bottas,BOT,1,3,1,1,lar.Alta,lle.Alta
+2021,Portimão,1054,perez,PER,4,4,1,1,lar.Alta,lle.Alta
+2021,Portimão,1054,norris,NOR,7,5,2,1,lar.Media_alta,lle.Alta
+2021,Portimão,1054,leclerc,LEC,8,6,2,2,lar.Media_alta,lle.Media_alta
+2021,Portimão,1054,ocon,OCO,6,7,2,2,lar.Media_alta,lle.Media_alta
+2021,Portimão,1054,alonso,ALO,13,8,3,2,lar.Media_baja,lle.Media_alta
+2021,Portimão,1054,ricciardo,RIC,16,9,4,2,lar.Baja,lle.Media_alta
+2021,Portimão,1054,gasly,GAS,9,10,2,2,lar.Media_alta,lle.Media_alta
+2021,Portimão,1054,sainz,SAI,5,11,1,3,lar.Alta,lle.Media_baja
+2021,Portimão,1054,vettel,VET,10,13,2,3,lar.Media_alta,lle.Media_baja
+2021,Portimão,1054,stroll,STR,17,14,4,3,lar.Baja,lle.Media_baja
+2021,Portimão,1054,tsunoda,TSU,14,15,3,3,lar.Media_baja,lle.Media_baja
+2021,Portimão,1054,russell,RUS,11,16,3,4,lar.Media_baja,lle.Baja
+2021,Portimão,1054,mick_schumacher,MSC,19,17,4,4,lar.Baja,lle.Baja
+2021,Portimão,1054,latifi,LAT,18,18,4,4,lar.Baja,lle.Baja
+2021,Montmeló,1055,hamilton,HAM,1,1,1,1,lar.Alta,lle.Alta
+2021,Montmeló,1055,max_verstappen,VER,2,2,1,1,lar.Alta,lle.Alta
+2021,Montmeló,1055,bottas,BOT,3,3,1,1,lar.Alta,lle.Alta
+2021,Montmeló,1055,leclerc,LEC,4,4,1,1,lar.Alta,lle.Alta
+2021,Montmeló,1055,perez,PER,8,5,2,1,lar.Media_alta,lle.Alta
+2021,Montmeló,1055,ricciardo,RIC,7,6,2,2,lar.Media_alta,lle.Media_alta
+2021,Montmeló,1055,sainz,SAI,6,7,2,2,lar.Media_alta,lle.Media_alta
+2021,Montmeló,1055,norris,NOR,9,8,2,2,lar.Media_alta,lle.Media_alta
+2021,Montmeló,1055,ocon,OCO,5,9,1,2,lar.Alta,lle.Media_alta
+2021,Montmeló,1055,gasly,GAS,12,10,3,2,lar.Media_baja,lle.Media_alta
+2021,Montmeló,1055,stroll,STR,11,11,3,3,lar.Media_baja,lle.Media_baja
+2021,Montmeló,1055,vettel,VET,13,13,3,3,lar.Media_baja,lle.Media_baja
+2021,Montmeló,1055,russell,RUS,15,14,3,3,lar.Media_baja,lle.Media_baja
+2021,Montmeló,1055,latifi,LAT,19,16,4,4,lar.Baja,lle.Baja
+2021,Montmeló,1055,alonso,ALO,10,17,2,4,lar.Media_alta,lle.Baja
+2021,Montmeló,1055,mick_schumacher,MSC,18,18,4,4,lar.Baja,lle.Baja
+2021,Montmeló,1055,tsunoda,TSU,16,0,4,,lar.Baja,
+2021,Monte-Carlo,1056,sainz,SAI,4,2,1,1,lar.Alta,lle.Alta
+2021,Monte-Carlo,1056,max_verstappen,VER,2,1,1,1,lar.Alta,lle.Alta
+2021,Monte-Carlo,1056,norris,NOR,5,3,1,1,lar.Alta,lle.Alta
+2021,Monte-Carlo,1056,perez,PER,9,4,2,1,lar.Media_alta,lle.Alta
+2021,Monte-Carlo,1056,vettel,VET,8,5,2,1,lar.Media_alta,lle.Alta
+2021,Monte-Carlo,1056,gasly,GAS,6,6,2,2,lar.Media_alta,lle.Media_alta
+2021,Monte-Carlo,1056,hamilton,HAM,7,7,2,2,lar.Media_alta,lle.Media_alta
+2021,Monte-Carlo,1056,stroll,STR,13,8,3,2,lar.Media_baja,lle.Media_alta
+2021,Monte-Carlo,1056,ocon,OCO,11,9,3,2,lar.Media_baja,lle.Media_alta
+2021,Monte-Carlo,1056,ricciardo,RIC,12,12,3,3,lar.Media_baja,lle.Media_baja
+2021,Monte-Carlo,1056,alonso,ALO,17,13,4,3,lar.Baja,lle.Media_baja
+2021,Monte-Carlo,1056,russell,RUS,15,14,3,3,lar.Media_baja,lle.Media_baja
+2021,Monte-Carlo,1056,latifi,LAT,18,15,4,3,lar.Baja,lle.Media_baja
+2021,Monte-Carlo,1056,tsunoda,TSU,16,16,4,4,lar.Baja,lle.Baja
+2021,Monte-Carlo,1056,mick_schumacher,MSC,20,18,4,4,lar.Baja,lle.Baja
+2021,Monte-Carlo,1056,bottas,BOT,3,0,1,,lar.Alta,
+2021,Monte-Carlo,1056,leclerc,LEC,1,0,1,,lar.Alta,
+2021,Baku,1057,perez,PER,6,1,2,1,lar.Media_alta,lle.Alta
+2021,Baku,1057,vettel,VET,11,2,3,1,lar.Media_baja,lle.Alta
+2021,Baku,1057,gasly,GAS,4,3,1,1,lar.Alta,lle.Alta
+2021,Baku,1057,leclerc,LEC,1,4,1,1,lar.Alta,lle.Alta
+2021,Baku,1057,norris,NOR,9,5,2,1,lar.Media_alta,lle.Alta
+2021,Baku,1057,alonso,ALO,8,6,2,2,lar.Media_alta,lle.Media_alta
+2021,Baku,1057,tsunoda,TSU,7,7,2,2,lar.Media_alta,lle.Media_alta
+2021,Baku,1057,sainz,SAI,5,8,1,2,lar.Alta,lle.Media_alta
+2021,Baku,1057,ricciardo,RIC,13,9,3,2,lar.Media_baja,lle.Media_alta
+2021,Baku,1057,bottas,BOT,10,12,2,3,lar.Media_alta,lle.Media_baja
+2021,Baku,1057,mick_schumacher,MSC,17,13,4,3,lar.Baja,lle.Media_baja
+2021,Baku,1057,hamilton,HAM,2,15,1,3,lar.Alta,lle.Media_baja
+2021,Baku,1057,latifi,LAT,16,16,4,4,lar.Baja,lle.Baja
+2021,Baku,1057,russell,RUS,15,0,3,,lar.Media_baja,
+2021,Baku,1057,max_verstappen,VER,3,0,1,,lar.Alta,
+2021,Baku,1057,stroll,STR,19,0,4,,lar.Baja,
+2021,Baku,1057,ocon,OCO,12,0,3,,lar.Media_baja,
+2021,Spielberg,1058,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2021,Spielberg,1058,hamilton,HAM,2,2,1,1,lar.Alta,lle.Alta
+2021,Spielberg,1058,bottas,BOT,5,3,1,1,lar.Alta,lle.Alta
+2021,Spielberg,1058,perez,PER,4,4,1,1,lar.Alta,lle.Alta
+2021,Spielberg,1058,norris,NOR,3,5,1,1,lar.Alta,lle.Alta
+2021,Spielberg,1058,sainz,SAI,12,6,3,2,lar.Media_baja,lle.Media_alta
+2021,Spielberg,1058,leclerc,LEC,7,7,2,2,lar.Media_alta,lle.Media_alta
+2021,Spielberg,1058,stroll,STR,9,8,2,2,lar.Media_alta,lle.Media_alta
+2021,Spielberg,1058,alonso,ALO,8,9,2,2,lar.Media_alta,lle.Media_alta
+2021,Spielberg,1058,tsunoda,TSU,11,10,3,2,lar.Media_baja,lle.Media_alta
+2021,Spielberg,1058,vettel,VET,14,12,3,3,lar.Media_baja,lle.Media_baja
+2021,Spielberg,1058,ricciardo,RIC,13,13,3,3,lar.Media_baja,lle.Media_baja
+2021,Spielberg,1058,ocon,OCO,17,14,4,3,lar.Baja,lle.Media_baja
+2021,Spielberg,1058,mick_schumacher,MSC,19,16,4,4,lar.Baja,lle.Baja
+2021,Spielberg,1058,latifi,LAT,16,17,4,4,lar.Baja,lle.Baja
+2021,Spielberg,1058,russell,RUS,10,0,2,,lar.Media_alta,
+2021,Spielberg,1058,gasly,GAS,6,0,2,,lar.Media_alta,
+2021,Le Castellet,1059,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2021,Le Castellet,1059,hamilton,HAM,2,2,1,1,lar.Alta,lle.Alta
+2021,Le Castellet,1059,perez,PER,4,3,1,1,lar.Alta,lle.Alta
+2021,Le Castellet,1059,bottas,BOT,3,4,1,1,lar.Alta,lle.Alta
+2021,Le Castellet,1059,norris,NOR,8,5,2,1,lar.Media_alta,lle.Alta
+2021,Le Castellet,1059,ricciardo,RIC,10,6,2,2,lar.Media_alta,lle.Media_alta
+2021,Le Castellet,1059,gasly,GAS,6,7,2,2,lar.Media_alta,lle.Media_alta
+2021,Le Castellet,1059,alonso,ALO,9,8,2,2,lar.Media_alta,lle.Media_alta
+2021,Le Castellet,1059,vettel,VET,12,9,3,2,lar.Media_baja,lle.Media_alta
+2021,Le Castellet,1059,stroll,STR,19,10,4,2,lar.Baja,lle.Media_alta
+2021,Le Castellet,1059,sainz,SAI,5,11,1,3,lar.Alta,lle.Media_baja
+2021,Le Castellet,1059,russell,RUS,14,12,3,3,lar.Media_baja,lle.Media_baja
+2021,Le Castellet,1059,tsunoda,TSU,21,13,,3,,lle.Media_baja
+2021,Le Castellet,1059,ocon,OCO,11,14,3,3,lar.Media_baja,lle.Media_baja
+2021,Le Castellet,1059,leclerc,LEC,7,16,2,4,lar.Media_alta,lle.Baja
+2021,Le Castellet,1059,latifi,LAT,16,18,4,4,lar.Baja,lle.Baja
+2021,Le Castellet,1059,mick_schumacher,MSC,15,19,3,4,lar.Media_baja,lle.Baja
+2021,Spielberg,1060,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2021,Spielberg,1060,bottas,BOT,5,2,1,1,lar.Alta,lle.Alta
+2021,Spielberg,1060,norris,NOR,2,3,1,1,lar.Alta,lle.Alta
+2021,Spielberg,1060,hamilton,HAM,4,4,1,1,lar.Alta,lle.Alta
+2021,Spielberg,1060,sainz,SAI,10,5,2,1,lar.Media_alta,lle.Alta
+2021,Spielberg,1060,perez,PER,3,6,1,2,lar.Alta,lle.Media_alta
+2021,Spielberg,1060,ricciardo,RIC,13,7,3,2,lar.Media_baja,lle.Media_alta
+2021,Spielberg,1060,leclerc,LEC,12,8,3,2,lar.Media_baja,lle.Media_alta
+2021,Spielberg,1060,gasly,GAS,6,9,2,2,lar.Media_alta,lle.Media_alta
+2021,Spielberg,1060,alonso,ALO,14,10,3,2,lar.Media_baja,lle.Media_alta
+2021,Spielberg,1060,russell,RUS,8,11,2,3,lar.Media_alta,lle.Media_baja
+2021,Spielberg,1060,tsunoda,TSU,7,12,2,3,lar.Media_alta,lle.Media_baja
+2021,Spielberg,1060,stroll,STR,9,13,2,3,lar.Media_alta,lle.Media_baja
+2021,Spielberg,1060,latifi,LAT,18,16,4,4,lar.Baja,lle.Baja
+2021,Spielberg,1060,vettel,VET,11,17,3,4,lar.Media_baja,lle.Baja
+2021,Spielberg,1060,mick_schumacher,MSC,19,18,4,4,lar.Baja,lle.Baja
+2021,Spielberg,1060,ocon,OCO,17,0,4,,lar.Baja,
+2021,Silverstone,1061,hamilton,HAM,2,1,1,1,lar.Alta,lle.Alta
+2021,Silverstone,1061,leclerc,LEC,4,2,1,1,lar.Alta,lle.Alta
+2021,Silverstone,1061,bottas,BOT,3,3,1,1,lar.Alta,lle.Alta
+2021,Silverstone,1061,norris,NOR,5,4,1,1,lar.Alta,lle.Alta
+2021,Silverstone,1061,ricciardo,RIC,6,5,2,1,lar.Media_alta,lle.Alta
+2021,Silverstone,1061,sainz,SAI,10,6,2,2,lar.Media_alta,lle.Media_alta
+2021,Silverstone,1061,alonso,ALO,7,7,2,2,lar.Media_alta,lle.Media_alta
+2021,Silverstone,1061,stroll,STR,14,8,3,2,lar.Media_baja,lle.Media_alta
+2021,Silverstone,1061,ocon,OCO,9,9,2,2,lar.Media_alta,lle.Media_alta
+2021,Silverstone,1061,tsunoda,TSU,16,10,4,2,lar.Baja,lle.Media_alta
+2021,Silverstone,1061,gasly,GAS,11,11,3,3,lar.Media_baja,lle.Media_baja
+2021,Silverstone,1061,russell,RUS,12,12,3,3,lar.Media_baja,lle.Media_baja
+2021,Silverstone,1061,latifi,LAT,17,14,4,3,lar.Baja,lle.Media_baja
+2021,Silverstone,1061,perez,PER,21,16,,4,,lle.Baja
+2021,Silverstone,1061,mick_schumacher,MSC,18,18,4,4,lar.Baja,lle.Baja
+2021,Silverstone,1061,vettel,VET,8,0,2,,lar.Media_alta,
+2021,Silverstone,1061,max_verstappen,VER,1,0,1,,lar.Alta,
+2021,Budapest,1062,ocon,OCO,8,1,2,1,lar.Media_alta,lle.Alta
+2021,Budapest,1062,hamilton,HAM,1,2,1,1,lar.Alta,lle.Alta
+2021,Budapest,1062,sainz,SAI,15,3,3,1,lar.Media_baja,lle.Alta
+2021,Budapest,1062,alonso,ALO,9,4,2,1,lar.Media_alta,lle.Alta
+2021,Budapest,1062,gasly,GAS,5,5,1,1,lar.Alta,lle.Alta
+2021,Budapest,1062,tsunoda,TSU,16,6,4,2,lar.Baja,lle.Media_alta
+2021,Budapest,1062,latifi,LAT,18,7,4,2,lar.Baja,lle.Media_alta
+2021,Budapest,1062,russell,RUS,17,8,4,2,lar.Baja,lle.Media_alta
+2021,Budapest,1062,max_verstappen,VER,3,9,1,2,lar.Alta,lle.Media_alta
+2021,Budapest,1062,ricciardo,RIC,11,11,3,3,lar.Media_baja,lle.Media_baja
+2021,Budapest,1062,mick_schumacher,MSC,20,12,4,3,lar.Baja,lle.Media_baja
+2021,Budapest,1062,norris,NOR,6,0,2,,lar.Media_alta,
+2021,Budapest,1062,bottas,BOT,2,0,1,,lar.Alta,
+2021,Budapest,1062,perez,PER,4,0,1,,lar.Alta,
+2021,Budapest,1062,leclerc,LEC,7,0,2,,lar.Media_alta,
+2021,Budapest,1062,stroll,STR,12,0,3,,lar.Media_baja,
+2021,Budapest,1062,vettel,VET,10,0,2,,lar.Media_alta,
+2021,Spa,1063,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2021,Spa,1063,russell,RUS,2,2,1,1,lar.Alta,lle.Alta
+2021,Spa,1063,hamilton,HAM,3,3,1,1,lar.Alta,lle.Alta
+2021,Spa,1063,ricciardo,RIC,4,4,1,1,lar.Alta,lle.Alta
+2021,Spa,1063,vettel,VET,5,5,1,1,lar.Alta,lle.Alta
+2021,Spa,1063,gasly,GAS,6,6,2,2,lar.Media_alta,lle.Media_alta
+2021,Spa,1063,ocon,OCO,8,7,2,2,lar.Media_alta,lle.Media_alta
+2021,Spa,1063,leclerc,LEC,9,8,2,2,lar.Media_alta,lle.Media_alta
+2021,Spa,1063,latifi,LAT,10,9,2,2,lar.Media_alta,lle.Media_alta
+2021,Spa,1063,sainz,SAI,11,10,3,2,lar.Media_baja,lle.Media_alta
+2021,Spa,1063,alonso,ALO,12,11,3,3,lar.Media_baja,lle.Media_baja
+2021,Spa,1063,bottas,BOT,13,12,3,3,lar.Media_baja,lle.Media_baja
+2021,Spa,1063,norris,NOR,15,14,3,3,lar.Media_baja,lle.Media_baja
+2021,Spa,1063,tsunoda,TSU,16,15,4,3,lar.Baja,lle.Media_baja
+2021,Spa,1063,mick_schumacher,MSC,17,16,4,4,lar.Baja,lle.Baja
+2021,Spa,1063,perez,PER,7,19,2,4,lar.Media_alta,lle.Baja
+2021,Spa,1063,stroll,STR,19,20,4,4,lar.Baja,lle.Baja
+2021,Zandvoort,1064,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2021,Zandvoort,1064,hamilton,HAM,2,2,1,1,lar.Alta,lle.Alta
+2021,Zandvoort,1064,bottas,BOT,3,3,1,1,lar.Alta,lle.Alta
+2021,Zandvoort,1064,gasly,GAS,4,4,1,1,lar.Alta,lle.Alta
+2021,Zandvoort,1064,leclerc,LEC,5,5,1,1,lar.Alta,lle.Alta
+2021,Zandvoort,1064,alonso,ALO,9,6,2,2,lar.Media_alta,lle.Media_alta
+2021,Zandvoort,1064,sainz,SAI,6,7,2,2,lar.Media_alta,lle.Media_alta
+2021,Zandvoort,1064,perez,PER,21,8,,2,,lle.Media_alta
+2021,Zandvoort,1064,ocon,OCO,8,9,2,2,lar.Media_alta,lle.Media_alta
+2021,Zandvoort,1064,norris,NOR,13,10,3,2,lar.Media_baja,lle.Media_alta
+2021,Zandvoort,1064,ricciardo,RIC,10,11,2,3,lar.Media_alta,lle.Media_baja
+2021,Zandvoort,1064,stroll,STR,12,12,3,3,lar.Media_baja,lle.Media_baja
+2021,Zandvoort,1064,vettel,VET,15,13,3,3,lar.Media_baja,lle.Media_baja
+2021,Zandvoort,1064,kubica,KUB,16,15,4,3,lar.Baja,lle.Media_baja
+2021,Zandvoort,1064,latifi,LAT,21,16,,4,,lle.Baja
+2021,Zandvoort,1064,russell,RUS,11,17,3,4,lar.Media_baja,lle.Baja
+2021,Zandvoort,1064,mick_schumacher,MSC,17,18,4,4,lar.Baja,lle.Baja
+2021,Zandvoort,1064,tsunoda,TSU,14,0,3,,lar.Media_baja,
+2021,Monza,1065,ricciardo,RIC,2,1,1,1,lar.Alta,lle.Alta
+2021,Monza,1065,norris,NOR,3,2,1,1,lar.Alta,lle.Alta
+2021,Monza,1065,bottas,BOT,19,3,4,1,lar.Baja,lle.Alta
+2021,Monza,1065,leclerc,LEC,5,4,1,1,lar.Alta,lle.Alta
+2021,Monza,1065,perez,PER,8,5,2,1,lar.Media_alta,lle.Alta
+2021,Monza,1065,sainz,SAI,6,6,2,2,lar.Media_alta,lle.Media_alta
+2021,Monza,1065,stroll,STR,9,7,2,2,lar.Media_alta,lle.Media_alta
+2021,Monza,1065,alonso,ALO,10,8,2,2,lar.Media_alta,lle.Media_alta
+2021,Monza,1065,russell,RUS,14,9,3,2,lar.Media_baja,lle.Media_alta
+2021,Monza,1065,ocon,OCO,12,10,3,2,lar.Media_baja,lle.Media_alta
+2021,Monza,1065,latifi,LAT,13,11,3,3,lar.Media_baja,lle.Media_baja
+2021,Monza,1065,vettel,VET,11,12,3,3,lar.Media_baja,lle.Media_baja
+2021,Monza,1065,kubica,KUB,17,14,4,3,lar.Baja,lle.Media_baja
+2021,Monza,1065,mick_schumacher,MSC,18,15,4,3,lar.Baja,lle.Media_baja
+2021,Monza,1065,hamilton,HAM,4,0,1,,lar.Alta,
+2021,Monza,1065,max_verstappen,VER,1,0,1,,lar.Alta,
+2021,Monza,1065,gasly,GAS,21,0,,,,
+2021,Monza,1065,tsunoda,TSU,15,0,3,,lar.Media_baja,
+2021,Sochi,1066,hamilton,HAM,4,1,1,1,lar.Alta,lle.Alta
+2021,Sochi,1066,max_verstappen,VER,20,2,4,1,lar.Baja,lle.Alta
+2021,Sochi,1066,sainz,SAI,2,3,1,1,lar.Alta,lle.Alta
+2021,Sochi,1066,ricciardo,RIC,5,4,1,1,lar.Alta,lle.Alta
+2021,Sochi,1066,bottas,BOT,16,5,4,1,lar.Baja,lle.Alta
+2021,Sochi,1066,alonso,ALO,6,6,2,2,lar.Media_alta,lle.Media_alta
+2021,Sochi,1066,norris,NOR,1,7,1,2,lar.Alta,lle.Media_alta
+2021,Sochi,1066,perez,PER,8,9,2,2,lar.Media_alta,lle.Media_alta
+2021,Sochi,1066,russell,RUS,3,10,1,2,lar.Alta,lle.Media_alta
+2021,Sochi,1066,stroll,STR,7,11,2,3,lar.Media_alta,lle.Media_baja
+2021,Sochi,1066,vettel,VET,10,12,2,3,lar.Media_alta,lle.Media_baja
+2021,Sochi,1066,gasly,GAS,11,13,3,3,lar.Media_baja,lle.Media_baja
+2021,Sochi,1066,ocon,OCO,9,14,2,3,lar.Media_alta,lle.Media_baja
+2021,Sochi,1066,leclerc,LEC,19,15,4,3,lar.Baja,lle.Media_baja
+2021,Sochi,1066,tsunoda,TSU,12,17,3,4,lar.Media_baja,lle.Baja
+2021,Sochi,1066,latifi,LAT,18,19,4,4,lar.Baja,lle.Baja
+2021,Sochi,1066,mick_schumacher,MSC,14,0,3,,lar.Media_baja,
+2021,Istanbul,1067,bottas,BOT,1,1,1,1,lar.Alta,lle.Alta
+2021,Istanbul,1067,max_verstappen,VER,2,2,1,1,lar.Alta,lle.Alta
+2021,Istanbul,1067,perez,PER,6,3,2,1,lar.Media_alta,lle.Alta
+2021,Istanbul,1067,leclerc,LEC,3,4,1,1,lar.Alta,lle.Alta
+2021,Istanbul,1067,hamilton,HAM,11,5,3,1,lar.Media_baja,lle.Alta
+2021,Istanbul,1067,gasly,GAS,4,6,1,2,lar.Alta,lle.Media_alta
+2021,Istanbul,1067,norris,NOR,7,7,2,2,lar.Media_alta,lle.Media_alta
+2021,Istanbul,1067,sainz,SAI,19,8,4,2,lar.Baja,lle.Media_alta
+2021,Istanbul,1067,stroll,STR,8,9,2,2,lar.Media_alta,lle.Media_alta
+2021,Istanbul,1067,ocon,OCO,12,10,3,2,lar.Media_baja,lle.Media_alta
+2021,Istanbul,1067,ricciardo,RIC,20,13,4,3,lar.Baja,lle.Media_baja
+2021,Istanbul,1067,tsunoda,TSU,9,14,2,3,lar.Media_alta,lle.Media_baja
+2021,Istanbul,1067,russell,RUS,13,15,3,3,lar.Media_baja,lle.Media_baja
+2021,Istanbul,1067,alonso,ALO,5,16,1,4,lar.Alta,lle.Baja
+2021,Istanbul,1067,latifi,LAT,15,17,3,4,lar.Media_baja,lle.Baja
+2021,Istanbul,1067,vettel,VET,10,18,2,4,lar.Media_alta,lle.Baja
+2021,Istanbul,1067,mick_schumacher,MSC,14,19,3,4,lar.Media_baja,lle.Baja
+2021,Austin,1069,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2021,Austin,1069,hamilton,HAM,2,2,1,1,lar.Alta,lle.Alta
+2021,Austin,1069,perez,PER,3,3,1,1,lar.Alta,lle.Alta
+2021,Austin,1069,leclerc,LEC,4,4,1,1,lar.Alta,lle.Alta
+2021,Austin,1069,ricciardo,RIC,6,5,2,1,lar.Media_alta,lle.Alta
+2021,Austin,1069,bottas,BOT,9,6,2,2,lar.Media_alta,lle.Media_alta
+2021,Austin,1069,sainz,SAI,5,7,1,2,lar.Alta,lle.Media_alta
+2021,Austin,1069,norris,NOR,7,8,2,2,lar.Media_alta,lle.Media_alta
+2021,Austin,1069,tsunoda,TSU,10,9,2,2,lar.Media_alta,lle.Media_alta
+2021,Austin,1069,vettel,VET,18,10,4,2,lar.Baja,lle.Media_alta
+2021,Austin,1069,stroll,STR,13,12,3,3,lar.Media_baja,lle.Media_baja
+2021,Austin,1069,russell,RUS,20,14,4,3,lar.Baja,lle.Media_baja
+2021,Austin,1069,latifi,LAT,14,15,3,3,lar.Media_baja,lle.Media_baja
+2021,Austin,1069,mick_schumacher,MSC,16,16,4,4,lar.Baja,lle.Baja
+2021,Austin,1069,alonso,ALO,19,0,4,,lar.Baja,
+2021,Austin,1069,ocon,OCO,11,0,3,,lar.Media_baja,
+2021,Austin,1069,gasly,GAS,8,0,2,,lar.Media_alta,
+2021,Mexico City,1070,max_verstappen,VER,3,1,1,1,lar.Alta,lle.Alta
+2021,Mexico City,1070,hamilton,HAM,2,2,1,1,lar.Alta,lle.Alta
+2021,Mexico City,1070,perez,PER,4,3,1,1,lar.Alta,lle.Alta
+2021,Mexico City,1070,gasly,GAS,5,4,1,1,lar.Alta,lle.Alta
+2021,Mexico City,1070,leclerc,LEC,8,5,2,1,lar.Media_alta,lle.Alta
+2021,Mexico City,1070,sainz,SAI,6,6,2,2,lar.Media_alta,lle.Media_alta
+2021,Mexico City,1070,vettel,VET,9,7,2,2,lar.Media_alta,lle.Media_alta
+2021,Mexico City,1070,alonso,ALO,12,9,3,2,lar.Media_baja,lle.Media_alta
+2021,Mexico City,1070,norris,NOR,18,10,4,2,lar.Baja,lle.Media_alta
+2021,Mexico City,1070,ricciardo,RIC,7,12,2,3,lar.Media_alta,lle.Media_baja
+2021,Mexico City,1070,ocon,OCO,19,13,4,3,lar.Baja,lle.Media_baja
+2021,Mexico City,1070,stroll,STR,20,14,4,3,lar.Baja,lle.Media_baja
+2021,Mexico City,1070,bottas,BOT,1,15,1,3,lar.Alta,lle.Media_baja
+2021,Mexico City,1070,russell,RUS,16,16,4,4,lar.Baja,lle.Baja
+2021,Mexico City,1070,latifi,LAT,13,17,3,4,lar.Media_baja,lle.Baja
+2021,Mexico City,1070,mick_schumacher,MSC,14,0,3,,lar.Media_baja,
+2021,Mexico City,1070,tsunoda,TSU,17,0,4,,lar.Baja,
+2021,São Paulo,1071,hamilton,HAM,10,1,2,1,lar.Media_alta,lle.Alta
+2021,São Paulo,1071,max_verstappen,VER,2,2,1,1,lar.Alta,lle.Alta
+2021,São Paulo,1071,bottas,BOT,1,3,1,1,lar.Alta,lle.Alta
+2021,São Paulo,1071,perez,PER,4,4,1,1,lar.Alta,lle.Alta
+2021,São Paulo,1071,leclerc,LEC,6,5,2,1,lar.Media_alta,lle.Alta
+2021,São Paulo,1071,sainz,SAI,3,6,1,2,lar.Alta,lle.Media_alta
+2021,São Paulo,1071,gasly,GAS,7,7,2,2,lar.Media_alta,lle.Media_alta
+2021,São Paulo,1071,ocon,OCO,8,8,2,2,lar.Media_alta,lle.Media_alta
+2021,São Paulo,1071,alonso,ALO,12,9,3,2,lar.Media_baja,lle.Media_alta
+2021,São Paulo,1071,norris,NOR,5,10,1,2,lar.Alta,lle.Media_alta
+2021,São Paulo,1071,vettel,VET,9,11,2,3,lar.Media_alta,lle.Media_baja
+2021,São Paulo,1071,russell,RUS,17,13,4,3,lar.Baja,lle.Media_baja
+2021,São Paulo,1071,tsunoda,TSU,15,15,3,3,lar.Media_baja,lle.Media_baja
+2021,São Paulo,1071,latifi,LAT,16,16,4,4,lar.Baja,lle.Baja
+2021,São Paulo,1071,mick_schumacher,MSC,18,18,4,4,lar.Baja,lle.Baja
+2021,São Paulo,1071,ricciardo,RIC,11,0,3,,lar.Media_baja,
+2021,São Paulo,1071,stroll,STR,14,0,3,,lar.Media_baja,
+2021,Jeddah,1072,hamilton,HAM,1,1,1,1,lar.Alta,lle.Alta
+2021,Jeddah,1072,max_verstappen,VER,3,2,1,1,lar.Alta,lle.Alta
+2021,Jeddah,1072,bottas,BOT,2,3,1,1,lar.Alta,lle.Alta
+2021,Jeddah,1072,ocon,OCO,9,4,2,1,lar.Media_alta,lle.Alta
+2021,Jeddah,1072,ricciardo,RIC,11,5,3,1,lar.Media_baja,lle.Alta
+2021,Jeddah,1072,gasly,GAS,6,6,2,2,lar.Media_alta,lle.Media_alta
+2021,Jeddah,1072,leclerc,LEC,4,7,1,2,lar.Alta,lle.Media_alta
+2021,Jeddah,1072,sainz,SAI,15,8,3,2,lar.Media_baja,lle.Media_alta
+2021,Jeddah,1072,norris,NOR,7,10,2,2,lar.Media_alta,lle.Media_alta
+2021,Jeddah,1072,stroll,STR,18,11,4,3,lar.Baja,lle.Media_baja
+2021,Jeddah,1072,latifi,LAT,16,12,4,3,lar.Baja,lle.Media_baja
+2021,Jeddah,1072,alonso,ALO,13,13,3,3,lar.Media_baja,lle.Media_baja
+2021,Jeddah,1072,tsunoda,TSU,8,14,2,3,lar.Media_alta,lle.Media_baja
+2021,Jeddah,1072,vettel,VET,17,0,4,,lar.Baja,
+2021,Jeddah,1072,perez,PER,5,0,1,,lar.Alta,
+2021,Jeddah,1072,russell,RUS,14,0,3,,lar.Media_baja,
+2021,Jeddah,1072,mick_schumacher,MSC,19,0,4,,lar.Baja,
+2021,Abu Dhabi,1073,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2021,Abu Dhabi,1073,hamilton,HAM,2,2,1,1,lar.Alta,lle.Alta
+2021,Abu Dhabi,1073,sainz,SAI,5,3,1,1,lar.Alta,lle.Alta
+2021,Abu Dhabi,1073,tsunoda,TSU,8,4,2,1,lar.Media_alta,lle.Alta
+2021,Abu Dhabi,1073,gasly,GAS,12,5,3,1,lar.Media_baja,lle.Alta
+2021,Abu Dhabi,1073,bottas,BOT,6,6,2,2,lar.Media_alta,lle.Media_alta
+2021,Abu Dhabi,1073,norris,NOR,3,7,1,2,lar.Alta,lle.Media_alta
+2021,Abu Dhabi,1073,alonso,ALO,11,8,3,2,lar.Media_baja,lle.Media_alta
+2021,Abu Dhabi,1073,ocon,OCO,9,9,2,2,lar.Media_alta,lle.Media_alta
+2021,Abu Dhabi,1073,leclerc,LEC,7,10,2,2,lar.Media_alta,lle.Media_alta
+2021,Abu Dhabi,1073,vettel,VET,15,11,3,3,lar.Media_baja,lle.Media_baja
+2021,Abu Dhabi,1073,ricciardo,RIC,10,12,2,3,lar.Media_alta,lle.Media_baja
+2021,Abu Dhabi,1073,stroll,STR,13,13,3,3,lar.Media_baja,lle.Media_baja
+2021,Abu Dhabi,1073,mick_schumacher,MSC,19,14,4,3,lar.Baja,lle.Media_baja
+2021,Abu Dhabi,1073,perez,PER,4,15,1,3,lar.Alta,lle.Media_baja
+2021,Abu Dhabi,1073,latifi,LAT,16,0,4,,lar.Baja,
+2021,Abu Dhabi,1073,russell,RUS,17,0,4,,lar.Baja,
+2022,Sakhir,1074,leclerc,LEC,1,1,1,1,lar.Alta,lle.Alta
+2022,Sakhir,1074,sainz,SAI,3,2,1,1,lar.Alta,lle.Alta
+2022,Sakhir,1074,hamilton,HAM,5,3,1,1,lar.Alta,lle.Alta
+2022,Sakhir,1074,russell,RUS,9,4,2,1,lar.Media_alta,lle.Alta
+2022,Sakhir,1074,kevin_magnussen,MAG,7,5,2,1,lar.Media_alta,lle.Alta
+2022,Sakhir,1074,bottas,BOT,6,6,2,2,lar.Media_alta,lle.Media_alta
+2022,Sakhir,1074,ocon,OCO,11,7,3,2,lar.Media_baja,lle.Media_alta
+2022,Sakhir,1074,tsunoda,TSU,16,8,4,2,lar.Baja,lle.Media_alta
+2022,Sakhir,1074,alonso,ALO,8,9,2,2,lar.Media_alta,lle.Media_alta
+2022,Sakhir,1074,zhou,ZHO,15,10,3,2,lar.Media_baja,lle.Media_alta
+2022,Sakhir,1074,mick_schumacher,MSC,12,11,3,3,lar.Media_baja,lle.Media_baja
+2022,Sakhir,1074,stroll,STR,19,12,4,3,lar.Baja,lle.Media_baja
+2022,Sakhir,1074,albon,ALB,14,13,3,3,lar.Media_baja,lle.Media_baja
+2022,Sakhir,1074,ricciardo,RIC,18,14,4,3,lar.Baja,lle.Media_baja
+2022,Sakhir,1074,norris,NOR,13,15,3,3,lar.Media_baja,lle.Media_baja
+2022,Sakhir,1074,latifi,LAT,20,16,4,4,lar.Baja,lle.Baja
+2022,Sakhir,1074,hulkenberg,HUL,17,17,4,4,lar.Baja,lle.Baja
+2022,Sakhir,1074,perez,PER,4,18,1,4,lar.Alta,lle.Baja
+2022,Sakhir,1074,max_verstappen,VER,2,19,1,4,lar.Alta,lle.Baja
+2022,Sakhir,1074,gasly,GAS,10,0,2,,lar.Media_alta,
+2022,Jeddah,1075,max_verstappen,VER,4,1,1,1,lar.Alta,lle.Alta
+2022,Jeddah,1075,leclerc,LEC,2,2,1,1,lar.Alta,lle.Alta
+2022,Jeddah,1075,sainz,SAI,3,3,1,1,lar.Alta,lle.Alta
+2022,Jeddah,1075,perez,PER,1,4,1,1,lar.Alta,lle.Alta
+2022,Jeddah,1075,russell,RUS,6,5,2,1,lar.Media_alta,lle.Alta
+2022,Jeddah,1075,ocon,OCO,5,6,1,2,lar.Alta,lle.Media_alta
+2022,Jeddah,1075,norris,NOR,11,7,3,2,lar.Media_baja,lle.Media_alta
+2022,Jeddah,1075,gasly,GAS,9,8,2,2,lar.Media_alta,lle.Media_alta
+2022,Jeddah,1075,kevin_magnussen,MAG,10,9,2,2,lar.Media_alta,lle.Media_alta
+2022,Jeddah,1075,hamilton,HAM,15,10,3,2,lar.Media_baja,lle.Media_alta
+2022,Jeddah,1075,zhou,ZHO,12,11,3,3,lar.Media_baja,lle.Media_baja
+2022,Jeddah,1075,hulkenberg,HUL,17,12,4,3,lar.Baja,lle.Media_baja
+2022,Jeddah,1075,stroll,STR,13,13,3,3,lar.Media_baja,lle.Media_baja
+2022,Jeddah,1075,albon,ALB,16,14,4,3,lar.Baja,lle.Media_baja
+2022,Jeddah,1075,bottas,BOT,8,0,2,,lar.Media_alta,
+2022,Jeddah,1075,alonso,ALO,7,0,2,,lar.Media_alta,
+2022,Jeddah,1075,ricciardo,RIC,14,0,3,,lar.Media_baja,
+2022,Jeddah,1075,latifi,LAT,18,0,4,,lar.Baja,
+2022,Jeddah,1075,tsunoda,TSU,19,0,4,,lar.Baja,
+2022,Jeddah,1075,mick_schumacher,MSC,0,0,,,,
+2022,Melbourne,1076,leclerc,LEC,1,1,1,1,lar.Alta,lle.Alta
+2022,Melbourne,1076,perez,PER,3,2,1,1,lar.Alta,lle.Alta
+2022,Melbourne,1076,russell,RUS,6,3,2,1,lar.Media_alta,lle.Alta
+2022,Melbourne,1076,hamilton,HAM,5,4,1,1,lar.Alta,lle.Alta
+2022,Melbourne,1076,norris,NOR,4,5,1,1,lar.Alta,lle.Alta
+2022,Melbourne,1076,ricciardo,RIC,7,6,2,2,lar.Media_alta,lle.Media_alta
+2022,Melbourne,1076,ocon,OCO,8,7,2,2,lar.Media_alta,lle.Media_alta
+2022,Melbourne,1076,bottas,BOT,12,8,3,2,lar.Media_baja,lle.Media_alta
+2022,Melbourne,1076,gasly,GAS,11,9,3,2,lar.Media_baja,lle.Media_alta
+2022,Melbourne,1076,albon,ALB,20,10,4,2,lar.Baja,lle.Media_alta
+2022,Melbourne,1076,zhou,ZHO,14,11,3,3,lar.Media_baja,lle.Media_baja
+2022,Melbourne,1076,stroll,STR,19,12,4,3,lar.Baja,lle.Media_baja
+2022,Melbourne,1076,mick_schumacher,MSC,15,13,3,3,lar.Media_baja,lle.Media_baja
+2022,Melbourne,1076,kevin_magnussen,MAG,16,14,4,3,lar.Baja,lle.Media_baja
+2022,Melbourne,1076,tsunoda,TSU,13,15,3,3,lar.Media_baja,lle.Media_baja
+2022,Melbourne,1076,latifi,LAT,18,16,4,4,lar.Baja,lle.Baja
+2022,Melbourne,1076,alonso,ALO,10,17,2,4,lar.Media_alta,lle.Baja
+2022,Melbourne,1076,max_verstappen,VER,2,0,1,,lar.Alta,
+2022,Melbourne,1076,vettel,VET,17,0,4,,lar.Baja,
+2022,Melbourne,1076,sainz,SAI,9,0,2,,lar.Media_alta,
+2022,Imola,1077,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2022,Imola,1077,perez,PER,3,2,1,1,lar.Alta,lle.Alta
+2022,Imola,1077,norris,NOR,5,3,1,1,lar.Alta,lle.Alta
+2022,Imola,1077,russell,RUS,11,4,3,1,lar.Media_baja,lle.Alta
+2022,Imola,1077,bottas,BOT,7,5,2,1,lar.Media_alta,lle.Alta
+2022,Imola,1077,leclerc,LEC,2,6,1,2,lar.Alta,lle.Media_alta
+2022,Imola,1077,tsunoda,TSU,12,7,3,2,lar.Media_baja,lle.Media_alta
+2022,Imola,1077,vettel,VET,13,8,3,2,lar.Media_baja,lle.Media_alta
+2022,Imola,1077,kevin_magnussen,MAG,8,9,2,2,lar.Media_alta,lle.Media_alta
+2022,Imola,1077,stroll,STR,15,10,3,2,lar.Media_baja,lle.Media_alta
+2022,Imola,1077,albon,ALB,18,11,4,3,lar.Baja,lle.Media_baja
+2022,Imola,1077,gasly,GAS,17,12,4,3,lar.Baja,lle.Media_baja
+2022,Imola,1077,hamilton,HAM,14,13,3,3,lar.Media_baja,lle.Media_baja
+2022,Imola,1077,ocon,OCO,16,14,4,3,lar.Baja,lle.Media_baja
+2022,Imola,1077,zhou,ZHO,21,15,,3,,lle.Media_baja
+2022,Imola,1077,latifi,LAT,19,16,4,4,lar.Baja,lle.Baja
+2022,Imola,1077,mick_schumacher,MSC,10,17,2,4,lar.Media_alta,lle.Baja
+2022,Imola,1077,ricciardo,RIC,6,18,2,4,lar.Media_alta,lle.Baja
+2022,Imola,1077,alonso,ALO,9,0,2,,lar.Media_alta,
+2022,Imola,1077,sainz,SAI,4,0,1,,lar.Alta,
+2022,Miami,1078,max_verstappen,VER,3,1,1,1,lar.Alta,lle.Alta
+2022,Miami,1078,leclerc,LEC,1,2,1,1,lar.Alta,lle.Alta
+2022,Miami,1078,sainz,SAI,2,3,1,1,lar.Alta,lle.Alta
+2022,Miami,1078,perez,PER,4,4,1,1,lar.Alta,lle.Alta
+2022,Miami,1078,russell,RUS,12,5,3,1,lar.Media_baja,lle.Alta
+2022,Miami,1078,hamilton,HAM,6,6,2,2,lar.Media_alta,lle.Media_alta
+2022,Miami,1078,bottas,BOT,5,7,1,2,lar.Alta,lle.Media_alta
+2022,Miami,1078,ocon,OCO,20,8,4,2,lar.Baja,lle.Media_alta
+2022,Miami,1078,albon,ALB,18,9,4,2,lar.Baja,lle.Media_alta
+2022,Miami,1078,stroll,STR,10,10,2,2,lar.Media_alta,lle.Media_alta
+2022,Miami,1078,alonso,ALO,11,11,3,3,lar.Media_baja,lle.Media_baja
+2022,Miami,1078,tsunoda,TSU,9,12,2,3,lar.Media_alta,lle.Media_baja
+2022,Miami,1078,ricciardo,RIC,14,13,3,3,lar.Media_baja,lle.Media_baja
+2022,Miami,1078,latifi,LAT,19,14,4,3,lar.Baja,lle.Media_baja
+2022,Miami,1078,mick_schumacher,MSC,15,15,3,3,lar.Media_baja,lle.Media_baja
+2022,Miami,1078,kevin_magnussen,MAG,16,16,4,4,lar.Baja,lle.Baja
+2022,Miami,1078,vettel,VET,13,17,3,4,lar.Media_baja,lle.Baja
+2022,Miami,1078,gasly,GAS,7,0,2,,lar.Media_alta,
+2022,Miami,1078,norris,NOR,8,0,2,,lar.Media_alta,
+2022,Miami,1078,zhou,ZHO,17,0,4,,lar.Baja,
+2022,Montmeló,1079,max_verstappen,VER,2,1,1,1,lar.Alta,lle.Alta
+2022,Montmeló,1079,perez,PER,5,2,1,1,lar.Alta,lle.Alta
+2022,Montmeló,1079,russell,RUS,4,3,1,1,lar.Alta,lle.Alta
+2022,Montmeló,1079,sainz,SAI,3,4,1,1,lar.Alta,lle.Alta
+2022,Montmeló,1079,hamilton,HAM,6,5,2,1,lar.Media_alta,lle.Alta
+2022,Montmeló,1079,bottas,BOT,7,6,2,2,lar.Media_alta,lle.Media_alta
+2022,Montmeló,1079,ocon,OCO,12,7,3,2,lar.Media_baja,lle.Media_alta
+2022,Montmeló,1079,norris,NOR,11,8,3,2,lar.Media_baja,lle.Media_alta
+2022,Montmeló,1079,alonso,ALO,20,9,4,2,lar.Baja,lle.Media_alta
+2022,Montmeló,1079,tsunoda,TSU,13,10,3,2,lar.Media_baja,lle.Media_alta
+2022,Montmeló,1079,vettel,VET,16,11,4,3,lar.Baja,lle.Media_baja
+2022,Montmeló,1079,ricciardo,RIC,9,12,2,3,lar.Media_alta,lle.Media_baja
+2022,Montmeló,1079,gasly,GAS,14,13,3,3,lar.Media_baja,lle.Media_baja
+2022,Montmeló,1079,mick_schumacher,MSC,10,14,2,3,lar.Media_alta,lle.Media_baja
+2022,Montmeló,1079,stroll,STR,17,15,4,3,lar.Baja,lle.Media_baja
+2022,Montmeló,1079,latifi,LAT,19,16,4,4,lar.Baja,lle.Baja
+2022,Montmeló,1079,kevin_magnussen,MAG,8,17,2,4,lar.Media_alta,lle.Baja
+2022,Montmeló,1079,albon,ALB,18,18,4,4,lar.Baja,lle.Baja
+2022,Montmeló,1079,zhou,ZHO,15,0,3,,lar.Media_baja,
+2022,Montmeló,1079,leclerc,LEC,1,0,1,,lar.Alta,
+2022,Monte-Carlo,1080,perez,PER,3,1,1,1,lar.Alta,lle.Alta
+2022,Monte-Carlo,1080,sainz,SAI,2,2,1,1,lar.Alta,lle.Alta
+2022,Monte-Carlo,1080,max_verstappen,VER,4,3,1,1,lar.Alta,lle.Alta
+2022,Monte-Carlo,1080,leclerc,LEC,1,4,1,1,lar.Alta,lle.Alta
+2022,Monte-Carlo,1080,russell,RUS,6,5,2,1,lar.Media_alta,lle.Alta
+2022,Monte-Carlo,1080,norris,NOR,5,6,1,2,lar.Alta,lle.Media_alta
+2022,Monte-Carlo,1080,alonso,ALO,7,7,2,2,lar.Media_alta,lle.Media_alta
+2022,Monte-Carlo,1080,hamilton,HAM,8,8,2,2,lar.Media_alta,lle.Media_alta
+2022,Monte-Carlo,1080,bottas,BOT,12,9,3,2,lar.Media_baja,lle.Media_alta
+2022,Monte-Carlo,1080,vettel,VET,9,10,2,2,lar.Media_alta,lle.Media_alta
+2022,Monte-Carlo,1080,gasly,GAS,17,11,4,3,lar.Baja,lle.Media_baja
+2022,Monte-Carlo,1080,ocon,OCO,10,12,2,3,lar.Media_alta,lle.Media_baja
+2022,Monte-Carlo,1080,ricciardo,RIC,14,13,3,3,lar.Media_baja,lle.Media_baja
+2022,Monte-Carlo,1080,stroll,STR,18,14,4,3,lar.Baja,lle.Media_baja
+2022,Monte-Carlo,1080,latifi,LAT,19,15,4,3,lar.Baja,lle.Media_baja
+2022,Monte-Carlo,1080,zhou,ZHO,20,16,4,4,lar.Baja,lle.Baja
+2022,Monte-Carlo,1080,tsunoda,TSU,11,17,3,4,lar.Media_baja,lle.Baja
+2022,Monte-Carlo,1080,albon,ALB,16,0,4,,lar.Baja,
+2022,Monte-Carlo,1080,mick_schumacher,MSC,15,0,3,,lar.Media_baja,
+2022,Monte-Carlo,1080,kevin_magnussen,MAG,13,0,3,,lar.Media_baja,
+2022,Baku,1081,max_verstappen,VER,3,1,1,1,lar.Alta,lle.Alta
+2022,Baku,1081,perez,PER,2,2,1,1,lar.Alta,lle.Alta
+2022,Baku,1081,russell,RUS,5,3,1,1,lar.Alta,lle.Alta
+2022,Baku,1081,hamilton,HAM,7,4,2,1,lar.Media_alta,lle.Alta
+2022,Baku,1081,gasly,GAS,6,5,2,1,lar.Media_alta,lle.Alta
+2022,Baku,1081,vettel,VET,9,6,2,2,lar.Media_alta,lle.Media_alta
+2022,Baku,1081,alonso,ALO,10,7,2,2,lar.Media_alta,lle.Media_alta
+2022,Baku,1081,ricciardo,RIC,12,8,3,2,lar.Media_baja,lle.Media_alta
+2022,Baku,1081,norris,NOR,11,9,3,2,lar.Media_baja,lle.Media_alta
+2022,Baku,1081,ocon,OCO,13,10,3,2,lar.Media_baja,lle.Media_alta
+2022,Baku,1081,bottas,BOT,15,11,3,3,lar.Media_baja,lle.Media_baja
+2022,Baku,1081,albon,ALB,17,12,4,3,lar.Baja,lle.Media_baja
+2022,Baku,1081,tsunoda,TSU,8,13,2,3,lar.Media_alta,lle.Media_baja
+2022,Baku,1081,mick_schumacher,MSC,20,14,4,3,lar.Baja,lle.Media_baja
+2022,Baku,1081,latifi,LAT,18,15,4,3,lar.Baja,lle.Media_baja
+2022,Baku,1081,stroll,STR,19,16,4,4,lar.Baja,lle.Baja
+2022,Baku,1081,kevin_magnussen,MAG,16,0,4,,lar.Baja,
+2022,Baku,1081,zhou,ZHO,14,0,3,,lar.Media_baja,
+2022,Baku,1081,leclerc,LEC,1,0,1,,lar.Alta,
+2022,Baku,1081,sainz,SAI,4,0,1,,lar.Alta,
+2022,Montreal,1082,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2022,Montreal,1082,sainz,SAI,3,2,1,1,lar.Alta,lle.Alta
+2022,Montreal,1082,hamilton,HAM,4,3,1,1,lar.Alta,lle.Alta
+2022,Montreal,1082,russell,RUS,8,4,2,1,lar.Media_alta,lle.Alta
+2022,Montreal,1082,leclerc,LEC,19,5,4,1,lar.Baja,lle.Alta
+2022,Montreal,1082,ocon,OCO,7,6,2,2,lar.Media_alta,lle.Media_alta
+2022,Montreal,1082,bottas,BOT,11,7,3,2,lar.Media_baja,lle.Media_alta
+2022,Montreal,1082,zhou,ZHO,10,8,2,2,lar.Media_alta,lle.Media_alta
+2022,Montreal,1082,alonso,ALO,2,9,1,2,lar.Alta,lle.Media_alta
+2022,Montreal,1082,stroll,STR,17,10,4,2,lar.Baja,lle.Media_alta
+2022,Montreal,1082,ricciardo,RIC,9,11,2,3,lar.Media_alta,lle.Media_baja
+2022,Montreal,1082,vettel,VET,16,12,4,3,lar.Baja,lle.Media_baja
+2022,Montreal,1082,albon,ALB,12,13,3,3,lar.Media_baja,lle.Media_baja
+2022,Montreal,1082,gasly,GAS,15,14,3,3,lar.Media_baja,lle.Media_baja
+2022,Montreal,1082,norris,NOR,14,15,3,3,lar.Media_baja,lle.Media_baja
+2022,Montreal,1082,latifi,LAT,18,16,4,4,lar.Baja,lle.Baja
+2022,Montreal,1082,kevin_magnussen,MAG,5,17,1,4,lar.Alta,lle.Baja
+2022,Montreal,1082,tsunoda,TSU,20,0,4,,lar.Baja,
+2022,Montreal,1082,mick_schumacher,MSC,6,0,2,,lar.Media_alta,
+2022,Montreal,1082,perez,PER,13,0,3,,lar.Media_baja,
+2022,Silverstone,1083,sainz,SAI,1,1,1,1,lar.Alta,lle.Alta
+2022,Silverstone,1083,perez,PER,4,2,1,1,lar.Alta,lle.Alta
+2022,Silverstone,1083,hamilton,HAM,5,3,1,1,lar.Alta,lle.Alta
+2022,Silverstone,1083,leclerc,LEC,3,4,1,1,lar.Alta,lle.Alta
+2022,Silverstone,1083,alonso,ALO,7,5,2,1,lar.Media_alta,lle.Alta
+2022,Silverstone,1083,norris,NOR,6,6,2,2,lar.Media_alta,lle.Media_alta
+2022,Silverstone,1083,max_verstappen,VER,2,7,1,2,lar.Alta,lle.Media_alta
+2022,Silverstone,1083,mick_schumacher,MSC,19,8,4,2,lar.Baja,lle.Media_alta
+2022,Silverstone,1083,vettel,VET,18,9,4,2,lar.Baja,lle.Media_alta
+2022,Silverstone,1083,kevin_magnussen,MAG,17,10,4,2,lar.Baja,lle.Media_alta
+2022,Silverstone,1083,stroll,STR,20,11,4,3,lar.Baja,lle.Media_baja
+2022,Silverstone,1083,latifi,LAT,10,12,2,3,lar.Media_alta,lle.Media_baja
+2022,Silverstone,1083,ricciardo,RIC,14,13,3,3,lar.Media_baja,lle.Media_baja
+2022,Silverstone,1083,tsunoda,TSU,13,14,3,3,lar.Media_baja,lle.Media_baja
+2022,Silverstone,1083,ocon,OCO,15,0,3,,lar.Media_baja,
+2022,Silverstone,1083,gasly,GAS,11,0,3,,lar.Media_baja,
+2022,Silverstone,1083,bottas,BOT,12,0,3,,lar.Media_baja,
+2022,Silverstone,1083,russell,RUS,8,0,2,,lar.Media_alta,
+2022,Silverstone,1083,zhou,ZHO,9,0,2,,lar.Media_alta,
+2022,Silverstone,1083,albon,ALB,16,0,4,,lar.Baja,
+2022,Spielberg,1084,leclerc,LEC,2,1,1,1,lar.Alta,lle.Alta
+2022,Spielberg,1084,max_verstappen,VER,1,2,1,1,lar.Alta,lle.Alta
+2022,Spielberg,1084,hamilton,HAM,8,3,2,1,lar.Media_alta,lle.Alta
+2022,Spielberg,1084,russell,RUS,4,4,1,1,lar.Alta,lle.Alta
+2022,Spielberg,1084,ocon,OCO,6,5,2,1,lar.Media_alta,lle.Alta
+2022,Spielberg,1084,mick_schumacher,MSC,9,6,2,2,lar.Media_alta,lle.Media_alta
+2022,Spielberg,1084,norris,NOR,10,7,2,2,lar.Media_alta,lle.Media_alta
+2022,Spielberg,1084,kevin_magnussen,MAG,7,8,2,2,lar.Media_alta,lle.Media_alta
+2022,Spielberg,1084,ricciardo,RIC,11,9,3,2,lar.Media_baja,lle.Media_alta
+2022,Spielberg,1084,alonso,ALO,19,10,4,2,lar.Baja,lle.Media_alta
+2022,Spielberg,1084,bottas,BOT,0,11,,3,,lle.Media_baja
+2022,Spielberg,1084,albon,ALB,15,12,3,3,lar.Media_baja,lle.Media_baja
+2022,Spielberg,1084,stroll,STR,12,13,3,3,lar.Media_baja,lle.Media_baja
+2022,Spielberg,1084,zhou,ZHO,13,14,3,3,lar.Media_baja,lle.Media_baja
+2022,Spielberg,1084,gasly,GAS,21,15,,3,,lle.Media_baja
+2022,Spielberg,1084,tsunoda,TSU,16,16,4,4,lar.Baja,lle.Baja
+2022,Spielberg,1084,vettel,VET,18,17,4,4,lar.Baja,lle.Baja
+2022,Spielberg,1084,sainz,SAI,3,0,1,,lar.Alta,
+2022,Spielberg,1084,latifi,LAT,17,0,4,,lar.Baja,
+2022,Spielberg,1084,perez,PER,5,0,1,,lar.Alta,
+2022,Le Castellet,1085,max_verstappen,VER,2,1,1,1,lar.Alta,lle.Alta
+2022,Le Castellet,1085,hamilton,HAM,4,2,1,1,lar.Alta,lle.Alta
+2022,Le Castellet,1085,russell,RUS,6,3,2,1,lar.Media_alta,lle.Alta
+2022,Le Castellet,1085,perez,PER,3,4,1,1,lar.Alta,lle.Alta
+2022,Le Castellet,1085,sainz,SAI,19,5,4,1,lar.Baja,lle.Alta
+2022,Le Castellet,1085,alonso,ALO,7,6,2,2,lar.Media_alta,lle.Media_alta
+2022,Le Castellet,1085,norris,NOR,5,7,1,2,lar.Alta,lle.Media_alta
+2022,Le Castellet,1085,ocon,OCO,10,8,2,2,lar.Media_alta,lle.Media_alta
+2022,Le Castellet,1085,ricciardo,RIC,9,9,2,2,lar.Media_alta,lle.Media_alta
+2022,Le Castellet,1085,stroll,STR,15,10,3,2,lar.Media_baja,lle.Media_alta
+2022,Le Castellet,1085,vettel,VET,12,11,3,3,lar.Media_baja,lle.Media_baja
+2022,Le Castellet,1085,gasly,GAS,14,12,3,3,lar.Media_baja,lle.Media_baja
+2022,Le Castellet,1085,albon,ALB,13,13,3,3,lar.Media_baja,lle.Media_baja
+2022,Le Castellet,1085,bottas,BOT,11,14,3,3,lar.Media_baja,lle.Media_baja
+2022,Le Castellet,1085,mick_schumacher,MSC,17,15,4,3,lar.Baja,lle.Media_baja
+2022,Le Castellet,1085,zhou,ZHO,16,16,4,4,lar.Baja,lle.Baja
+2022,Le Castellet,1085,latifi,LAT,18,0,4,,lar.Baja,
+2022,Le Castellet,1085,kevin_magnussen,MAG,20,0,4,,lar.Baja,
+2022,Le Castellet,1085,leclerc,LEC,1,0,1,,lar.Alta,
+2022,Le Castellet,1085,tsunoda,TSU,8,0,2,,lar.Media_alta,
+2022,Budapest,1086,max_verstappen,VER,10,1,2,1,lar.Media_alta,lle.Alta
+2022,Budapest,1086,hamilton,HAM,7,2,2,1,lar.Media_alta,lle.Alta
+2022,Budapest,1086,russell,RUS,1,3,1,1,lar.Alta,lle.Alta
+2022,Budapest,1086,sainz,SAI,2,4,1,1,lar.Alta,lle.Alta
+2022,Budapest,1086,perez,PER,11,5,3,1,lar.Media_baja,lle.Alta
+2022,Budapest,1086,leclerc,LEC,3,6,1,2,lar.Alta,lle.Media_alta
+2022,Budapest,1086,norris,NOR,4,7,1,2,lar.Alta,lle.Media_alta
+2022,Budapest,1086,alonso,ALO,6,8,2,2,lar.Media_alta,lle.Media_alta
+2022,Budapest,1086,ocon,OCO,5,9,1,2,lar.Alta,lle.Media_alta
+2022,Budapest,1086,vettel,VET,18,10,4,2,lar.Baja,lle.Media_alta
+2022,Budapest,1086,stroll,STR,14,11,3,3,lar.Media_baja,lle.Media_baja
+2022,Budapest,1086,gasly,GAS,0,12,,3,,lle.Media_baja
+2022,Budapest,1086,zhou,ZHO,12,13,3,3,lar.Media_baja,lle.Media_baja
+2022,Budapest,1086,mick_schumacher,MSC,15,14,3,3,lar.Media_baja,lle.Media_baja
+2022,Budapest,1086,ricciardo,RIC,9,15,2,3,lar.Media_alta,lle.Media_baja
+2022,Budapest,1086,kevin_magnussen,MAG,13,16,3,4,lar.Media_baja,lle.Baja
+2022,Budapest,1086,albon,ALB,17,17,4,4,lar.Baja,lle.Baja
+2022,Budapest,1086,latifi,LAT,19,18,4,4,lar.Baja,lle.Baja
+2022,Budapest,1086,tsunoda,TSU,16,19,4,4,lar.Baja,lle.Baja
+2022,Budapest,1086,bottas,BOT,8,20,2,4,lar.Media_alta,lle.Baja
+2022,Spa,1087,max_verstappen,VER,14,1,3,1,lar.Media_baja,lle.Alta
+2022,Spa,1087,perez,PER,2,2,1,1,lar.Alta,lle.Alta
+2022,Spa,1087,sainz,SAI,1,3,1,1,lar.Alta,lle.Alta
+2022,Spa,1087,russell,RUS,5,4,1,1,lar.Alta,lle.Alta
+2022,Spa,1087,alonso,ALO,3,5,1,1,lar.Alta,lle.Alta
+2022,Spa,1087,leclerc,LEC,15,6,3,2,lar.Media_baja,lle.Media_alta
+2022,Spa,1087,ocon,OCO,16,7,4,2,lar.Baja,lle.Media_alta
+2022,Spa,1087,vettel,VET,10,8,2,2,lar.Media_alta,lle.Media_alta
+2022,Spa,1087,gasly,GAS,8,9,2,2,lar.Media_alta,lle.Media_alta
+2022,Spa,1087,albon,ALB,6,10,2,2,lar.Media_alta,lle.Media_alta
+2022,Spa,1087,stroll,STR,9,11,2,3,lar.Media_alta,lle.Media_baja
+2022,Spa,1087,norris,NOR,17,12,4,3,lar.Baja,lle.Media_baja
+2022,Spa,1087,tsunoda,TSU,21,13,,3,,lle.Media_baja
+2022,Spa,1087,zhou,ZHO,18,14,4,3,lar.Baja,lle.Media_baja
+2022,Spa,1087,ricciardo,RIC,7,15,2,3,lar.Media_alta,lle.Media_baja
+2022,Spa,1087,kevin_magnussen,MAG,12,16,3,4,lar.Media_baja,lle.Baja
+2022,Spa,1087,mick_schumacher,MSC,19,17,4,4,lar.Baja,lle.Baja
+2022,Spa,1087,latifi,LAT,11,18,3,4,lar.Media_baja,lle.Baja
+2022,Spa,1087,bottas,BOT,13,0,3,,lar.Media_baja,
+2022,Spa,1087,hamilton,HAM,4,0,1,,lar.Alta,
+2022,Zandvoort,1088,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2022,Zandvoort,1088,russell,RUS,6,2,2,1,lar.Media_alta,lle.Alta
+2022,Zandvoort,1088,leclerc,LEC,2,3,1,1,lar.Alta,lle.Alta
+2022,Zandvoort,1088,hamilton,HAM,4,4,1,1,lar.Alta,lle.Alta
+2022,Zandvoort,1088,perez,PER,5,5,1,1,lar.Alta,lle.Alta
+2022,Zandvoort,1088,alonso,ALO,13,6,3,2,lar.Media_baja,lle.Media_alta
+2022,Zandvoort,1088,norris,NOR,7,7,2,2,lar.Media_alta,lle.Media_alta
+2022,Zandvoort,1088,sainz,SAI,3,8,1,2,lar.Alta,lle.Media_alta
+2022,Zandvoort,1088,ocon,OCO,12,9,3,2,lar.Media_baja,lle.Media_alta
+2022,Zandvoort,1088,stroll,STR,10,10,2,2,lar.Media_alta,lle.Media_alta
+2022,Zandvoort,1088,gasly,GAS,11,11,3,3,lar.Media_baja,lle.Media_baja
+2022,Zandvoort,1088,albon,ALB,15,12,3,3,lar.Media_baja,lle.Media_baja
+2022,Zandvoort,1088,mick_schumacher,MSC,8,13,2,3,lar.Media_alta,lle.Media_baja
+2022,Zandvoort,1088,vettel,VET,19,14,4,3,lar.Baja,lle.Media_baja
+2022,Zandvoort,1088,kevin_magnussen,MAG,18,15,4,3,lar.Baja,lle.Media_baja
+2022,Zandvoort,1088,zhou,ZHO,14,16,3,4,lar.Media_baja,lle.Baja
+2022,Zandvoort,1088,ricciardo,RIC,17,17,4,4,lar.Baja,lle.Baja
+2022,Zandvoort,1088,latifi,LAT,20,18,4,4,lar.Baja,lle.Baja
+2022,Zandvoort,1088,bottas,BOT,16,0,4,,lar.Baja,
+2022,Zandvoort,1088,tsunoda,TSU,9,0,2,,lar.Media_alta,
+2022,Monza,1089,max_verstappen,VER,7,1,2,1,lar.Media_alta,lle.Alta
+2022,Monza,1089,leclerc,LEC,1,2,1,1,lar.Alta,lle.Alta
+2022,Monza,1089,russell,RUS,2,3,1,1,lar.Alta,lle.Alta
+2022,Monza,1089,sainz,SAI,18,4,4,1,lar.Baja,lle.Alta
+2022,Monza,1089,hamilton,HAM,19,5,4,1,lar.Baja,lle.Alta
+2022,Monza,1089,perez,PER,13,6,3,2,lar.Media_baja,lle.Media_alta
+2022,Monza,1089,norris,NOR,3,7,1,2,lar.Alta,lle.Media_alta
+2022,Monza,1089,gasly,GAS,5,8,1,2,lar.Alta,lle.Media_alta
+2022,Monza,1089,de_vries,DEV,8,9,2,2,lar.Media_alta,lle.Media_alta
+2022,Monza,1089,zhou,ZHO,9,10,2,2,lar.Media_alta,lle.Media_alta
+2022,Monza,1089,ocon,OCO,14,11,3,3,lar.Media_baja,lle.Media_baja
+2022,Monza,1089,mick_schumacher,MSC,17,12,4,3,lar.Baja,lle.Media_baja
+2022,Monza,1089,bottas,BOT,15,13,3,3,lar.Media_baja,lle.Media_baja
+2022,Monza,1089,tsunoda,TSU,20,14,4,3,lar.Baja,lle.Media_baja
+2022,Monza,1089,latifi,LAT,10,15,2,3,lar.Media_alta,lle.Media_baja
+2022,Monza,1089,kevin_magnussen,MAG,16,16,4,4,lar.Baja,lle.Baja
+2022,Monza,1089,ricciardo,RIC,4,0,1,,lar.Alta,
+2022,Monza,1089,stroll,STR,12,0,3,,lar.Media_baja,
+2022,Monza,1089,alonso,ALO,6,0,2,,lar.Media_alta,
+2022,Monza,1089,vettel,VET,11,0,3,,lar.Media_baja,
+2022,Marina Bay,1091,perez,PER,2,1,1,1,lar.Alta,lle.Alta
+2022,Marina Bay,1091,leclerc,LEC,1,2,1,1,lar.Alta,lle.Alta
+2022,Marina Bay,1091,sainz,SAI,4,3,1,1,lar.Alta,lle.Alta
+2022,Marina Bay,1091,norris,NOR,6,4,2,1,lar.Media_alta,lle.Alta
+2022,Marina Bay,1091,ricciardo,RIC,16,5,4,1,lar.Baja,lle.Alta
+2022,Marina Bay,1091,stroll,STR,11,6,3,2,lar.Media_baja,lle.Media_alta
+2022,Marina Bay,1091,max_verstappen,VER,8,7,2,2,lar.Media_alta,lle.Media_alta
+2022,Marina Bay,1091,vettel,VET,13,8,3,2,lar.Media_baja,lle.Media_alta
+2022,Marina Bay,1091,hamilton,HAM,3,9,1,2,lar.Alta,lle.Media_alta
+2022,Marina Bay,1091,gasly,GAS,7,10,2,2,lar.Media_alta,lle.Media_alta
+2022,Marina Bay,1091,bottas,BOT,15,11,3,3,lar.Media_baja,lle.Media_baja
+2022,Marina Bay,1091,kevin_magnussen,MAG,9,12,2,3,lar.Media_alta,lle.Media_baja
+2022,Marina Bay,1091,mick_schumacher,MSC,12,13,3,3,lar.Media_baja,lle.Media_baja
+2022,Marina Bay,1091,russell,RUS,21,14,,3,,lle.Media_baja
+2022,Marina Bay,1091,tsunoda,TSU,10,0,2,,lar.Media_alta,
+2022,Marina Bay,1091,ocon,OCO,17,0,4,,lar.Baja,
+2022,Marina Bay,1091,albon,ALB,18,0,4,,lar.Baja,
+2022,Marina Bay,1091,alonso,ALO,5,0,1,,lar.Alta,
+2022,Marina Bay,1091,latifi,LAT,19,0,4,,lar.Baja,
+2022,Marina Bay,1091,zhou,ZHO,14,0,3,,lar.Media_baja,
+2022,Suzuka,1092,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2022,Suzuka,1092,perez,PER,4,2,1,1,lar.Alta,lle.Alta
+2022,Suzuka,1092,leclerc,LEC,2,3,1,1,lar.Alta,lle.Alta
+2022,Suzuka,1092,ocon,OCO,5,4,1,1,lar.Alta,lle.Alta
+2022,Suzuka,1092,hamilton,HAM,6,5,2,1,lar.Media_alta,lle.Alta
+2022,Suzuka,1092,vettel,VET,9,6,2,2,lar.Media_alta,lle.Media_alta
+2022,Suzuka,1092,alonso,ALO,7,7,2,2,lar.Media_alta,lle.Media_alta
+2022,Suzuka,1092,russell,RUS,8,8,2,2,lar.Media_alta,lle.Media_alta
+2022,Suzuka,1092,latifi,LAT,20,9,4,2,lar.Baja,lle.Media_alta
+2022,Suzuka,1092,norris,NOR,10,10,2,2,lar.Media_alta,lle.Media_alta
+2022,Suzuka,1092,ricciardo,RIC,11,11,3,3,lar.Media_baja,lle.Media_baja
+2022,Suzuka,1092,stroll,STR,19,12,4,3,lar.Baja,lle.Media_baja
+2022,Suzuka,1092,tsunoda,TSU,13,13,3,3,lar.Media_baja,lle.Media_baja
+2022,Suzuka,1092,kevin_magnussen,MAG,18,14,4,3,lar.Baja,lle.Media_baja
+2022,Suzuka,1092,bottas,BOT,12,15,3,3,lar.Media_baja,lle.Media_baja
+2022,Suzuka,1092,zhou,ZHO,14,16,3,4,lar.Media_baja,lle.Baja
+2022,Suzuka,1092,mick_schumacher,MSC,15,17,3,4,lar.Media_baja,lle.Baja
+2022,Suzuka,1092,gasly,GAS,17,18,4,4,lar.Baja,lle.Baja
+2022,Suzuka,1092,sainz,SAI,3,0,1,,lar.Alta,
+2022,Suzuka,1092,albon,ALB,16,0,4,,lar.Baja,
+2022,Austin,1093,max_verstappen,VER,2,1,1,1,lar.Alta,lle.Alta
+2022,Austin,1093,hamilton,HAM,3,2,1,1,lar.Alta,lle.Alta
+2022,Austin,1093,leclerc,LEC,12,3,3,1,lar.Media_baja,lle.Alta
+2022,Austin,1093,perez,PER,9,4,2,1,lar.Media_alta,lle.Alta
+2022,Austin,1093,russell,RUS,4,5,1,1,lar.Alta,lle.Alta
+2022,Austin,1093,norris,NOR,6,6,2,2,lar.Media_alta,lle.Media_alta
+2022,Austin,1093,alonso,ALO,14,7,3,2,lar.Media_baja,lle.Media_alta
+2022,Austin,1093,vettel,VET,10,8,2,2,lar.Media_alta,lle.Media_alta
+2022,Austin,1093,kevin_magnussen,MAG,13,9,3,2,lar.Media_baja,lle.Media_alta
+2022,Austin,1093,tsunoda,TSU,19,10,4,2,lar.Baja,lle.Media_alta
+2022,Austin,1093,ocon,OCO,21,11,,3,,lle.Media_baja
+2022,Austin,1093,zhou,ZHO,18,12,4,3,lar.Baja,lle.Media_baja
+2022,Austin,1093,albon,ALB,8,13,2,3,lar.Media_alta,lle.Media_baja
+2022,Austin,1093,gasly,GAS,11,14,3,3,lar.Media_baja,lle.Media_baja
+2022,Austin,1093,mick_schumacher,MSC,16,15,4,3,lar.Baja,lle.Media_baja
+2022,Austin,1093,ricciardo,RIC,15,16,3,4,lar.Media_baja,lle.Baja
+2022,Austin,1093,latifi,LAT,17,17,4,4,lar.Baja,lle.Baja
+2022,Austin,1093,stroll,STR,5,0,1,,lar.Alta,
+2022,Austin,1093,bottas,BOT,7,0,2,,lar.Media_alta,
+2022,Austin,1093,sainz,SAI,1,0,1,,lar.Alta,
+2022,Mexico City,1094,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2022,Mexico City,1094,hamilton,HAM,3,2,1,1,lar.Alta,lle.Alta
+2022,Mexico City,1094,perez,PER,4,3,1,1,lar.Alta,lle.Alta
+2022,Mexico City,1094,russell,RUS,2,4,1,1,lar.Alta,lle.Alta
+2022,Mexico City,1094,sainz,SAI,5,5,1,1,lar.Alta,lle.Alta
+2022,Mexico City,1094,leclerc,LEC,7,6,2,2,lar.Media_alta,lle.Media_alta
+2022,Mexico City,1094,ricciardo,RIC,11,7,3,2,lar.Media_baja,lle.Media_alta
+2022,Mexico City,1094,ocon,OCO,10,8,2,2,lar.Media_alta,lle.Media_alta
+2022,Mexico City,1094,norris,NOR,8,9,2,2,lar.Media_alta,lle.Media_alta
+2022,Mexico City,1094,bottas,BOT,6,10,2,2,lar.Media_alta,lle.Media_alta
+2022,Mexico City,1094,gasly,GAS,14,11,3,3,lar.Media_baja,lle.Media_baja
+2022,Mexico City,1094,albon,ALB,17,12,4,3,lar.Baja,lle.Media_baja
+2022,Mexico City,1094,zhou,ZHO,12,13,3,3,lar.Media_baja,lle.Media_baja
+2022,Mexico City,1094,vettel,VET,16,14,4,3,lar.Baja,lle.Media_baja
+2022,Mexico City,1094,stroll,STR,20,15,4,3,lar.Baja,lle.Media_baja
+2022,Mexico City,1094,mick_schumacher,MSC,15,16,3,4,lar.Media_baja,lle.Baja
+2022,Mexico City,1094,kevin_magnussen,MAG,19,17,4,4,lar.Baja,lle.Baja
+2022,Mexico City,1094,latifi,LAT,18,18,4,4,lar.Baja,lle.Baja
+2022,Mexico City,1094,alonso,ALO,9,19,2,4,lar.Media_alta,lle.Baja
+2022,Mexico City,1094,tsunoda,TSU,13,0,3,,lar.Media_baja,
+2022,São Paulo,1095,russell,RUS,1,1,1,1,lar.Alta,lle.Alta
+2022,São Paulo,1095,hamilton,HAM,2,2,1,1,lar.Alta,lle.Alta
+2022,São Paulo,1095,sainz,SAI,7,3,2,1,lar.Media_alta,lle.Alta
+2022,São Paulo,1095,leclerc,LEC,5,4,1,1,lar.Alta,lle.Alta
+2022,São Paulo,1095,alonso,ALO,17,5,4,1,lar.Baja,lle.Alta
+2022,São Paulo,1095,max_verstappen,VER,3,6,1,2,lar.Alta,lle.Media_alta
+2022,São Paulo,1095,perez,PER,4,7,1,2,lar.Alta,lle.Media_alta
+2022,São Paulo,1095,ocon,OCO,16,8,4,2,lar.Baja,lle.Media_alta
+2022,São Paulo,1095,bottas,BOT,14,9,3,2,lar.Media_baja,lle.Media_alta
+2022,São Paulo,1095,stroll,STR,15,10,3,2,lar.Media_baja,lle.Media_alta
+2022,São Paulo,1095,vettel,VET,9,11,2,3,lar.Media_alta,lle.Media_baja
+2022,São Paulo,1095,zhou,ZHO,13,12,3,3,lar.Media_baja,lle.Media_baja
+2022,São Paulo,1095,mick_schumacher,MSC,12,13,3,3,lar.Media_baja,lle.Media_baja
+2022,São Paulo,1095,gasly,GAS,10,14,2,3,lar.Media_alta,lle.Media_baja
+2022,São Paulo,1095,albon,ALB,19,15,4,3,lar.Baja,lle.Media_baja
+2022,São Paulo,1095,latifi,LAT,18,16,4,4,lar.Baja,lle.Baja
+2022,São Paulo,1095,tsunoda,TSU,19,17,4,4,lar.Baja,lle.Baja
+2022,São Paulo,1095,norris,NOR,6,0,2,,lar.Media_alta,
+2022,São Paulo,1095,kevin_magnussen,MAG,8,0,2,,lar.Media_alta,
+2022,São Paulo,1095,ricciardo,RIC,11,0,3,,lar.Media_baja,
+2022,Abu Dhabi,1096,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2022,Abu Dhabi,1096,leclerc,LEC,3,2,1,1,lar.Alta,lle.Alta
+2022,Abu Dhabi,1096,perez,PER,2,3,1,1,lar.Alta,lle.Alta
+2022,Abu Dhabi,1096,sainz,SAI,4,4,1,1,lar.Alta,lle.Alta
+2022,Abu Dhabi,1096,russell,RUS,6,5,2,1,lar.Media_alta,lle.Alta
+2022,Abu Dhabi,1096,norris,NOR,7,6,2,2,lar.Media_alta,lle.Media_alta
+2022,Abu Dhabi,1096,ocon,OCO,8,7,2,2,lar.Media_alta,lle.Media_alta
+2022,Abu Dhabi,1096,stroll,STR,14,8,3,2,lar.Media_baja,lle.Media_alta
+2022,Abu Dhabi,1096,ricciardo,RIC,13,9,3,2,lar.Media_baja,lle.Media_alta
+2022,Abu Dhabi,1096,vettel,VET,9,10,2,2,lar.Media_alta,lle.Media_alta
+2022,Abu Dhabi,1096,tsunoda,TSU,11,11,3,3,lar.Media_baja,lle.Media_baja
+2022,Abu Dhabi,1096,zhou,ZHO,15,12,3,3,lar.Media_baja,lle.Media_baja
+2022,Abu Dhabi,1096,albon,ALB,19,13,4,3,lar.Baja,lle.Media_baja
+2022,Abu Dhabi,1096,gasly,GAS,17,14,4,3,lar.Baja,lle.Media_baja
+2022,Abu Dhabi,1096,bottas,BOT,18,15,4,3,lar.Baja,lle.Media_baja
+2022,Abu Dhabi,1096,mick_schumacher,MSC,12,16,3,4,lar.Media_baja,lle.Baja
+2022,Abu Dhabi,1096,kevin_magnussen,MAG,16,17,4,4,lar.Baja,lle.Baja
+2022,Abu Dhabi,1096,hamilton,HAM,5,18,1,4,lar.Alta,lle.Baja
+2022,Abu Dhabi,1096,latifi,LAT,20,19,4,4,lar.Baja,lle.Baja
+2022,Abu Dhabi,1096,alonso,ALO,10,0,2,,lar.Media_alta,
+2023,Sakhir,1098,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2023,Sakhir,1098,perez,PER,2,2,1,1,lar.Alta,lle.Alta
+2023,Sakhir,1098,alonso,ALO,5,3,1,1,lar.Alta,lle.Alta
+2023,Sakhir,1098,sainz,SAI,4,4,1,1,lar.Alta,lle.Alta
+2023,Sakhir,1098,hamilton,HAM,7,5,2,1,lar.Media_alta,lle.Alta
+2023,Sakhir,1098,stroll,STR,8,6,2,2,lar.Media_alta,lle.Media_alta
+2023,Sakhir,1098,russell,RUS,6,7,2,2,lar.Media_alta,lle.Media_alta
+2023,Sakhir,1098,bottas,BOT,12,8,3,2,lar.Media_baja,lle.Media_alta
+2023,Sakhir,1098,gasly,GAS,20,9,4,2,lar.Baja,lle.Media_alta
+2023,Sakhir,1098,albon,ALB,15,10,3,2,lar.Media_baja,lle.Media_alta
+2023,Sakhir,1098,tsunoda,TSU,14,11,3,3,lar.Media_baja,lle.Media_baja
+2023,Sakhir,1098,sargeant,SAR,16,12,4,3,lar.Baja,lle.Media_baja
+2023,Sakhir,1098,kevin_magnussen,MAG,17,13,4,3,lar.Baja,lle.Media_baja
+2023,Sakhir,1098,de_vries,DEV,19,14,4,3,lar.Baja,lle.Media_baja
+2023,Sakhir,1098,hulkenberg,HUL,10,15,2,3,lar.Media_alta,lle.Media_baja
+2023,Sakhir,1098,zhou,ZHO,13,16,3,4,lar.Media_baja,lle.Baja
+2023,Sakhir,1098,norris,NOR,11,17,3,4,lar.Media_baja,lle.Baja
+2023,Sakhir,1098,ocon,OCO,9,0,2,,lar.Media_alta,
+2023,Sakhir,1098,leclerc,LEC,3,0,1,,lar.Alta,
+2023,Sakhir,1098,piastri,PIA,18,0,4,,lar.Baja,
+2023,Jeddah,1099,perez,PER,1,1,1,1,lar.Alta,lle.Alta
+2023,Jeddah,1099,max_verstappen,VER,15,2,3,1,lar.Media_baja,lle.Alta
+2023,Jeddah,1099,alonso,ALO,2,3,1,1,lar.Alta,lle.Alta
+2023,Jeddah,1099,russell,RUS,3,4,1,1,lar.Alta,lle.Alta
+2023,Jeddah,1099,hamilton,HAM,7,5,2,1,lar.Media_alta,lle.Alta
+2023,Jeddah,1099,sainz,SAI,4,6,1,2,lar.Alta,lle.Media_alta
+2023,Jeddah,1099,leclerc,LEC,12,7,3,2,lar.Media_baja,lle.Media_alta
+2023,Jeddah,1099,ocon,OCO,6,8,2,2,lar.Media_alta,lle.Media_alta
+2023,Jeddah,1099,gasly,GAS,9,9,2,2,lar.Media_alta,lle.Media_alta
+2023,Jeddah,1099,kevin_magnussen,MAG,13,10,3,2,lar.Media_baja,lle.Media_alta
+2023,Jeddah,1099,tsunoda,TSU,16,11,4,3,lar.Baja,lle.Media_baja
+2023,Jeddah,1099,hulkenberg,HUL,10,12,2,3,lar.Media_alta,lle.Media_baja
+2023,Jeddah,1099,zhou,ZHO,11,13,3,3,lar.Media_baja,lle.Media_baja
+2023,Jeddah,1099,de_vries,DEV,18,14,4,3,lar.Baja,lle.Media_baja
+2023,Jeddah,1099,piastri,PIA,8,15,2,3,lar.Media_alta,lle.Media_baja
+2023,Jeddah,1099,sargeant,SAR,20,16,4,4,lar.Baja,lle.Baja
+2023,Jeddah,1099,norris,NOR,19,17,4,4,lar.Baja,lle.Baja
+2023,Jeddah,1099,bottas,BOT,14,18,3,4,lar.Media_baja,lle.Baja
+2023,Jeddah,1099,albon,ALB,17,0,4,,lar.Baja,
+2023,Jeddah,1099,stroll,STR,5,0,1,,lar.Alta,
+2023,Melbourne,1100,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2023,Melbourne,1100,hamilton,HAM,3,2,1,1,lar.Alta,lle.Alta
+2023,Melbourne,1100,alonso,ALO,4,3,1,1,lar.Alta,lle.Alta
+2023,Melbourne,1100,stroll,STR,6,4,2,1,lar.Media_alta,lle.Alta
+2023,Melbourne,1100,perez,PER,21,5,,1,,lle.Alta
+2023,Melbourne,1100,norris,NOR,13,6,3,2,lar.Media_baja,lle.Media_alta
+2023,Melbourne,1100,hulkenberg,HUL,10,7,2,2,lar.Media_alta,lle.Media_alta
+2023,Melbourne,1100,piastri,PIA,16,8,4,2,lar.Baja,lle.Media_alta
+2023,Melbourne,1100,zhou,ZHO,17,9,4,2,lar.Baja,lle.Media_alta
+2023,Melbourne,1100,tsunoda,TSU,12,10,3,2,lar.Media_baja,lle.Media_alta
+2023,Melbourne,1100,bottas,BOT,21,11,,3,,lle.Media_baja
+2023,Melbourne,1100,sainz,SAI,5,12,1,3,lar.Alta,lle.Media_baja
+2023,Melbourne,1100,gasly,GAS,9,13,2,3,lar.Media_alta,lle.Media_baja
+2023,Melbourne,1100,ocon,OCO,11,14,3,3,lar.Media_baja,lle.Media_baja
+2023,Melbourne,1100,de_vries,DEV,15,15,3,3,lar.Media_baja,lle.Media_baja
+2023,Melbourne,1100,sargeant,SAR,18,16,4,4,lar.Baja,lle.Baja
+2023,Melbourne,1100,kevin_magnussen,MAG,14,17,3,4,lar.Media_baja,lle.Baja
+2023,Melbourne,1100,russell,RUS,2,0,1,,lar.Alta,
+2023,Melbourne,1100,albon,ALB,8,0,2,,lar.Media_alta,
+2023,Melbourne,1100,leclerc,LEC,7,0,2,,lar.Media_alta,
+2023,Baku,1101,perez,PER,3,1,1,1,lar.Alta,lle.Alta
+2023,Baku,1101,max_verstappen,VER,2,2,1,1,lar.Alta,lle.Alta
+2023,Baku,1101,leclerc,LEC,1,3,1,1,lar.Alta,lle.Alta
+2023,Baku,1101,alonso,ALO,6,4,2,1,lar.Media_alta,lle.Alta
+2023,Baku,1101,sainz,SAI,4,5,1,1,lar.Alta,lle.Alta
+2023,Baku,1101,hamilton,HAM,5,6,1,2,lar.Alta,lle.Media_alta
+2023,Baku,1101,stroll,STR,9,7,2,2,lar.Media_alta,lle.Media_alta
+2023,Baku,1101,russell,RUS,11,8,3,2,lar.Media_baja,lle.Media_alta
+2023,Baku,1101,norris,NOR,7,9,2,2,lar.Media_alta,lle.Media_alta
+2023,Baku,1101,tsunoda,TSU,8,10,2,2,lar.Media_alta,lle.Media_alta
+2023,Baku,1101,piastri,PIA,10,11,2,3,lar.Media_alta,lle.Media_baja
+2023,Baku,1101,albon,ALB,12,12,3,3,lar.Media_baja,lle.Media_baja
+2023,Baku,1101,kevin_magnussen,MAG,16,13,4,3,lar.Baja,lle.Media_baja
+2023,Baku,1101,gasly,GAS,17,14,4,3,lar.Baja,lle.Media_baja
+2023,Baku,1101,ocon,OCO,15,15,3,3,lar.Media_baja,lle.Media_baja
+2023,Baku,1101,sargeant,SAR,14,16,3,4,lar.Media_baja,lle.Baja
+2023,Baku,1101,hulkenberg,HUL,17,17,4,4,lar.Baja,lle.Baja
+2023,Baku,1101,bottas,BOT,13,18,3,4,lar.Media_baja,lle.Baja
+2023,Baku,1101,zhou,ZHO,15,0,3,,lar.Media_baja,
+2023,Baku,1101,de_vries,DEV,18,0,4,,lar.Baja,
+2023,Miami,1102,max_verstappen,VER,9,1,2,1,lar.Media_alta,lle.Alta
+2023,Miami,1102,perez,PER,1,2,1,1,lar.Alta,lle.Alta
+2023,Miami,1102,alonso,ALO,2,3,1,1,lar.Alta,lle.Alta
+2023,Miami,1102,russell,RUS,6,4,2,1,lar.Media_alta,lle.Alta
+2023,Miami,1102,sainz,SAI,3,5,1,1,lar.Alta,lle.Alta
+2023,Miami,1102,hamilton,HAM,13,6,3,2,lar.Media_baja,lle.Media_alta
+2023,Miami,1102,leclerc,LEC,7,7,2,2,lar.Media_alta,lle.Media_alta
+2023,Miami,1102,gasly,GAS,5,8,1,2,lar.Alta,lle.Media_alta
+2023,Miami,1102,ocon,OCO,8,9,2,2,lar.Media_alta,lle.Media_alta
+2023,Miami,1102,kevin_magnussen,MAG,4,10,1,2,lar.Alta,lle.Media_alta
+2023,Miami,1102,tsunoda,TSU,17,11,4,3,lar.Baja,lle.Media_baja
+2023,Miami,1102,stroll,STR,18,12,4,3,lar.Baja,lle.Media_baja
+2023,Miami,1102,bottas,BOT,10,13,2,3,lar.Media_alta,lle.Media_baja
+2023,Miami,1102,albon,ALB,11,14,3,3,lar.Media_baja,lle.Media_baja
+2023,Miami,1102,hulkenberg,HUL,12,15,3,3,lar.Media_baja,lle.Media_baja
+2023,Miami,1102,zhou,ZHO,14,16,3,4,lar.Media_baja,lle.Baja
+2023,Miami,1102,norris,NOR,16,17,4,4,lar.Baja,lle.Baja
+2023,Miami,1102,de_vries,DEV,15,18,3,4,lar.Media_baja,lle.Baja
+2023,Miami,1102,piastri,PIA,19,19,4,4,lar.Baja,lle.Baja
+2023,Miami,1102,sargeant,SAR,20,20,4,4,lar.Baja,lle.Baja
+2023,Monte-Carlo,1104,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2023,Monte-Carlo,1104,alonso,ALO,2,2,1,1,lar.Alta,lle.Alta
+2023,Monte-Carlo,1104,ocon,OCO,3,3,1,1,lar.Alta,lle.Alta
+2023,Monte-Carlo,1104,hamilton,HAM,5,4,1,1,lar.Alta,lle.Alta
+2023,Monte-Carlo,1104,russell,RUS,8,5,2,1,lar.Media_alta,lle.Alta
+2023,Monte-Carlo,1104,leclerc,LEC,6,6,2,2,lar.Media_alta,lle.Media_alta
+2023,Monte-Carlo,1104,gasly,GAS,7,7,2,2,lar.Media_alta,lle.Media_alta
+2023,Monte-Carlo,1104,sainz,SAI,4,8,1,2,lar.Alta,lle.Media_alta
+2023,Monte-Carlo,1104,norris,NOR,10,9,2,2,lar.Media_alta,lle.Media_alta
+2023,Monte-Carlo,1104,piastri,PIA,11,10,3,2,lar.Media_baja,lle.Media_alta
+2023,Monte-Carlo,1104,bottas,BOT,15,11,3,3,lar.Media_baja,lle.Media_baja
+2023,Monte-Carlo,1104,de_vries,DEV,12,12,3,3,lar.Media_baja,lle.Media_baja
+2023,Monte-Carlo,1104,zhou,ZHO,19,13,4,3,lar.Baja,lle.Media_baja
+2023,Monte-Carlo,1104,albon,ALB,13,14,3,3,lar.Media_baja,lle.Media_baja
+2023,Monte-Carlo,1104,tsunoda,TSU,9,15,2,3,lar.Media_alta,lle.Media_baja
+2023,Monte-Carlo,1104,perez,PER,20,16,4,4,lar.Baja,lle.Baja
+2023,Monte-Carlo,1104,hulkenberg,HUL,18,17,4,4,lar.Baja,lle.Baja
+2023,Monte-Carlo,1104,sargeant,SAR,16,18,4,4,lar.Baja,lle.Baja
+2023,Monte-Carlo,1104,kevin_magnussen,MAG,17,0,4,,lar.Baja,
+2023,Monte-Carlo,1104,stroll,STR,14,0,3,,lar.Media_baja,
+2023,Montmeló,1105,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2023,Montmeló,1105,hamilton,HAM,4,2,1,1,lar.Alta,lle.Alta
+2023,Montmeló,1105,russell,RUS,12,3,3,1,lar.Media_baja,lle.Alta
+2023,Montmeló,1105,perez,PER,11,4,3,1,lar.Media_baja,lle.Alta
+2023,Montmeló,1105,sainz,SAI,2,5,1,1,lar.Alta,lle.Alta
+2023,Montmeló,1105,stroll,STR,5,6,1,2,lar.Alta,lle.Media_alta
+2023,Montmeló,1105,alonso,ALO,8,7,2,2,lar.Media_alta,lle.Media_alta
+2023,Montmeló,1105,ocon,OCO,6,8,2,2,lar.Media_alta,lle.Media_alta
+2023,Montmeló,1105,zhou,ZHO,13,9,3,2,lar.Media_baja,lle.Media_alta
+2023,Montmeló,1105,gasly,GAS,10,10,2,2,lar.Media_alta,lle.Media_alta
+2023,Montmeló,1105,leclerc,LEC,19,11,4,3,lar.Baja,lle.Media_baja
+2023,Montmeló,1105,tsunoda,TSU,15,12,3,3,lar.Media_baja,lle.Media_baja
+2023,Montmeló,1105,piastri,PIA,9,13,2,3,lar.Media_alta,lle.Media_baja
+2023,Montmeló,1105,de_vries,DEV,14,14,3,3,lar.Media_baja,lle.Media_baja
+2023,Montmeló,1105,hulkenberg,HUL,7,15,2,3,lar.Media_alta,lle.Media_baja
+2023,Montmeló,1105,albon,ALB,18,16,4,4,lar.Baja,lle.Baja
+2023,Montmeló,1105,norris,NOR,3,17,1,4,lar.Alta,lle.Baja
+2023,Montmeló,1105,kevin_magnussen,MAG,17,18,4,4,lar.Baja,lle.Baja
+2023,Montmeló,1105,bottas,BOT,16,19,4,4,lar.Baja,lle.Baja
+2023,Montmeló,1105,sargeant,SAR,20,20,4,4,lar.Baja,lle.Baja
+2023,Montreal,1106,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2023,Montreal,1106,alonso,ALO,2,2,1,1,lar.Alta,lle.Alta
+2023,Montreal,1106,hamilton,HAM,3,3,1,1,lar.Alta,lle.Alta
+2023,Montreal,1106,leclerc,LEC,10,4,2,1,lar.Media_alta,lle.Alta
+2023,Montreal,1106,sainz,SAI,11,5,3,1,lar.Media_baja,lle.Alta
+2023,Montreal,1106,perez,PER,12,6,3,2,lar.Media_baja,lle.Media_alta
+2023,Montreal,1106,albon,ALB,9,7,2,2,lar.Media_alta,lle.Media_alta
+2023,Montreal,1106,ocon,OCO,6,8,2,2,lar.Media_alta,lle.Media_alta
+2023,Montreal,1106,stroll,STR,16,9,4,2,lar.Baja,lle.Media_alta
+2023,Montreal,1106,bottas,BOT,14,10,3,2,lar.Media_baja,lle.Media_alta
+2023,Montreal,1106,piastri,PIA,8,11,2,3,lar.Media_alta,lle.Media_baja
+2023,Montreal,1106,gasly,GAS,15,12,3,3,lar.Media_baja,lle.Media_baja
+2023,Montreal,1106,norris,NOR,7,13,2,3,lar.Media_alta,lle.Media_baja
+2023,Montreal,1106,tsunoda,TSU,19,14,4,3,lar.Baja,lle.Media_baja
+2023,Montreal,1106,hulkenberg,HUL,5,15,1,3,lar.Alta,lle.Media_baja
+2023,Montreal,1106,zhou,ZHO,20,16,4,4,lar.Baja,lle.Baja
+2023,Montreal,1106,kevin_magnussen,MAG,13,17,3,4,lar.Media_baja,lle.Baja
+2023,Montreal,1106,de_vries,DEV,17,18,4,4,lar.Baja,lle.Baja
+2023,Montreal,1106,russell,RUS,4,0,1,,lar.Alta,
+2023,Montreal,1106,sargeant,SAR,18,0,4,,lar.Baja,
+2023,Spielberg,1107,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2023,Spielberg,1107,leclerc,LEC,2,2,1,1,lar.Alta,lle.Alta
+2023,Spielberg,1107,perez,PER,15,3,3,1,lar.Media_baja,lle.Alta
+2023,Spielberg,1107,norris,NOR,4,4,1,1,lar.Alta,lle.Alta
+2023,Spielberg,1107,alonso,ALO,7,5,2,1,lar.Media_alta,lle.Alta
+2023,Spielberg,1107,sainz,SAI,3,6,1,2,lar.Alta,lle.Media_alta
+2023,Spielberg,1107,russell,RUS,11,7,3,2,lar.Media_baja,lle.Media_alta
+2023,Spielberg,1107,hamilton,HAM,5,8,1,2,lar.Alta,lle.Media_alta
+2023,Spielberg,1107,stroll,STR,6,9,2,2,lar.Media_alta,lle.Media_alta
+2023,Spielberg,1107,gasly,GAS,9,10,2,2,lar.Media_alta,lle.Media_alta
+2023,Spielberg,1107,albon,ALB,10,11,2,3,lar.Media_alta,lle.Media_baja
+2023,Spielberg,1107,zhou,ZHO,17,12,4,3,lar.Baja,lle.Media_baja
+2023,Spielberg,1107,sargeant,SAR,18,13,4,3,lar.Baja,lle.Media_baja
+2023,Spielberg,1107,ocon,OCO,12,14,3,3,lar.Media_baja,lle.Media_baja
+2023,Spielberg,1107,bottas,BOT,14,15,3,3,lar.Media_baja,lle.Media_baja
+2023,Spielberg,1107,piastri,PIA,13,16,3,4,lar.Media_baja,lle.Baja
+2023,Spielberg,1107,de_vries,DEV,21,17,,4,,lle.Baja
+2023,Spielberg,1107,kevin_magnussen,MAG,21,18,,4,,lle.Baja
+2023,Spielberg,1107,tsunoda,TSU,16,19,4,4,lar.Baja,lle.Baja
+2023,Spielberg,1107,hulkenberg,HUL,8,0,2,,lar.Media_alta,
+2023,Silverstone,1108,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2023,Silverstone,1108,norris,NOR,2,2,1,1,lar.Alta,lle.Alta
+2023,Silverstone,1108,hamilton,HAM,7,3,2,1,lar.Media_alta,lle.Alta
+2023,Silverstone,1108,piastri,PIA,3,4,1,1,lar.Alta,lle.Alta
+2023,Silverstone,1108,russell,RUS,6,5,2,1,lar.Media_alta,lle.Alta
+2023,Silverstone,1108,perez,PER,15,6,3,2,lar.Media_baja,lle.Media_alta
+2023,Silverstone,1108,alonso,ALO,9,7,2,2,lar.Media_alta,lle.Media_alta
+2023,Silverstone,1108,albon,ALB,8,8,2,2,lar.Media_alta,lle.Media_alta
+2023,Silverstone,1108,leclerc,LEC,4,9,1,2,lar.Alta,lle.Media_alta
+2023,Silverstone,1108,sainz,SAI,5,10,1,2,lar.Alta,lle.Media_alta
+2023,Silverstone,1108,sargeant,SAR,14,11,3,3,lar.Media_baja,lle.Media_baja
+2023,Silverstone,1108,bottas,BOT,20,12,4,3,lar.Baja,lle.Media_baja
+2023,Silverstone,1108,hulkenberg,HUL,11,13,3,3,lar.Media_baja,lle.Media_baja
+2023,Silverstone,1108,stroll,STR,12,14,3,3,lar.Media_baja,lle.Media_baja
+2023,Silverstone,1108,zhou,ZHO,17,15,4,3,lar.Baja,lle.Media_baja
+2023,Silverstone,1108,tsunoda,TSU,16,16,4,4,lar.Baja,lle.Baja
+2023,Silverstone,1108,de_vries,DEV,18,17,4,4,lar.Baja,lle.Baja
+2023,Silverstone,1108,gasly,GAS,10,18,2,4,lar.Media_alta,lle.Baja
+2023,Silverstone,1108,kevin_magnussen,MAG,19,0,4,,lar.Baja,
+2023,Silverstone,1108,ocon,OCO,13,0,3,,lar.Media_baja,
+2023,Budapest,1109,max_verstappen,VER,2,1,1,1,lar.Alta,lle.Alta
+2023,Budapest,1109,norris,NOR,3,2,1,1,lar.Alta,lle.Alta
+2023,Budapest,1109,perez,PER,9,3,2,1,lar.Media_alta,lle.Alta
+2023,Budapest,1109,hamilton,HAM,1,4,1,1,lar.Alta,lle.Alta
+2023,Budapest,1109,piastri,PIA,4,5,1,1,lar.Alta,lle.Alta
+2023,Budapest,1109,russell,RUS,18,6,4,2,lar.Baja,lle.Media_alta
+2023,Budapest,1109,leclerc,LEC,6,7,2,2,lar.Media_alta,lle.Media_alta
+2023,Budapest,1109,sainz,SAI,11,8,3,2,lar.Media_baja,lle.Media_alta
+2023,Budapest,1109,alonso,ALO,8,9,2,2,lar.Media_alta,lle.Media_alta
+2023,Budapest,1109,stroll,STR,14,10,3,2,lar.Media_baja,lle.Media_alta
+2023,Budapest,1109,albon,ALB,16,11,4,3,lar.Baja,lle.Media_baja
+2023,Budapest,1109,bottas,BOT,7,12,2,3,lar.Media_alta,lle.Media_baja
+2023,Budapest,1109,ricciardo,RIC,13,13,3,3,lar.Media_baja,lle.Media_baja
+2023,Budapest,1109,hulkenberg,HUL,10,14,2,3,lar.Media_alta,lle.Media_baja
+2023,Budapest,1109,tsunoda,TSU,17,15,4,3,lar.Baja,lle.Media_baja
+2023,Budapest,1109,zhou,ZHO,5,16,1,4,lar.Alta,lle.Baja
+2023,Budapest,1109,kevin_magnussen,MAG,19,17,4,4,lar.Baja,lle.Baja
+2023,Budapest,1109,sargeant,SAR,20,0,4,,lar.Baja,
+2023,Budapest,1109,ocon,OCO,12,0,3,,lar.Media_baja,
+2023,Budapest,1109,gasly,GAS,15,0,3,,lar.Media_baja,
+2023,Spa,1110,max_verstappen,VER,6,1,2,1,lar.Media_alta,lle.Alta
+2023,Spa,1110,perez,PER,2,2,1,1,lar.Alta,lle.Alta
+2023,Spa,1110,leclerc,LEC,1,3,1,1,lar.Alta,lle.Alta
+2023,Spa,1110,hamilton,HAM,3,4,1,1,lar.Alta,lle.Alta
+2023,Spa,1110,alonso,ALO,9,5,2,1,lar.Media_alta,lle.Alta
+2023,Spa,1110,russell,RUS,8,6,2,2,lar.Media_alta,lle.Media_alta
+2023,Spa,1110,norris,NOR,7,7,2,2,lar.Media_alta,lle.Media_alta
+2023,Spa,1110,ocon,OCO,14,8,3,2,lar.Media_baja,lle.Media_alta
+2023,Spa,1110,stroll,STR,10,9,2,2,lar.Media_alta,lle.Media_alta
+2023,Spa,1110,tsunoda,TSU,11,10,3,2,lar.Media_baja,lle.Media_alta
+2023,Spa,1110,gasly,GAS,12,11,3,3,lar.Media_baja,lle.Media_baja
+2023,Spa,1110,bottas,BOT,13,12,3,3,lar.Media_baja,lle.Media_baja
+2023,Spa,1110,zhou,ZHO,17,13,4,3,lar.Baja,lle.Media_baja
+2023,Spa,1110,albon,ALB,15,14,3,3,lar.Media_baja,lle.Media_baja
+2023,Spa,1110,kevin_magnussen,MAG,16,15,4,3,lar.Baja,lle.Media_baja
+2023,Spa,1110,ricciardo,RIC,19,16,4,4,lar.Baja,lle.Baja
+2023,Spa,1110,sargeant,SAR,18,17,4,4,lar.Baja,lle.Baja
+2023,Spa,1110,hulkenberg,HUL,21,18,,4,,lle.Baja
+2023,Spa,1110,sainz,SAI,4,0,1,,lar.Alta,
+2023,Spa,1110,piastri,PIA,5,0,1,,lar.Alta,
+2023,Zandvoort,1111,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2023,Zandvoort,1111,alonso,ALO,5,2,1,1,lar.Alta,lle.Alta
+2023,Zandvoort,1111,gasly,GAS,12,3,3,1,lar.Media_baja,lle.Alta
+2023,Zandvoort,1111,perez,PER,7,4,2,1,lar.Media_alta,lle.Alta
+2023,Zandvoort,1111,sainz,SAI,6,5,2,1,lar.Media_alta,lle.Alta
+2023,Zandvoort,1111,hamilton,HAM,13,6,3,2,lar.Media_baja,lle.Media_alta
+2023,Zandvoort,1111,norris,NOR,2,7,1,2,lar.Alta,lle.Media_alta
+2023,Zandvoort,1111,albon,ALB,4,8,1,2,lar.Alta,lle.Media_alta
+2023,Zandvoort,1111,piastri,PIA,8,9,2,2,lar.Media_alta,lle.Media_alta
+2023,Zandvoort,1111,ocon,OCO,16,10,4,2,lar.Baja,lle.Media_alta
+2023,Zandvoort,1111,stroll,STR,11,11,3,3,lar.Media_baja,lle.Media_baja
+2023,Zandvoort,1111,hulkenberg,HUL,14,12,3,3,lar.Media_baja,lle.Media_baja
+2023,Zandvoort,1111,lawson,LAW,19,13,4,3,lar.Baja,lle.Media_baja
+2023,Zandvoort,1111,bottas,BOT,18,14,4,3,lar.Baja,lle.Media_baja
+2023,Zandvoort,1111,tsunoda,TSU,17,15,4,3,lar.Baja,lle.Media_baja
+2023,Zandvoort,1111,kevin_magnussen,MAG,21,16,,4,,lle.Baja
+2023,Zandvoort,1111,russell,RUS,3,17,1,4,lar.Alta,lle.Baja
+2023,Zandvoort,1111,zhou,ZHO,15,0,3,,lar.Media_baja,
+2023,Zandvoort,1111,leclerc,LEC,9,0,2,,lar.Media_alta,
+2023,Zandvoort,1111,sargeant,SAR,10,0,2,,lar.Media_alta,
+2023,Monza,1112,max_verstappen,VER,2,1,1,1,lar.Alta,lle.Alta
+2023,Monza,1112,perez,PER,5,2,1,1,lar.Alta,lle.Alta
+2023,Monza,1112,sainz,SAI,1,3,1,1,lar.Alta,lle.Alta
+2023,Monza,1112,leclerc,LEC,3,4,1,1,lar.Alta,lle.Alta
+2023,Monza,1112,russell,RUS,4,5,1,1,lar.Alta,lle.Alta
+2023,Monza,1112,hamilton,HAM,8,6,2,2,lar.Media_alta,lle.Media_alta
+2023,Monza,1112,albon,ALB,6,7,2,2,lar.Media_alta,lle.Media_alta
+2023,Monza,1112,norris,NOR,9,8,2,2,lar.Media_alta,lle.Media_alta
+2023,Monza,1112,alonso,ALO,10,9,2,2,lar.Media_alta,lle.Media_alta
+2023,Monza,1112,bottas,BOT,14,10,3,2,lar.Media_baja,lle.Media_alta
+2023,Monza,1112,lawson,LAW,12,11,3,3,lar.Media_baja,lle.Media_baja
+2023,Monza,1112,piastri,PIA,7,12,2,3,lar.Media_alta,lle.Media_baja
+2023,Monza,1112,sargeant,SAR,15,13,3,3,lar.Media_baja,lle.Media_baja
+2023,Monza,1112,zhou,ZHO,16,14,4,3,lar.Baja,lle.Media_baja
+2023,Monza,1112,gasly,GAS,17,15,4,3,lar.Baja,lle.Media_baja
+2023,Monza,1112,stroll,STR,20,16,4,4,lar.Baja,lle.Baja
+2023,Monza,1112,hulkenberg,HUL,13,17,3,4,lar.Media_baja,lle.Baja
+2023,Monza,1112,kevin_magnussen,MAG,19,18,4,4,lar.Baja,lle.Baja
+2023,Monza,1112,ocon,OCO,18,0,4,,lar.Baja,
+2023,Monza,1112,tsunoda,TSU,11,0,3,,lar.Media_baja,
+2023,Marina Bay,1113,sainz,SAI,1,1,1,1,lar.Alta,lle.Alta
+2023,Marina Bay,1113,norris,NOR,4,2,1,1,lar.Alta,lle.Alta
+2023,Marina Bay,1113,hamilton,HAM,5,3,1,1,lar.Alta,lle.Alta
+2023,Marina Bay,1113,leclerc,LEC,3,4,1,1,lar.Alta,lle.Alta
+2023,Marina Bay,1113,max_verstappen,VER,11,5,3,1,lar.Media_baja,lle.Alta
+2023,Marina Bay,1113,gasly,GAS,12,6,3,2,lar.Media_baja,lle.Media_alta
+2023,Marina Bay,1113,piastri,PIA,17,7,4,2,lar.Baja,lle.Media_alta
+2023,Marina Bay,1113,perez,PER,13,8,3,2,lar.Media_baja,lle.Media_alta
+2023,Marina Bay,1113,lawson,LAW,10,9,2,2,lar.Media_alta,lle.Media_alta
+2023,Marina Bay,1113,kevin_magnussen,MAG,6,10,2,2,lar.Media_alta,lle.Media_alta
+2023,Marina Bay,1113,albon,ALB,14,11,3,3,lar.Media_baja,lle.Media_baja
+2023,Marina Bay,1113,zhou,ZHO,21,12,,3,,lle.Media_baja
+2023,Marina Bay,1113,hulkenberg,HUL,9,13,2,3,lar.Media_alta,lle.Media_baja
+2023,Marina Bay,1113,sargeant,SAR,18,14,4,3,lar.Baja,lle.Media_baja
+2023,Marina Bay,1113,alonso,ALO,7,15,2,3,lar.Media_alta,lle.Media_baja
+2023,Marina Bay,1113,russell,RUS,2,16,1,4,lar.Alta,lle.Baja
+2023,Marina Bay,1113,bottas,BOT,16,0,4,,lar.Baja,
+2023,Marina Bay,1113,ocon,OCO,8,0,2,,lar.Media_alta,
+2023,Marina Bay,1113,tsunoda,TSU,15,0,3,,lar.Media_baja,
+2023,Marina Bay,1113,stroll,STR,0,0,,,,
+2023,Suzuka,1114,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2023,Suzuka,1114,norris,NOR,3,2,1,1,lar.Alta,lle.Alta
+2023,Suzuka,1114,piastri,PIA,2,3,1,1,lar.Alta,lle.Alta
+2023,Suzuka,1114,leclerc,LEC,4,4,1,1,lar.Alta,lle.Alta
+2023,Suzuka,1114,hamilton,HAM,7,5,2,1,lar.Media_alta,lle.Alta
+2023,Suzuka,1114,sainz,SAI,6,6,2,2,lar.Media_alta,lle.Media_alta
+2023,Suzuka,1114,russell,RUS,8,7,2,2,lar.Media_alta,lle.Media_alta
+2023,Suzuka,1114,alonso,ALO,10,8,2,2,lar.Media_alta,lle.Media_alta
+2023,Suzuka,1114,ocon,OCO,14,9,3,2,lar.Media_baja,lle.Media_alta
+2023,Suzuka,1114,gasly,GAS,12,10,3,2,lar.Media_baja,lle.Media_alta
+2023,Suzuka,1114,lawson,LAW,11,11,3,3,lar.Media_baja,lle.Media_baja
+2023,Suzuka,1114,tsunoda,TSU,9,12,2,3,lar.Media_alta,lle.Media_baja
+2023,Suzuka,1114,zhou,ZHO,19,13,4,3,lar.Baja,lle.Media_baja
+2023,Suzuka,1114,hulkenberg,HUL,18,14,4,3,lar.Baja,lle.Media_baja
+2023,Suzuka,1114,kevin_magnussen,MAG,15,15,3,3,lar.Media_baja,lle.Media_baja
+2023,Suzuka,1114,albon,ALB,13,0,3,,lar.Media_baja,
+2023,Suzuka,1114,sargeant,SAR,21,0,,,,
+2023,Suzuka,1114,stroll,STR,17,0,4,,lar.Baja,
+2023,Suzuka,1114,perez,PER,5,0,1,,lar.Alta,
+2023,Suzuka,1114,bottas,BOT,16,0,4,,lar.Baja,
+2023,Al Daayen,1115,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2023,Al Daayen,1115,piastri,PIA,6,2,2,1,lar.Media_alta,lle.Alta
+2023,Al Daayen,1115,norris,NOR,10,3,2,1,lar.Media_alta,lle.Alta
+2023,Al Daayen,1115,russell,RUS,2,4,1,1,lar.Alta,lle.Alta
+2023,Al Daayen,1115,leclerc,LEC,5,5,1,1,lar.Alta,lle.Alta
+2023,Al Daayen,1115,alonso,ALO,4,6,1,2,lar.Alta,lle.Media_alta
+2023,Al Daayen,1115,ocon,OCO,8,7,2,2,lar.Media_alta,lle.Media_alta
+2023,Al Daayen,1115,bottas,BOT,9,8,2,2,lar.Media_alta,lle.Media_alta
+2023,Al Daayen,1115,zhou,ZHO,19,9,4,2,lar.Baja,lle.Media_alta
+2023,Al Daayen,1115,perez,PER,21,10,,2,,lle.Media_alta
+2023,Al Daayen,1115,stroll,STR,16,11,4,3,lar.Baja,lle.Media_baja
+2023,Al Daayen,1115,gasly,GAS,7,12,2,3,lar.Media_alta,lle.Media_baja
+2023,Al Daayen,1115,albon,ALB,13,13,3,3,lar.Media_baja,lle.Media_baja
+2023,Al Daayen,1115,kevin_magnussen,MAG,18,14,4,3,lar.Baja,lle.Media_baja
+2023,Al Daayen,1115,tsunoda,TSU,11,15,3,3,lar.Media_baja,lle.Media_baja
+2023,Al Daayen,1115,hulkenberg,HUL,14,16,3,4,lar.Media_baja,lle.Baja
+2023,Al Daayen,1115,lawson,LAW,17,17,4,4,lar.Baja,lle.Baja
+2023,Al Daayen,1115,sargeant,SAR,15,0,3,,lar.Media_baja,
+2023,Al Daayen,1115,hamilton,HAM,3,0,1,,lar.Alta,
+2023,Al Daayen,1115,sainz,SAI,12,0,3,,lar.Media_baja,
+2023,Austin,1116,max_verstappen,VER,6,1,2,1,lar.Media_alta,lle.Alta
+2023,Austin,1116,norris,NOR,2,2,1,1,lar.Alta,lle.Alta
+2023,Austin,1116,sainz,SAI,4,3,1,1,lar.Alta,lle.Alta
+2023,Austin,1116,perez,PER,9,4,2,1,lar.Media_alta,lle.Alta
+2023,Austin,1116,russell,RUS,5,5,1,1,lar.Alta,lle.Alta
+2023,Austin,1116,gasly,GAS,7,6,2,2,lar.Media_alta,lle.Media_alta
+2023,Austin,1116,stroll,STR,21,7,,2,,lle.Media_alta
+2023,Austin,1116,tsunoda,TSU,11,8,3,2,lar.Media_baja,lle.Media_alta
+2023,Austin,1116,albon,ALB,15,9,3,2,lar.Media_baja,lle.Media_alta
+2023,Austin,1116,sargeant,SAR,16,10,4,2,lar.Baja,lle.Media_alta
+2023,Austin,1116,hulkenberg,HUL,21,11,,3,,lle.Media_baja
+2023,Austin,1116,bottas,BOT,13,12,3,3,lar.Media_baja,lle.Media_baja
+2023,Austin,1116,zhou,ZHO,12,13,3,3,lar.Media_baja,lle.Media_baja
+2023,Austin,1116,kevin_magnussen,MAG,21,14,,3,,lle.Media_baja
+2023,Austin,1116,ricciardo,RIC,14,15,3,3,lar.Media_baja,lle.Media_baja
+2023,Austin,1116,alonso,ALO,21,0,,,,
+2023,Austin,1116,piastri,PIA,10,0,2,,lar.Media_alta,
+2023,Austin,1116,ocon,OCO,8,0,2,,lar.Media_alta,
+2023,Austin,1116,hamilton,HAM,3,0,1,,lar.Alta,
+2023,Austin,1116,leclerc,LEC,1,0,1,,lar.Alta,
+2023,Mexico City,1117,max_verstappen,VER,3,1,1,1,lar.Alta,lle.Alta
+2023,Mexico City,1117,hamilton,HAM,6,2,2,1,lar.Media_alta,lle.Alta
+2023,Mexico City,1117,leclerc,LEC,1,3,1,1,lar.Alta,lle.Alta
+2023,Mexico City,1117,sainz,SAI,2,4,1,1,lar.Alta,lle.Alta
+2023,Mexico City,1117,norris,NOR,17,5,4,1,lar.Baja,lle.Alta
+2023,Mexico City,1117,russell,RUS,8,6,2,2,lar.Media_alta,lle.Media_alta
+2023,Mexico City,1117,ricciardo,RIC,4,7,1,2,lar.Alta,lle.Media_alta
+2023,Mexico City,1117,piastri,PIA,7,8,2,2,lar.Media_alta,lle.Media_alta
+2023,Mexico City,1117,albon,ALB,14,9,3,2,lar.Media_baja,lle.Media_alta
+2023,Mexico City,1117,ocon,OCO,15,10,3,2,lar.Media_baja,lle.Media_alta
+2023,Mexico City,1117,gasly,GAS,11,11,3,3,lar.Media_baja,lle.Media_baja
+2023,Mexico City,1117,tsunoda,TSU,18,12,4,3,lar.Baja,lle.Media_baja
+2023,Mexico City,1117,hulkenberg,HUL,12,13,3,3,lar.Media_baja,lle.Media_baja
+2023,Mexico City,1117,zhou,ZHO,10,14,2,3,lar.Media_alta,lle.Media_baja
+2023,Mexico City,1117,bottas,BOT,9,15,2,3,lar.Media_alta,lle.Media_baja
+2023,Mexico City,1117,sargeant,SAR,19,16,4,4,lar.Baja,lle.Baja
+2023,Mexico City,1117,stroll,STR,21,17,,4,,lle.Baja
+2023,Mexico City,1117,alonso,ALO,13,0,3,,lar.Media_baja,
+2023,Mexico City,1117,kevin_magnussen,MAG,16,0,4,,lar.Baja,
+2023,Mexico City,1117,perez,PER,5,0,1,,lar.Alta,
+2023,São Paulo,1118,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2023,São Paulo,1118,norris,NOR,6,2,2,1,lar.Media_alta,lle.Alta
+2023,São Paulo,1118,alonso,ALO,4,3,1,1,lar.Alta,lle.Alta
+2023,São Paulo,1118,perez,PER,9,4,2,1,lar.Media_alta,lle.Alta
+2023,São Paulo,1118,stroll,STR,3,5,1,1,lar.Alta,lle.Alta
+2023,São Paulo,1118,sainz,SAI,7,6,2,2,lar.Media_alta,lle.Media_alta
+2023,São Paulo,1118,gasly,GAS,15,7,3,2,lar.Media_baja,lle.Media_alta
+2023,São Paulo,1118,hamilton,HAM,5,8,1,2,lar.Alta,lle.Media_alta
+2023,São Paulo,1118,tsunoda,TSU,16,9,4,2,lar.Baja,lle.Media_alta
+2023,São Paulo,1118,ocon,OCO,14,10,3,2,lar.Media_baja,lle.Media_alta
+2023,São Paulo,1118,sargeant,SAR,19,11,4,3,lar.Baja,lle.Media_baja
+2023,São Paulo,1118,hulkenberg,HUL,11,12,3,3,lar.Media_baja,lle.Media_baja
+2023,São Paulo,1118,ricciardo,RIC,17,13,4,3,lar.Baja,lle.Media_baja
+2023,São Paulo,1118,piastri,PIA,10,14,2,3,lar.Media_alta,lle.Media_baja
+2023,São Paulo,1118,russell,RUS,8,0,2,,lar.Media_alta,
+2023,São Paulo,1118,bottas,BOT,18,0,4,,lar.Baja,
+2023,São Paulo,1118,zhou,ZHO,20,0,4,,lar.Baja,
+2023,São Paulo,1118,kevin_magnussen,MAG,12,0,3,,lar.Media_baja,
+2023,São Paulo,1118,albon,ALB,13,0,3,,lar.Media_baja,
+2023,São Paulo,1118,leclerc,LEC,2,0,1,,lar.Alta,
+2023,Las Vegas,1119,max_verstappen,VER,2,1,1,1,lar.Alta,lle.Alta
+2023,Las Vegas,1119,leclerc,LEC,1,2,1,1,lar.Alta,lle.Alta
+2023,Las Vegas,1119,perez,PER,11,3,3,1,lar.Media_baja,lle.Alta
+2023,Las Vegas,1119,ocon,OCO,16,4,4,1,lar.Baja,lle.Alta
+2023,Las Vegas,1119,stroll,STR,19,5,4,1,lar.Baja,lle.Alta
+2023,Las Vegas,1119,sainz,SAI,12,6,3,2,lar.Media_baja,lle.Media_alta
+2023,Las Vegas,1119,hamilton,HAM,10,7,2,2,lar.Media_alta,lle.Media_alta
+2023,Las Vegas,1119,russell,RUS,3,8,1,2,lar.Alta,lle.Media_alta
+2023,Las Vegas,1119,alonso,ALO,9,9,2,2,lar.Media_alta,lle.Media_alta
+2023,Las Vegas,1119,piastri,PIA,18,10,4,2,lar.Baja,lle.Media_alta
+2023,Las Vegas,1119,gasly,GAS,4,11,1,3,lar.Alta,lle.Media_baja
+2023,Las Vegas,1119,albon,ALB,5,12,1,3,lar.Alta,lle.Media_baja
+2023,Las Vegas,1119,kevin_magnussen,MAG,8,13,2,3,lar.Media_alta,lle.Media_baja
+2023,Las Vegas,1119,ricciardo,RIC,14,14,3,3,lar.Media_baja,lle.Media_baja
+2023,Las Vegas,1119,zhou,ZHO,17,15,4,3,lar.Baja,lle.Media_baja
+2023,Las Vegas,1119,sargeant,SAR,6,16,2,4,lar.Media_alta,lle.Baja
+2023,Las Vegas,1119,bottas,BOT,7,17,2,4,lar.Media_alta,lle.Baja
+2023,Las Vegas,1119,tsunoda,TSU,20,18,4,4,lar.Baja,lle.Baja
+2023,Las Vegas,1119,hulkenberg,HUL,13,19,3,4,lar.Media_baja,lle.Baja
+2023,Las Vegas,1119,norris,NOR,15,0,3,,lar.Media_baja,
+2023,Abu Dhabi,1120,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2023,Abu Dhabi,1120,leclerc,LEC,2,2,1,1,lar.Alta,lle.Alta
+2023,Abu Dhabi,1120,russell,RUS,4,3,1,1,lar.Alta,lle.Alta
+2023,Abu Dhabi,1120,perez,PER,9,4,2,1,lar.Media_alta,lle.Alta
+2023,Abu Dhabi,1120,norris,NOR,5,5,1,1,lar.Alta,lle.Alta
+2023,Abu Dhabi,1120,piastri,PIA,3,6,1,2,lar.Alta,lle.Media_alta
+2023,Abu Dhabi,1120,alonso,ALO,7,7,2,2,lar.Media_alta,lle.Media_alta
+2023,Abu Dhabi,1120,tsunoda,TSU,6,8,2,2,lar.Media_alta,lle.Media_alta
+2023,Abu Dhabi,1120,hamilton,HAM,11,9,3,2,lar.Media_baja,lle.Media_alta
+2023,Abu Dhabi,1120,stroll,STR,13,10,3,2,lar.Media_baja,lle.Media_alta
+2023,Abu Dhabi,1120,ricciardo,RIC,15,11,3,3,lar.Media_baja,lle.Media_baja
+2023,Abu Dhabi,1120,ocon,OCO,12,12,3,3,lar.Media_baja,lle.Media_baja
+2023,Abu Dhabi,1120,gasly,GAS,10,13,2,3,lar.Media_alta,lle.Media_baja
+2023,Abu Dhabi,1120,albon,ALB,14,14,3,3,lar.Media_baja,lle.Media_baja
+2023,Abu Dhabi,1120,hulkenberg,HUL,8,15,2,3,lar.Media_alta,lle.Media_baja
+2023,Abu Dhabi,1120,sargeant,SAR,20,16,4,4,lar.Baja,lle.Baja
+2023,Abu Dhabi,1120,zhou,ZHO,19,17,4,4,lar.Baja,lle.Baja
+2023,Abu Dhabi,1120,sainz,SAI,16,18,4,4,lar.Baja,lle.Baja
+2023,Abu Dhabi,1120,bottas,BOT,18,19,4,4,lar.Baja,lle.Baja
+2023,Abu Dhabi,1120,kevin_magnussen,MAG,17,20,4,4,lar.Baja,lle.Baja
+2024,Sakhir,1121,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2024,Sakhir,1121,perez,PER,5,2,1,1,lar.Alta,lle.Alta
+2024,Sakhir,1121,sainz,SAI,4,3,1,1,lar.Alta,lle.Alta
+2024,Sakhir,1121,leclerc,LEC,2,4,1,1,lar.Alta,lle.Alta
+2024,Sakhir,1121,russell,RUS,3,5,1,1,lar.Alta,lle.Alta
+2024,Sakhir,1121,norris,NOR,7,6,2,2,lar.Media_alta,lle.Media_alta
+2024,Sakhir,1121,hamilton,HAM,9,7,2,2,lar.Media_alta,lle.Media_alta
+2024,Sakhir,1121,piastri,PIA,8,8,2,2,lar.Media_alta,lle.Media_alta
+2024,Sakhir,1121,alonso,ALO,6,9,2,2,lar.Media_alta,lle.Media_alta
+2024,Sakhir,1121,stroll,STR,12,10,3,2,lar.Media_baja,lle.Media_alta
+2024,Sakhir,1121,zhou,ZHO,17,11,4,3,lar.Baja,lle.Media_baja
+2024,Sakhir,1121,kevin_magnussen,MAG,15,12,3,3,lar.Media_baja,lle.Media_baja
+2024,Sakhir,1121,ricciardo,RIC,14,13,3,3,lar.Media_baja,lle.Media_baja
+2024,Sakhir,1121,tsunoda,TSU,11,14,3,3,lar.Media_baja,lle.Media_baja
+2024,Sakhir,1121,albon,ALB,13,15,3,3,lar.Media_baja,lle.Media_baja
+2024,Sakhir,1121,hulkenberg,HUL,10,16,2,4,lar.Media_alta,lle.Baja
+2024,Sakhir,1121,ocon,OCO,19,17,4,4,lar.Baja,lle.Baja
+2024,Sakhir,1121,gasly,GAS,20,18,4,4,lar.Baja,lle.Baja
+2024,Sakhir,1121,bottas,BOT,16,19,4,4,lar.Baja,lle.Baja
+2024,Sakhir,1121,sargeant,SAR,18,20,4,4,lar.Baja,lle.Baja
+2024,Jeddah,1122,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2024,Jeddah,1122,perez,PER,3,2,1,1,lar.Alta,lle.Alta
+2024,Jeddah,1122,leclerc,LEC,2,3,1,1,lar.Alta,lle.Alta
+2024,Jeddah,1122,piastri,PIA,5,4,1,1,lar.Alta,lle.Alta
+2024,Jeddah,1122,alonso,ALO,4,5,1,1,lar.Alta,lle.Alta
+2024,Jeddah,1122,russell,RUS,7,6,2,2,lar.Media_alta,lle.Media_alta
+2024,Jeddah,1122,bearman,BEA,11,7,3,2,lar.Media_baja,lle.Media_alta
+2024,Jeddah,1122,norris,NOR,6,8,2,2,lar.Media_alta,lle.Media_alta
+2024,Jeddah,1122,hamilton,HAM,8,9,2,2,lar.Media_alta,lle.Media_alta
+2024,Jeddah,1122,hulkenberg,HUL,15,10,3,2,lar.Media_baja,lle.Media_alta
+2024,Jeddah,1122,albon,ALB,12,11,3,3,lar.Media_baja,lle.Media_baja
+2024,Jeddah,1122,kevin_magnussen,MAG,13,12,3,3,lar.Media_baja,lle.Media_baja
+2024,Jeddah,1122,ocon,OCO,17,13,4,3,lar.Baja,lle.Media_baja
+2024,Jeddah,1122,sargeant,SAR,19,14,4,3,lar.Baja,lle.Media_baja
+2024,Jeddah,1122,tsunoda,TSU,9,15,2,3,lar.Media_alta,lle.Media_baja
+2024,Jeddah,1122,ricciardo,RIC,14,16,3,4,lar.Media_baja,lle.Baja
+2024,Jeddah,1122,bottas,BOT,16,17,4,4,lar.Baja,lle.Baja
+2024,Jeddah,1122,zhou,ZHO,20,18,4,4,lar.Baja,lle.Baja
+2024,Jeddah,1122,stroll,STR,10,0,2,,lar.Media_alta,
+2024,Jeddah,1122,gasly,GAS,18,0,4,,lar.Baja,
+2024,Melbourne,1123,sainz,SAI,2,1,1,1,lar.Alta,lle.Alta
+2024,Melbourne,1123,leclerc,LEC,4,2,1,1,lar.Alta,lle.Alta
+2024,Melbourne,1123,norris,NOR,3,3,1,1,lar.Alta,lle.Alta
+2024,Melbourne,1123,piastri,PIA,5,4,1,1,lar.Alta,lle.Alta
+2024,Melbourne,1123,perez,PER,6,5,2,1,lar.Media_alta,lle.Alta
+2024,Melbourne,1123,stroll,STR,9,6,2,2,lar.Media_alta,lle.Media_alta
+2024,Melbourne,1123,tsunoda,TSU,8,7,2,2,lar.Media_alta,lle.Media_alta
+2024,Melbourne,1123,alonso,ALO,10,8,2,2,lar.Media_alta,lle.Media_alta
+2024,Melbourne,1123,hulkenberg,HUL,16,9,4,2,lar.Baja,lle.Media_alta
+2024,Melbourne,1123,kevin_magnussen,MAG,14,10,3,2,lar.Media_baja,lle.Media_alta
+2024,Melbourne,1123,albon,ALB,12,11,3,3,lar.Media_baja,lle.Media_baja
+2024,Melbourne,1123,ricciardo,RIC,18,12,4,3,lar.Baja,lle.Media_baja
+2024,Melbourne,1123,gasly,GAS,17,13,4,3,lar.Baja,lle.Media_baja
+2024,Melbourne,1123,bottas,BOT,13,14,3,3,lar.Media_baja,lle.Media_baja
+2024,Melbourne,1123,zhou,ZHO,19,15,4,3,lar.Baja,lle.Media_baja
+2024,Melbourne,1123,ocon,OCO,15,16,3,4,lar.Media_baja,lle.Baja
+2024,Melbourne,1123,russell,RUS,7,17,2,4,lar.Media_alta,lle.Baja
+2024,Melbourne,1123,hamilton,HAM,11,0,3,,lar.Media_baja,
+2024,Melbourne,1123,max_verstappen,VER,1,0,1,,lar.Alta,
+2024,Suzuka,1124,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2024,Suzuka,1124,perez,PER,2,2,1,1,lar.Alta,lle.Alta
+2024,Suzuka,1124,sainz,SAI,4,3,1,1,lar.Alta,lle.Alta
+2024,Suzuka,1124,leclerc,LEC,8,4,2,1,lar.Media_alta,lle.Alta
+2024,Suzuka,1124,norris,NOR,3,5,1,1,lar.Alta,lle.Alta
+2024,Suzuka,1124,alonso,ALO,5,6,1,2,lar.Alta,lle.Media_alta
+2024,Suzuka,1124,russell,RUS,9,7,2,2,lar.Media_alta,lle.Media_alta
+2024,Suzuka,1124,piastri,PIA,6,8,2,2,lar.Media_alta,lle.Media_alta
+2024,Suzuka,1124,hamilton,HAM,7,9,2,2,lar.Media_alta,lle.Media_alta
+2024,Suzuka,1124,tsunoda,TSU,10,10,2,2,lar.Media_alta,lle.Media_alta
+2024,Suzuka,1124,hulkenberg,HUL,12,11,3,3,lar.Media_baja,lle.Media_baja
+2024,Suzuka,1124,stroll,STR,16,12,4,3,lar.Baja,lle.Media_baja
+2024,Suzuka,1124,kevin_magnussen,MAG,18,13,4,3,lar.Baja,lle.Media_baja
+2024,Suzuka,1124,bottas,BOT,13,14,3,3,lar.Media_baja,lle.Media_baja
+2024,Suzuka,1124,ocon,OCO,15,15,3,3,lar.Media_baja,lle.Media_baja
+2024,Suzuka,1124,gasly,GAS,17,16,4,4,lar.Baja,lle.Baja
+2024,Suzuka,1124,sargeant,SAR,19,17,4,4,lar.Baja,lle.Baja
+2024,Suzuka,1124,zhou,ZHO,20,0,4,,lar.Baja,
+2024,Suzuka,1124,ricciardo,RIC,11,0,3,,lar.Media_baja,
+2024,Suzuka,1124,albon,ALB,14,0,3,,lar.Media_baja,
+2024,Shanghai,1125,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2024,Shanghai,1125,norris,NOR,4,2,1,1,lar.Alta,lle.Alta
+2024,Shanghai,1125,perez,PER,2,3,1,1,lar.Alta,lle.Alta
+2024,Shanghai,1125,leclerc,LEC,6,4,2,1,lar.Media_alta,lle.Alta
+2024,Shanghai,1125,sainz,SAI,7,5,2,1,lar.Media_alta,lle.Alta
+2024,Shanghai,1125,russell,RUS,8,6,2,2,lar.Media_alta,lle.Media_alta
+2024,Shanghai,1125,alonso,ALO,3,7,1,2,lar.Alta,lle.Media_alta
+2024,Shanghai,1125,piastri,PIA,5,8,1,2,lar.Alta,lle.Media_alta
+2024,Shanghai,1125,hamilton,HAM,18,9,4,2,lar.Baja,lle.Media_alta
+2024,Shanghai,1125,hulkenberg,HUL,9,10,2,2,lar.Media_alta,lle.Media_alta
+2024,Shanghai,1125,ocon,OCO,13,11,3,3,lar.Media_baja,lle.Media_baja
+2024,Shanghai,1125,albon,ALB,14,12,3,3,lar.Media_baja,lle.Media_baja
+2024,Shanghai,1125,gasly,GAS,15,13,3,3,lar.Media_baja,lle.Media_baja
+2024,Shanghai,1125,zhou,ZHO,16,14,4,3,lar.Baja,lle.Media_baja
+2024,Shanghai,1125,stroll,STR,11,15,3,3,lar.Media_baja,lle.Media_baja
+2024,Shanghai,1125,kevin_magnussen,MAG,17,16,4,4,lar.Baja,lle.Baja
+2024,Shanghai,1125,sargeant,SAR,20,17,4,4,lar.Baja,lle.Baja
+2024,Shanghai,1125,ricciardo,RIC,12,0,3,,lar.Media_baja,
+2024,Shanghai,1125,tsunoda,TSU,19,0,4,,lar.Baja,
+2024,Shanghai,1125,bottas,BOT,10,0,2,,lar.Media_alta,
+2024,Miami,1126,norris,NOR,5,1,1,1,lar.Alta,lle.Alta
+2024,Miami,1126,max_verstappen,VER,1,2,1,1,lar.Alta,lle.Alta
+2024,Miami,1126,leclerc,LEC,2,3,1,1,lar.Alta,lle.Alta
+2024,Miami,1126,perez,PER,4,4,1,1,lar.Alta,lle.Alta
+2024,Miami,1126,sainz,SAI,3,5,1,1,lar.Alta,lle.Alta
+2024,Miami,1126,hamilton,HAM,8,6,2,2,lar.Media_alta,lle.Media_alta
+2024,Miami,1126,tsunoda,TSU,10,7,2,2,lar.Media_alta,lle.Media_alta
+2024,Miami,1126,russell,RUS,7,8,2,2,lar.Media_alta,lle.Media_alta
+2024,Miami,1126,alonso,ALO,15,9,3,2,lar.Media_baja,lle.Media_alta
+2024,Miami,1126,ocon,OCO,13,10,3,2,lar.Media_baja,lle.Media_alta
+2024,Miami,1126,hulkenberg,HUL,9,11,2,3,lar.Media_alta,lle.Media_baja
+2024,Miami,1126,gasly,GAS,12,12,3,3,lar.Media_baja,lle.Media_baja
+2024,Miami,1126,piastri,PIA,6,13,2,3,lar.Media_alta,lle.Media_baja
+2024,Miami,1126,zhou,ZHO,19,14,4,3,lar.Baja,lle.Media_baja
+2024,Miami,1126,ricciardo,RIC,20,15,4,3,lar.Baja,lle.Media_baja
+2024,Miami,1126,bottas,BOT,16,16,4,4,lar.Baja,lle.Baja
+2024,Miami,1126,stroll,STR,11,17,3,4,lar.Media_baja,lle.Baja
+2024,Miami,1126,albon,ALB,14,18,3,4,lar.Media_baja,lle.Baja
+2024,Miami,1126,kevin_magnussen,MAG,18,19,4,4,lar.Baja,lle.Baja
+2024,Miami,1126,sargeant,SAR,17,0,4,,lar.Baja,
+2024,Imola,1127,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2024,Imola,1127,norris,NOR,2,2,1,1,lar.Alta,lle.Alta
+2024,Imola,1127,leclerc,LEC,3,3,1,1,lar.Alta,lle.Alta
+2024,Imola,1127,piastri,PIA,5,4,1,1,lar.Alta,lle.Alta
+2024,Imola,1127,sainz,SAI,4,5,1,1,lar.Alta,lle.Alta
+2024,Imola,1127,hamilton,HAM,8,6,2,2,lar.Media_alta,lle.Media_alta
+2024,Imola,1127,russell,RUS,6,7,2,2,lar.Media_alta,lle.Media_alta
+2024,Imola,1127,perez,PER,11,8,3,2,lar.Media_baja,lle.Media_alta
+2024,Imola,1127,stroll,STR,13,9,3,2,lar.Media_baja,lle.Media_alta
+2024,Imola,1127,tsunoda,TSU,7,10,2,2,lar.Media_alta,lle.Media_alta
+2024,Imola,1127,hulkenberg,HUL,10,11,2,3,lar.Media_alta,lle.Media_baja
+2024,Imola,1127,kevin_magnussen,MAG,18,12,4,3,lar.Baja,lle.Media_baja
+2024,Imola,1127,ricciardo,RIC,9,13,2,3,lar.Media_alta,lle.Media_baja
+2024,Imola,1127,ocon,OCO,12,14,3,3,lar.Media_baja,lle.Media_baja
+2024,Imola,1127,zhou,ZHO,17,15,4,3,lar.Baja,lle.Media_baja
+2024,Imola,1127,gasly,GAS,15,16,3,4,lar.Media_baja,lle.Baja
+2024,Imola,1127,sargeant,SAR,19,17,4,4,lar.Baja,lle.Baja
+2024,Imola,1127,bottas,BOT,16,18,4,4,lar.Baja,lle.Baja
+2024,Imola,1127,alonso,ALO,20,19,4,4,lar.Baja,lle.Baja
+2024,Imola,1127,albon,ALB,14,0,3,,lar.Media_baja,
+2024,Monte-Carlo,1128,leclerc,LEC,1,1,1,1,lar.Alta,lle.Alta
+2024,Monte-Carlo,1128,piastri,PIA,2,2,1,1,lar.Alta,lle.Alta
+2024,Monte-Carlo,1128,sainz,SAI,3,3,1,1,lar.Alta,lle.Alta
+2024,Monte-Carlo,1128,norris,NOR,4,4,1,1,lar.Alta,lle.Alta
+2024,Monte-Carlo,1128,russell,RUS,5,5,1,1,lar.Alta,lle.Alta
+2024,Monte-Carlo,1128,max_verstappen,VER,6,6,2,2,lar.Media_alta,lle.Media_alta
+2024,Monte-Carlo,1128,hamilton,HAM,7,7,2,2,lar.Media_alta,lle.Media_alta
+2024,Monte-Carlo,1128,tsunoda,TSU,8,8,2,2,lar.Media_alta,lle.Media_alta
+2024,Monte-Carlo,1128,albon,ALB,9,9,2,2,lar.Media_alta,lle.Media_alta
+2024,Monte-Carlo,1128,gasly,GAS,10,10,2,2,lar.Media_alta,lle.Media_alta
+2024,Monte-Carlo,1128,alonso,ALO,14,11,3,3,lar.Media_baja,lle.Media_baja
+2024,Monte-Carlo,1128,ricciardo,RIC,12,12,3,3,lar.Media_baja,lle.Media_baja
+2024,Monte-Carlo,1128,bottas,BOT,17,13,4,3,lar.Baja,lle.Media_baja
+2024,Monte-Carlo,1128,stroll,STR,13,14,3,3,lar.Media_baja,lle.Media_baja
+2024,Monte-Carlo,1128,sargeant,SAR,15,15,3,3,lar.Media_baja,lle.Media_baja
+2024,Monte-Carlo,1128,zhou,ZHO,18,16,4,4,lar.Baja,lle.Baja
+2024,Monte-Carlo,1128,ocon,OCO,11,0,3,,lar.Media_baja,
+2024,Monte-Carlo,1128,perez,PER,16,0,4,,lar.Baja,
+2024,Monte-Carlo,1128,hulkenberg,HUL,19,0,4,,lar.Baja,
+2024,Monte-Carlo,1128,kevin_magnussen,MAG,20,0,4,,lar.Baja,
+2024,Montreal,1129,max_verstappen,VER,2,1,1,1,lar.Alta,lle.Alta
+2024,Montreal,1129,norris,NOR,3,2,1,1,lar.Alta,lle.Alta
+2024,Montreal,1129,russell,RUS,1,3,1,1,lar.Alta,lle.Alta
+2024,Montreal,1129,hamilton,HAM,7,4,2,1,lar.Media_alta,lle.Alta
+2024,Montreal,1129,piastri,PIA,4,5,1,1,lar.Alta,lle.Alta
+2024,Montreal,1129,alonso,ALO,6,6,2,2,lar.Media_alta,lle.Media_alta
+2024,Montreal,1129,stroll,STR,9,7,2,2,lar.Media_alta,lle.Media_alta
+2024,Montreal,1129,ricciardo,RIC,5,8,1,2,lar.Alta,lle.Media_alta
+2024,Montreal,1129,gasly,GAS,15,9,3,2,lar.Media_baja,lle.Media_alta
+2024,Montreal,1129,ocon,OCO,18,10,4,2,lar.Baja,lle.Media_alta
+2024,Montreal,1129,hulkenberg,HUL,17,11,4,3,lar.Baja,lle.Media_baja
+2024,Montreal,1129,kevin_magnussen,MAG,14,12,3,3,lar.Media_baja,lle.Media_baja
+2024,Montreal,1129,bottas,BOT,21,13,,3,,lle.Media_baja
+2024,Montreal,1129,tsunoda,TSU,8,14,2,3,lar.Media_alta,lle.Media_baja
+2024,Montreal,1129,zhou,ZHO,21,15,,3,,lle.Media_baja
+2024,Montreal,1129,sainz,SAI,12,0,3,,lar.Media_baja,
+2024,Montreal,1129,albon,ALB,10,0,2,,lar.Media_alta,
+2024,Montreal,1129,perez,PER,16,0,4,,lar.Baja,
+2024,Montreal,1129,leclerc,LEC,11,0,3,,lar.Media_baja,
+2024,Montreal,1129,sargeant,SAR,13,0,3,,lar.Media_baja,
+2024,Montmeló,1130,max_verstappen,VER,2,1,1,1,lar.Alta,lle.Alta
+2024,Montmeló,1130,norris,NOR,1,2,1,1,lar.Alta,lle.Alta
+2024,Montmeló,1130,hamilton,HAM,3,3,1,1,lar.Alta,lle.Alta
+2024,Montmeló,1130,russell,RUS,4,4,1,1,lar.Alta,lle.Alta
+2024,Montmeló,1130,leclerc,LEC,5,5,1,1,lar.Alta,lle.Alta
+2024,Montmeló,1130,sainz,SAI,6,6,2,2,lar.Media_alta,lle.Media_alta
+2024,Montmeló,1130,piastri,PIA,9,7,2,2,lar.Media_alta,lle.Media_alta
+2024,Montmeló,1130,perez,PER,11,8,3,2,lar.Media_baja,lle.Media_alta
+2024,Montmeló,1130,gasly,GAS,7,9,2,2,lar.Media_alta,lle.Media_alta
+2024,Montmeló,1130,ocon,OCO,8,10,2,2,lar.Media_alta,lle.Media_alta
+2024,Montmeló,1130,hulkenberg,HUL,13,11,3,3,lar.Media_baja,lle.Media_baja
+2024,Montmeló,1130,alonso,ALO,10,12,2,3,lar.Media_alta,lle.Media_baja
+2024,Montmeló,1130,zhou,ZHO,15,13,3,3,lar.Media_baja,lle.Media_baja
+2024,Montmeló,1130,stroll,STR,14,14,3,3,lar.Media_baja,lle.Media_baja
+2024,Montmeló,1130,ricciardo,RIC,18,15,4,3,lar.Baja,lle.Media_baja
+2024,Montmeló,1130,bottas,BOT,12,16,3,4,lar.Media_baja,lle.Baja
+2024,Montmeló,1130,kevin_magnussen,MAG,16,17,4,4,lar.Baja,lle.Baja
+2024,Montmeló,1130,albon,ALB,21,18,,4,,lle.Baja
+2024,Montmeló,1130,tsunoda,TSU,17,19,4,4,lar.Baja,lle.Baja
+2024,Montmeló,1130,sargeant,SAR,19,20,4,4,lar.Baja,lle.Baja
+2024,Spielberg,1131,russell,RUS,3,1,1,1,lar.Alta,lle.Alta
+2024,Spielberg,1131,piastri,PIA,7,2,2,1,lar.Media_alta,lle.Alta
+2024,Spielberg,1131,sainz,SAI,4,3,1,1,lar.Alta,lle.Alta
+2024,Spielberg,1131,hamilton,HAM,5,4,1,1,lar.Alta,lle.Alta
+2024,Spielberg,1131,max_verstappen,VER,1,5,1,1,lar.Alta,lle.Alta
+2024,Spielberg,1131,hulkenberg,HUL,9,6,2,2,lar.Media_alta,lle.Media_alta
+2024,Spielberg,1131,perez,PER,8,7,2,2,lar.Media_alta,lle.Media_alta
+2024,Spielberg,1131,kevin_magnussen,MAG,12,8,3,2,lar.Media_baja,lle.Media_alta
+2024,Spielberg,1131,ricciardo,RIC,11,9,3,2,lar.Media_baja,lle.Media_alta
+2024,Spielberg,1131,gasly,GAS,13,10,3,2,lar.Media_baja,lle.Media_alta
+2024,Spielberg,1131,leclerc,LEC,6,11,2,3,lar.Media_alta,lle.Media_baja
+2024,Spielberg,1131,ocon,OCO,10,12,2,3,lar.Media_alta,lle.Media_baja
+2024,Spielberg,1131,stroll,STR,17,13,4,3,lar.Baja,lle.Media_baja
+2024,Spielberg,1131,tsunoda,TSU,14,14,3,3,lar.Media_baja,lle.Media_baja
+2024,Spielberg,1131,albon,ALB,16,15,4,3,lar.Baja,lle.Media_baja
+2024,Spielberg,1131,bottas,BOT,18,16,4,4,lar.Baja,lle.Baja
+2024,Spielberg,1131,zhou,ZHO,20,17,4,4,lar.Baja,lle.Baja
+2024,Spielberg,1131,alonso,ALO,15,18,3,4,lar.Media_baja,lle.Baja
+2024,Spielberg,1131,sargeant,SAR,19,19,4,4,lar.Baja,lle.Baja
+2024,Spielberg,1131,norris,NOR,2,20,1,4,lar.Alta,lle.Baja
+2024,Silverstone,1132,hamilton,HAM,2,1,1,1,lar.Alta,lle.Alta
+2024,Silverstone,1132,max_verstappen,VER,4,2,1,1,lar.Alta,lle.Alta
+2024,Silverstone,1132,norris,NOR,3,3,1,1,lar.Alta,lle.Alta
+2024,Silverstone,1132,piastri,PIA,5,4,1,1,lar.Alta,lle.Alta
+2024,Silverstone,1132,sainz,SAI,7,5,2,1,lar.Media_alta,lle.Alta
+2024,Silverstone,1132,hulkenberg,HUL,6,6,2,2,lar.Media_alta,lle.Media_alta
+2024,Silverstone,1132,stroll,STR,8,7,2,2,lar.Media_alta,lle.Media_alta
+2024,Silverstone,1132,alonso,ALO,10,8,2,2,lar.Media_alta,lle.Media_alta
+2024,Silverstone,1132,albon,ALB,9,9,2,2,lar.Media_alta,lle.Media_alta
+2024,Silverstone,1132,tsunoda,TSU,13,10,3,2,lar.Media_baja,lle.Media_alta
+2024,Silverstone,1132,sargeant,SAR,12,11,3,3,lar.Media_baja,lle.Media_baja
+2024,Silverstone,1132,kevin_magnussen,MAG,17,12,4,3,lar.Baja,lle.Media_baja
+2024,Silverstone,1132,ricciardo,RIC,15,13,3,3,lar.Media_baja,lle.Media_baja
+2024,Silverstone,1132,leclerc,LEC,11,14,3,3,lar.Media_baja,lle.Media_baja
+2024,Silverstone,1132,bottas,BOT,16,15,4,3,lar.Baja,lle.Media_baja
+2024,Silverstone,1132,ocon,OCO,18,16,4,4,lar.Baja,lle.Baja
+2024,Silverstone,1132,perez,PER,21,17,,4,,lle.Baja
+2024,Silverstone,1132,zhou,ZHO,14,18,3,4,lar.Media_baja,lle.Baja
+2024,Silverstone,1132,russell,RUS,1,0,1,,lar.Alta,
+2024,Silverstone,1132,gasly,GAS,19,0,4,,lar.Baja,
+2024,Budapest,1133,piastri,PIA,2,1,1,1,lar.Alta,lle.Alta
+2024,Budapest,1133,norris,NOR,1,2,1,1,lar.Alta,lle.Alta
+2024,Budapest,1133,hamilton,HAM,5,3,1,1,lar.Alta,lle.Alta
+2024,Budapest,1133,leclerc,LEC,6,4,2,1,lar.Media_alta,lle.Alta
+2024,Budapest,1133,max_verstappen,VER,3,5,1,1,lar.Alta,lle.Alta
+2024,Budapest,1133,sainz,SAI,4,6,1,2,lar.Alta,lle.Media_alta
+2024,Budapest,1133,perez,PER,16,7,4,2,lar.Baja,lle.Media_alta
+2024,Budapest,1133,russell,RUS,17,8,4,2,lar.Baja,lle.Media_alta
+2024,Budapest,1133,tsunoda,TSU,10,9,2,2,lar.Media_alta,lle.Media_alta
+2024,Budapest,1133,stroll,STR,8,10,2,2,lar.Media_alta,lle.Media_alta
+2024,Budapest,1133,alonso,ALO,7,11,2,3,lar.Media_alta,lle.Media_baja
+2024,Budapest,1133,ricciardo,RIC,9,12,2,3,lar.Media_alta,lle.Media_baja
+2024,Budapest,1133,hulkenberg,HUL,11,13,3,3,lar.Media_baja,lle.Media_baja
+2024,Budapest,1133,albon,ALB,13,14,3,3,lar.Media_baja,lle.Media_baja
+2024,Budapest,1133,kevin_magnussen,MAG,15,15,3,3,lar.Media_baja,lle.Media_baja
+2024,Budapest,1133,bottas,BOT,12,16,3,4,lar.Media_baja,lle.Baja
+2024,Budapest,1133,sargeant,SAR,14,17,3,4,lar.Media_baja,lle.Baja
+2024,Budapest,1133,ocon,OCO,19,18,4,4,lar.Baja,lle.Baja
+2024,Budapest,1133,zhou,ZHO,18,19,4,4,lar.Baja,lle.Baja
+2024,Budapest,1133,gasly,GAS,21,0,,,,
+2024,Spa,1134,hamilton,HAM,3,1,1,1,lar.Alta,lle.Alta
+2024,Spa,1134,piastri,PIA,5,2,1,1,lar.Alta,lle.Alta
+2024,Spa,1134,leclerc,LEC,1,3,1,1,lar.Alta,lle.Alta
+2024,Spa,1134,max_verstappen,VER,11,4,3,1,lar.Media_baja,lle.Alta
+2024,Spa,1134,norris,NOR,4,5,1,1,lar.Alta,lle.Alta
+2024,Spa,1134,sainz,SAI,7,6,2,2,lar.Media_alta,lle.Media_alta
+2024,Spa,1134,perez,PER,2,7,1,2,lar.Alta,lle.Media_alta
+2024,Spa,1134,alonso,ALO,8,8,2,2,lar.Media_alta,lle.Media_alta
+2024,Spa,1134,ocon,OCO,9,9,2,2,lar.Media_alta,lle.Media_alta
+2024,Spa,1134,ricciardo,RIC,13,10,3,2,lar.Media_baja,lle.Media_alta
+2024,Spa,1134,stroll,STR,15,11,3,3,lar.Media_baja,lle.Media_baja
+2024,Spa,1134,albon,ALB,10,12,2,3,lar.Media_alta,lle.Media_baja
+2024,Spa,1134,gasly,GAS,12,13,3,3,lar.Media_baja,lle.Media_baja
+2024,Spa,1134,kevin_magnussen,MAG,17,14,4,3,lar.Baja,lle.Media_baja
+2024,Spa,1134,bottas,BOT,14,15,3,3,lar.Media_baja,lle.Media_baja
+2024,Spa,1134,tsunoda,TSU,20,16,4,4,lar.Baja,lle.Baja
+2024,Spa,1134,sargeant,SAR,18,17,4,4,lar.Baja,lle.Baja
+2024,Spa,1134,hulkenberg,HUL,16,18,4,4,lar.Baja,lle.Baja
+2024,Spa,1134,zhou,ZHO,19,0,4,,lar.Baja,
+2024,Spa,1134,russell,RUS,6,0,2,,lar.Media_alta,
+2024,Zandvoort,1135,norris,NOR,1,1,1,1,lar.Alta,lle.Alta
+2024,Zandvoort,1135,max_verstappen,VER,2,2,1,1,lar.Alta,lle.Alta
+2024,Zandvoort,1135,leclerc,LEC,6,3,2,1,lar.Media_alta,lle.Alta
+2024,Zandvoort,1135,piastri,PIA,3,4,1,1,lar.Alta,lle.Alta
+2024,Zandvoort,1135,sainz,SAI,10,5,2,1,lar.Media_alta,lle.Alta
+2024,Zandvoort,1135,perez,PER,5,6,1,2,lar.Alta,lle.Media_alta
+2024,Zandvoort,1135,russell,RUS,4,7,1,2,lar.Alta,lle.Media_alta
+2024,Zandvoort,1135,hamilton,HAM,14,8,3,2,lar.Media_baja,lle.Media_alta
+2024,Zandvoort,1135,gasly,GAS,9,9,2,2,lar.Media_alta,lle.Media_alta
+2024,Zandvoort,1135,alonso,ALO,7,10,2,2,lar.Media_alta,lle.Media_alta
+2024,Zandvoort,1135,hulkenberg,HUL,12,11,3,3,lar.Media_baja,lle.Media_baja
+2024,Zandvoort,1135,ricciardo,RIC,13,12,3,3,lar.Media_baja,lle.Media_baja
+2024,Zandvoort,1135,stroll,STR,8,13,2,3,lar.Media_alta,lle.Media_baja
+2024,Zandvoort,1135,albon,ALB,19,14,4,3,lar.Baja,lle.Media_baja
+2024,Zandvoort,1135,ocon,OCO,15,15,3,3,lar.Media_baja,lle.Media_baja
+2024,Zandvoort,1135,sargeant,SAR,18,16,4,4,lar.Baja,lle.Baja
+2024,Zandvoort,1135,tsunoda,TSU,11,17,3,4,lar.Media_baja,lle.Baja
+2024,Zandvoort,1135,kevin_magnussen,MAG,21,18,,4,,lle.Baja
+2024,Zandvoort,1135,bottas,BOT,16,19,4,4,lar.Baja,lle.Baja
+2024,Zandvoort,1135,zhou,ZHO,17,20,4,4,lar.Baja,lle.Baja
+2024,Monza,1136,leclerc,LEC,4,1,1,1,lar.Alta,lle.Alta
+2024,Monza,1136,piastri,PIA,2,2,1,1,lar.Alta,lle.Alta
+2024,Monza,1136,norris,NOR,1,3,1,1,lar.Alta,lle.Alta
+2024,Monza,1136,sainz,SAI,5,4,1,1,lar.Alta,lle.Alta
+2024,Monza,1136,hamilton,HAM,6,5,2,1,lar.Media_alta,lle.Alta
+2024,Monza,1136,max_verstappen,VER,7,6,2,2,lar.Media_alta,lle.Media_alta
+2024,Monza,1136,russell,RUS,3,7,1,2,lar.Alta,lle.Media_alta
+2024,Monza,1136,perez,PER,8,8,2,2,lar.Media_alta,lle.Media_alta
+2024,Monza,1136,albon,ALB,9,9,2,2,lar.Media_alta,lle.Media_alta
+2024,Monza,1136,kevin_magnussen,MAG,13,10,3,2,lar.Media_baja,lle.Media_alta
+2024,Monza,1136,alonso,ALO,11,11,3,3,lar.Media_baja,lle.Media_baja
+2024,Monza,1136,colapinto,COL,18,12,4,3,lar.Baja,lle.Media_baja
+2024,Monza,1136,ricciardo,RIC,12,13,3,3,lar.Media_baja,lle.Media_baja
+2024,Monza,1136,ocon,OCO,15,14,3,3,lar.Media_baja,lle.Media_baja
+2024,Monza,1136,gasly,GAS,14,15,3,3,lar.Media_baja,lle.Media_baja
+2024,Monza,1136,bottas,BOT,19,16,4,4,lar.Baja,lle.Baja
+2024,Monza,1136,hulkenberg,HUL,10,17,2,4,lar.Media_alta,lle.Baja
+2024,Monza,1136,zhou,ZHO,20,18,4,4,lar.Baja,lle.Baja
+2024,Monza,1136,stroll,STR,17,19,4,4,lar.Baja,lle.Baja
+2024,Monza,1136,tsunoda,TSU,16,0,4,,lar.Baja,
+2024,Baku,1137,piastri,PIA,2,1,1,1,lar.Alta,lle.Alta
+2024,Baku,1137,leclerc,LEC,1,2,1,1,lar.Alta,lle.Alta
+2024,Baku,1137,russell,RUS,5,3,1,1,lar.Alta,lle.Alta
+2024,Baku,1137,norris,NOR,15,4,3,1,lar.Media_baja,lle.Alta
+2024,Baku,1137,max_verstappen,VER,6,5,2,1,lar.Media_alta,lle.Alta
+2024,Baku,1137,alonso,ALO,7,6,2,2,lar.Media_alta,lle.Media_alta
+2024,Baku,1137,albon,ALB,9,7,2,2,lar.Media_alta,lle.Media_alta
+2024,Baku,1137,colapinto,COL,8,8,2,2,lar.Media_alta,lle.Media_alta
+2024,Baku,1137,hamilton,HAM,21,9,,2,,lle.Media_alta
+2024,Baku,1137,bearman,BEA,10,10,2,2,lar.Media_alta,lle.Media_alta
+2024,Baku,1137,hulkenberg,HUL,12,11,3,3,lar.Media_baja,lle.Media_baja
+2024,Baku,1137,gasly,GAS,18,12,4,3,lar.Baja,lle.Media_baja
+2024,Baku,1137,ricciardo,RIC,14,13,3,3,lar.Media_baja,lle.Media_baja
+2024,Baku,1137,zhou,ZHO,17,14,4,3,lar.Baja,lle.Media_baja
+2024,Baku,1137,ocon,OCO,21,15,,3,,lle.Media_baja
+2024,Baku,1137,bottas,BOT,16,16,4,4,lar.Baja,lle.Baja
+2024,Baku,1137,perez,PER,4,17,1,4,lar.Alta,lle.Baja
+2024,Baku,1137,sainz,SAI,3,18,1,4,lar.Alta,lle.Baja
+2024,Baku,1137,stroll,STR,13,19,3,4,lar.Media_baja,lle.Baja
+2024,Baku,1137,tsunoda,TSU,11,0,3,,lar.Media_baja,
+2024,Marina Bay,1138,norris,NOR,1,1,1,1,lar.Alta,lle.Alta
+2024,Marina Bay,1138,max_verstappen,VER,2,2,1,1,lar.Alta,lle.Alta
+2024,Marina Bay,1138,piastri,PIA,5,3,1,1,lar.Alta,lle.Alta
+2024,Marina Bay,1138,russell,RUS,4,4,1,1,lar.Alta,lle.Alta
+2024,Marina Bay,1138,leclerc,LEC,9,5,2,1,lar.Media_alta,lle.Alta
+2024,Marina Bay,1138,hamilton,HAM,3,6,1,2,lar.Alta,lle.Media_alta
+2024,Marina Bay,1138,sainz,SAI,10,7,2,2,lar.Media_alta,lle.Media_alta
+2024,Marina Bay,1138,alonso,ALO,7,8,2,2,lar.Media_alta,lle.Media_alta
+2024,Marina Bay,1138,hulkenberg,HUL,6,9,2,2,lar.Media_alta,lle.Media_alta
+2024,Marina Bay,1138,perez,PER,13,10,3,2,lar.Media_baja,lle.Media_alta
+2024,Marina Bay,1138,colapinto,COL,12,11,3,3,lar.Media_baja,lle.Media_baja
+2024,Marina Bay,1138,tsunoda,TSU,8,12,2,3,lar.Media_alta,lle.Media_baja
+2024,Marina Bay,1138,ocon,OCO,15,13,3,3,lar.Media_baja,lle.Media_baja
+2024,Marina Bay,1138,stroll,STR,17,14,4,3,lar.Baja,lle.Media_baja
+2024,Marina Bay,1138,zhou,ZHO,20,15,4,3,lar.Baja,lle.Media_baja
+2024,Marina Bay,1138,bottas,BOT,19,16,4,4,lar.Baja,lle.Baja
+2024,Marina Bay,1138,gasly,GAS,18,17,4,4,lar.Baja,lle.Baja
+2024,Marina Bay,1138,ricciardo,RIC,16,18,4,4,lar.Baja,lle.Baja
+2024,Marina Bay,1138,kevin_magnussen,MAG,14,19,3,4,lar.Media_baja,lle.Baja
+2024,Marina Bay,1138,albon,ALB,11,0,3,,lar.Media_baja,
+2024,Austin,1139,leclerc,LEC,4,1,1,1,lar.Alta,lle.Alta
+2024,Austin,1139,sainz,SAI,3,2,1,1,lar.Alta,lle.Alta
+2024,Austin,1139,max_verstappen,VER,2,3,1,1,lar.Alta,lle.Alta
+2024,Austin,1139,norris,NOR,1,4,1,1,lar.Alta,lle.Alta
+2024,Austin,1139,piastri,PIA,5,5,1,1,lar.Alta,lle.Alta
+2024,Austin,1139,russell,RUS,20,6,4,2,lar.Baja,lle.Media_alta
+2024,Austin,1139,perez,PER,9,7,2,2,lar.Media_alta,lle.Media_alta
+2024,Austin,1139,hulkenberg,HUL,11,8,3,2,lar.Media_baja,lle.Media_alta
+2024,Austin,1139,lawson,LAW,19,9,4,2,lar.Baja,lle.Media_alta
+2024,Austin,1139,colapinto,COL,15,10,3,2,lar.Media_baja,lle.Media_alta
+2024,Austin,1139,kevin_magnussen,MAG,8,11,2,3,lar.Media_alta,lle.Media_baja
+2024,Austin,1139,gasly,GAS,6,12,2,3,lar.Media_alta,lle.Media_baja
+2024,Austin,1139,alonso,ALO,7,13,2,3,lar.Media_alta,lle.Media_baja
+2024,Austin,1139,tsunoda,TSU,10,14,2,3,lar.Media_alta,lle.Media_baja
+2024,Austin,1139,stroll,STR,13,15,3,3,lar.Media_baja,lle.Media_baja
+2024,Austin,1139,albon,ALB,14,16,3,4,lar.Media_baja,lle.Baja
+2024,Austin,1139,bottas,BOT,16,17,4,4,lar.Baja,lle.Baja
+2024,Austin,1139,ocon,OCO,12,18,3,4,lar.Media_baja,lle.Baja
+2024,Austin,1139,zhou,ZHO,18,19,4,4,lar.Baja,lle.Baja
+2024,Austin,1139,hamilton,HAM,17,0,4,,lar.Baja,
+2024,Mexico City,1140,sainz,SAI,1,1,1,1,lar.Alta,lle.Alta
+2024,Mexico City,1140,norris,NOR,3,2,1,1,lar.Alta,lle.Alta
+2024,Mexico City,1140,leclerc,LEC,4,3,1,1,lar.Alta,lle.Alta
+2024,Mexico City,1140,hamilton,HAM,6,4,2,1,lar.Media_alta,lle.Alta
+2024,Mexico City,1140,russell,RUS,5,5,1,1,lar.Alta,lle.Alta
+2024,Mexico City,1140,max_verstappen,VER,2,6,1,2,lar.Alta,lle.Media_alta
+2024,Mexico City,1140,kevin_magnussen,MAG,7,7,2,2,lar.Media_alta,lle.Media_alta
+2024,Mexico City,1140,piastri,PIA,17,8,4,2,lar.Baja,lle.Media_alta
+2024,Mexico City,1140,hulkenberg,HUL,10,9,2,2,lar.Media_alta,lle.Media_alta
+2024,Mexico City,1140,gasly,GAS,8,10,2,2,lar.Media_alta,lle.Media_alta
+2024,Mexico City,1140,stroll,STR,14,11,3,3,lar.Media_baja,lle.Media_baja
+2024,Mexico City,1140,colapinto,COL,16,12,4,3,lar.Baja,lle.Media_baja
+2024,Mexico City,1140,ocon,OCO,21,13,,3,,lle.Media_baja
+2024,Mexico City,1140,bottas,BOT,15,14,3,3,lar.Media_baja,lle.Media_baja
+2024,Mexico City,1140,zhou,ZHO,19,15,4,3,lar.Baja,lle.Media_baja
+2024,Mexico City,1140,lawson,LAW,12,16,3,4,lar.Media_baja,lle.Baja
+2024,Mexico City,1140,perez,PER,18,17,4,4,lar.Baja,lle.Baja
+2024,Mexico City,1140,alonso,ALO,13,0,3,,lar.Media_baja,
+2024,Mexico City,1140,albon,ALB,9,0,2,,lar.Media_alta,
+2024,Mexico City,1140,tsunoda,TSU,11,0,3,,lar.Media_baja,
+2024,São Paulo,1141,max_verstappen,VER,17,1,4,1,lar.Baja,lle.Alta
+2024,São Paulo,1141,ocon,OCO,4,2,1,1,lar.Alta,lle.Alta
+2024,São Paulo,1141,gasly,GAS,13,3,3,1,lar.Media_baja,lle.Alta
+2024,São Paulo,1141,russell,RUS,2,4,1,1,lar.Alta,lle.Alta
+2024,São Paulo,1141,leclerc,LEC,6,5,2,1,lar.Media_alta,lle.Alta
+2024,São Paulo,1141,norris,NOR,1,6,1,2,lar.Alta,lle.Media_alta
+2024,São Paulo,1141,tsunoda,TSU,3,7,1,2,lar.Alta,lle.Media_alta
+2024,São Paulo,1141,piastri,PIA,8,8,2,2,lar.Media_alta,lle.Media_alta
+2024,São Paulo,1141,lawson,LAW,5,9,1,2,lar.Alta,lle.Media_alta
+2024,São Paulo,1141,hamilton,HAM,14,10,3,2,lar.Media_baja,lle.Media_alta
+2024,São Paulo,1141,perez,PER,12,11,3,3,lar.Media_baja,lle.Media_baja
+2024,São Paulo,1141,bearman,BEA,15,12,3,3,lar.Media_baja,lle.Media_baja
+2024,São Paulo,1141,bottas,BOT,11,13,3,3,lar.Media_baja,lle.Media_baja
+2024,São Paulo,1141,alonso,ALO,9,14,2,3,lar.Media_alta,lle.Media_baja
+2024,São Paulo,1141,zhou,ZHO,19,15,4,3,lar.Baja,lle.Media_baja
+2024,São Paulo,1141,sainz,SAI,21,0,,,,
+2024,São Paulo,1141,colapinto,COL,16,0,4,,lar.Baja,
+2024,São Paulo,1141,albon,ALB,7,0,2,,lar.Media_alta,
+2024,São Paulo,1141,stroll,STR,10,0,2,,lar.Media_alta,
+2024,São Paulo,1141,hulkenberg,HUL,17,0,4,,lar.Baja,
+2024,Las Vegas,1142,russell,RUS,1,1,1,1,lar.Alta,lle.Alta
+2024,Las Vegas,1142,hamilton,HAM,10,2,2,1,lar.Media_alta,lle.Alta
+2024,Las Vegas,1142,sainz,SAI,2,3,1,1,lar.Alta,lle.Alta
+2024,Las Vegas,1142,leclerc,LEC,4,4,1,1,lar.Alta,lle.Alta
+2024,Las Vegas,1142,max_verstappen,VER,5,5,1,1,lar.Alta,lle.Alta
+2024,Las Vegas,1142,norris,NOR,6,6,2,2,lar.Media_alta,lle.Media_alta
+2024,Las Vegas,1142,piastri,PIA,8,7,2,2,lar.Media_alta,lle.Media_alta
+2024,Las Vegas,1142,hulkenberg,HUL,9,8,2,2,lar.Media_alta,lle.Media_alta
+2024,Las Vegas,1142,tsunoda,TSU,7,9,2,2,lar.Media_alta,lle.Media_alta
+2024,Las Vegas,1142,perez,PER,15,10,3,2,lar.Media_baja,lle.Media_alta
+2024,Las Vegas,1142,alonso,ALO,16,11,4,3,lar.Baja,lle.Media_baja
+2024,Las Vegas,1142,kevin_magnussen,MAG,12,12,3,3,lar.Media_baja,lle.Media_baja
+2024,Las Vegas,1142,zhou,ZHO,13,13,3,3,lar.Media_baja,lle.Media_baja
+2024,Las Vegas,1142,colapinto,COL,21,14,,3,,lle.Media_baja
+2024,Las Vegas,1142,stroll,STR,18,15,4,3,lar.Baja,lle.Media_baja
+2024,Las Vegas,1142,lawson,LAW,14,16,3,4,lar.Media_baja,lle.Baja
+2024,Las Vegas,1142,ocon,OCO,11,17,3,4,lar.Media_baja,lle.Baja
+2024,Las Vegas,1142,bottas,BOT,19,18,4,4,lar.Baja,lle.Baja
+2024,Las Vegas,1142,albon,ALB,17,0,4,,lar.Baja,
+2024,Las Vegas,1142,gasly,GAS,3,0,1,,lar.Alta,
+2024,Al Daayen,1143,max_verstappen,VER,2,1,1,1,lar.Alta,lle.Alta
+2024,Al Daayen,1143,leclerc,LEC,5,2,1,1,lar.Alta,lle.Alta
+2024,Al Daayen,1143,piastri,PIA,4,3,1,1,lar.Alta,lle.Alta
+2024,Al Daayen,1143,russell,RUS,1,4,1,1,lar.Alta,lle.Alta
+2024,Al Daayen,1143,gasly,GAS,11,5,3,1,lar.Media_baja,lle.Alta
+2024,Al Daayen,1143,sainz,SAI,7,6,2,2,lar.Media_alta,lle.Media_alta
+2024,Al Daayen,1143,alonso,ALO,8,7,2,2,lar.Media_alta,lle.Media_alta
+2024,Al Daayen,1143,zhou,ZHO,12,8,3,2,lar.Media_baja,lle.Media_alta
+2024,Al Daayen,1143,kevin_magnussen,MAG,10,9,2,2,lar.Media_alta,lle.Media_alta
+2024,Al Daayen,1143,norris,NOR,3,10,1,2,lar.Alta,lle.Media_alta
+2024,Al Daayen,1143,bottas,BOT,13,11,3,3,lar.Media_baja,lle.Media_baja
+2024,Al Daayen,1143,hamilton,HAM,6,12,2,3,lar.Media_alta,lle.Media_baja
+2024,Al Daayen,1143,tsunoda,TSU,14,13,3,3,lar.Media_baja,lle.Media_baja
+2024,Al Daayen,1143,lawson,LAW,17,14,4,3,lar.Baja,lle.Media_baja
+2024,Al Daayen,1143,albon,ALB,16,15,4,3,lar.Baja,lle.Media_baja
+2024,Al Daayen,1143,hulkenberg,HUL,18,0,4,,lar.Baja,
+2024,Al Daayen,1143,perez,PER,9,0,2,,lar.Media_alta,
+2024,Al Daayen,1143,stroll,STR,15,0,3,,lar.Media_baja,
+2024,Al Daayen,1143,colapinto,COL,19,0,4,,lar.Baja,
+2024,Al Daayen,1143,ocon,OCO,20,0,4,,lar.Baja,
+2024,Abu Dhabi,1144,norris,NOR,1,1,1,1,lar.Alta,lle.Alta
+2024,Abu Dhabi,1144,sainz,SAI,3,2,1,1,lar.Alta,lle.Alta
+2024,Abu Dhabi,1144,leclerc,LEC,19,3,4,1,lar.Baja,lle.Alta
+2024,Abu Dhabi,1144,hamilton,HAM,16,4,4,1,lar.Baja,lle.Alta
+2024,Abu Dhabi,1144,russell,RUS,6,5,2,1,lar.Media_alta,lle.Alta
+2024,Abu Dhabi,1144,max_verstappen,VER,4,6,1,2,lar.Alta,lle.Media_alta
+2024,Abu Dhabi,1144,gasly,GAS,5,7,1,2,lar.Alta,lle.Media_alta
+2024,Abu Dhabi,1144,hulkenberg,HUL,7,8,2,2,lar.Media_alta,lle.Media_alta
+2024,Abu Dhabi,1144,alonso,ALO,8,9,2,2,lar.Media_alta,lle.Media_alta
+2024,Abu Dhabi,1144,piastri,PIA,2,10,1,2,lar.Alta,lle.Media_alta
+2024,Abu Dhabi,1144,albon,ALB,18,11,4,3,lar.Baja,lle.Media_baja
+2024,Abu Dhabi,1144,tsunoda,TSU,11,12,3,3,lar.Media_baja,lle.Media_baja
+2024,Abu Dhabi,1144,zhou,ZHO,15,13,3,3,lar.Media_baja,lle.Media_baja
+2024,Abu Dhabi,1144,stroll,STR,13,14,3,3,lar.Media_baja,lle.Media_baja
+2024,Abu Dhabi,1144,doohan,DOO,17,15,4,3,lar.Baja,lle.Media_baja
+2024,Abu Dhabi,1144,kevin_magnussen,MAG,14,16,3,4,lar.Media_baja,lle.Baja
+2024,Abu Dhabi,1144,lawson,LAW,12,17,3,4,lar.Media_baja,lle.Baja
+2024,Abu Dhabi,1144,bottas,BOT,9,0,2,,lar.Media_alta,
+2024,Abu Dhabi,1144,colapinto,COL,20,0,4,,lar.Baja,
+2024,Abu Dhabi,1144,perez,PER,10,0,2,,lar.Media_alta,
+2025,Melbourne,1145,norris,NOR,1,1,1,1,lar.Alta,lle.Alta
+2025,Melbourne,1145,max_verstappen,VER,3,2,1,1,lar.Alta,lle.Alta
+2025,Melbourne,1145,russell,RUS,4,3,1,1,lar.Alta,lle.Alta
+2025,Melbourne,1145,antonelli,ANT,16,4,4,1,lar.Baja,lle.Alta
+2025,Melbourne,1145,albon,ALB,6,5,2,1,lar.Media_alta,lle.Alta
+2025,Melbourne,1145,stroll,STR,13,6,3,2,lar.Media_baja,lle.Media_alta
+2025,Melbourne,1145,hulkenberg,HUL,17,7,4,2,lar.Baja,lle.Media_alta
+2025,Melbourne,1145,leclerc,LEC,7,8,2,2,lar.Media_alta,lle.Media_alta
+2025,Melbourne,1145,piastri,PIA,2,9,1,2,lar.Alta,lle.Media_alta
+2025,Melbourne,1145,hamilton,HAM,8,10,2,2,lar.Media_alta,lle.Media_alta
+2025,Melbourne,1145,gasly,GAS,9,11,2,3,lar.Media_alta,lle.Media_baja
+2025,Melbourne,1145,tsunoda,TSU,5,12,1,3,lar.Alta,lle.Media_baja
+2025,Melbourne,1145,ocon,OCO,19,13,4,3,lar.Baja,lle.Media_baja
+2025,Melbourne,1145,bearman,BEA,20,14,4,3,lar.Baja,lle.Media_baja
+2025,Melbourne,1145,lawson,LAW,18,15,4,3,lar.Baja,lle.Media_baja
+2025,Melbourne,1145,bortoleto,BOR,15,16,3,4,lar.Media_baja,lle.Baja
+2025,Melbourne,1145,alonso,ALO,12,17,3,4,lar.Media_baja,lle.Baja
+2025,Melbourne,1145,sainz,SAI,10,18,2,4,lar.Media_alta,lle.Baja
+2025,Melbourne,1145,doohan,DOO,14,19,3,4,lar.Media_baja,lle.Baja
+2025,Shanghai,1146,piastri,PIA,1,1,1,1,lar.Alta,lle.Alta
+2025,Shanghai,1146,norris,NOR,3,2,1,1,lar.Alta,lle.Alta
+2025,Shanghai,1146,russell,RUS,2,3,1,1,lar.Alta,lle.Alta
+2025,Shanghai,1146,max_verstappen,VER,4,4,1,1,lar.Alta,lle.Alta
+2025,Shanghai,1146,ocon,OCO,11,5,3,1,lar.Media_baja,lle.Alta
+2025,Shanghai,1146,antonelli,ANT,8,6,2,2,lar.Media_alta,lle.Media_alta
+2025,Shanghai,1146,albon,ALB,10,7,2,2,lar.Media_alta,lle.Media_alta
+2025,Shanghai,1146,bearman,BEA,17,8,4,2,lar.Baja,lle.Media_alta
+2025,Shanghai,1146,stroll,STR,14,9,3,2,lar.Media_baja,lle.Media_alta
+2025,Shanghai,1146,sainz,SAI,15,10,3,2,lar.Media_baja,lle.Media_alta
+2025,Shanghai,1146,lawson,LAW,20,12,4,3,lar.Baja,lle.Media_baja
+2025,Shanghai,1146,doohan,DOO,18,13,4,3,lar.Baja,lle.Media_baja
+2025,Shanghai,1146,bortoleto,BOR,19,14,4,3,lar.Baja,lle.Media_baja
+2025,Shanghai,1146,hulkenberg,HUL,12,15,3,3,lar.Media_baja,lle.Media_baja
+2025,Shanghai,1146,tsunoda,TSU,9,16,2,4,lar.Media_alta,lle.Baja
+2025,Shanghai,1146,alonso,ALO,13,17,3,4,lar.Media_baja,lle.Baja
+2025,Shanghai,1146,leclerc,LEC,6,18,2,4,lar.Media_alta,lle.Baja
+2025,Shanghai,1146,hamilton,HAM,5,19,1,4,lar.Alta,lle.Baja
+2025,Shanghai,1146,gasly,GAS,16,20,4,4,lar.Baja,lle.Baja
+2025,Suzuka,1147,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2025,Suzuka,1147,norris,NOR,2,2,1,1,lar.Alta,lle.Alta
+2025,Suzuka,1147,piastri,PIA,3,3,1,1,lar.Alta,lle.Alta
+2025,Suzuka,1147,leclerc,LEC,4,4,1,1,lar.Alta,lle.Alta
+2025,Suzuka,1147,russell,RUS,5,5,1,1,lar.Alta,lle.Alta
+2025,Suzuka,1147,antonelli,ANT,6,6,2,2,lar.Media_alta,lle.Media_alta
+2025,Suzuka,1147,hamilton,HAM,8,7,2,2,lar.Media_alta,lle.Media_alta
+2025,Suzuka,1147,albon,ALB,9,9,2,2,lar.Media_alta,lle.Media_alta
+2025,Suzuka,1147,bearman,BEA,10,10,2,2,lar.Media_alta,lle.Media_alta
+2025,Suzuka,1147,alonso,ALO,12,11,3,3,lar.Media_baja,lle.Media_baja
+2025,Suzuka,1147,tsunoda,TSU,14,12,3,3,lar.Media_baja,lle.Media_baja
+2025,Suzuka,1147,gasly,GAS,11,13,3,3,lar.Media_baja,lle.Media_baja
+2025,Suzuka,1147,sainz,SAI,15,14,3,3,lar.Media_baja,lle.Media_baja
+2025,Suzuka,1147,doohan,DOO,19,15,4,3,lar.Baja,lle.Media_baja
+2025,Suzuka,1147,hulkenberg,HUL,16,16,4,4,lar.Baja,lle.Baja
+2025,Suzuka,1147,lawson,LAW,13,17,3,4,lar.Media_baja,lle.Baja
+2025,Suzuka,1147,ocon,OCO,18,18,4,4,lar.Baja,lle.Baja
+2025,Suzuka,1147,bortoleto,BOR,17,19,4,4,lar.Baja,lle.Baja
+2025,Suzuka,1147,stroll,STR,20,20,4,4,lar.Baja,lle.Baja
+2025,Sakhir,1148,piastri,PIA,1,1,1,1,lar.Alta,lle.Alta
+2025,Sakhir,1148,russell,RUS,3,2,1,1,lar.Alta,lle.Alta
+2025,Sakhir,1148,norris,NOR,6,3,2,1,lar.Media_alta,lle.Alta
+2025,Sakhir,1148,leclerc,LEC,2,4,1,1,lar.Alta,lle.Alta
+2025,Sakhir,1148,hamilton,HAM,9,5,2,1,lar.Media_alta,lle.Alta
+2025,Sakhir,1148,max_verstappen,VER,7,6,2,2,lar.Media_alta,lle.Media_alta
+2025,Sakhir,1148,gasly,GAS,4,7,1,2,lar.Alta,lle.Media_alta
+2025,Sakhir,1148,ocon,OCO,14,8,3,2,lar.Media_baja,lle.Media_alta
+2025,Sakhir,1148,tsunoda,TSU,10,9,2,2,lar.Media_alta,lle.Media_alta
+2025,Sakhir,1148,bearman,BEA,20,10,4,2,lar.Baja,lle.Media_alta
+2025,Sakhir,1148,antonelli,ANT,5,11,1,3,lar.Alta,lle.Media_baja
+2025,Sakhir,1148,albon,ALB,15,12,3,3,lar.Media_baja,lle.Media_baja
+2025,Sakhir,1148,doohan,DOO,11,14,3,3,lar.Media_baja,lle.Media_baja
+2025,Sakhir,1148,alonso,ALO,13,15,3,3,lar.Media_baja,lle.Media_baja
+2025,Sakhir,1148,lawson,LAW,17,16,4,4,lar.Baja,lle.Baja
+2025,Sakhir,1148,stroll,STR,19,17,4,4,lar.Baja,lle.Baja
+2025,Sakhir,1148,bortoleto,BOR,18,18,4,4,lar.Baja,lle.Baja
+2025,Sakhir,1148,sainz,SAI,8,19,2,4,lar.Media_alta,lle.Baja
+2025,Sakhir,1148,hulkenberg,HUL,16,20,4,4,lar.Baja,lle.Baja
+2025,Jeddah,1149,piastri,PIA,2,1,1,1,lar.Alta,lle.Alta
+2025,Jeddah,1149,max_verstappen,VER,1,2,1,1,lar.Alta,lle.Alta
+2025,Jeddah,1149,leclerc,LEC,4,3,1,1,lar.Alta,lle.Alta
+2025,Jeddah,1149,norris,NOR,10,4,2,1,lar.Media_alta,lle.Alta
+2025,Jeddah,1149,russell,RUS,3,5,1,1,lar.Alta,lle.Alta
+2025,Jeddah,1149,antonelli,ANT,5,6,1,2,lar.Alta,lle.Media_alta
+2025,Jeddah,1149,hamilton,HAM,7,7,2,2,lar.Media_alta,lle.Media_alta
+2025,Jeddah,1149,sainz,SAI,6,8,2,2,lar.Media_alta,lle.Media_alta
+2025,Jeddah,1149,albon,ALB,11,9,3,2,lar.Media_baja,lle.Media_alta
+2025,Jeddah,1149,alonso,ALO,13,11,3,3,lar.Media_baja,lle.Media_baja
+2025,Jeddah,1149,lawson,LAW,12,12,3,3,lar.Media_baja,lle.Media_baja
+2025,Jeddah,1149,bearman,BEA,15,13,3,3,lar.Media_baja,lle.Media_baja
+2025,Jeddah,1149,ocon,OCO,19,14,4,3,lar.Baja,lle.Media_baja
+2025,Jeddah,1149,hulkenberg,HUL,18,15,4,3,lar.Baja,lle.Media_baja
+2025,Jeddah,1149,stroll,STR,16,16,4,4,lar.Baja,lle.Baja
+2025,Jeddah,1149,doohan,DOO,17,17,4,4,lar.Baja,lle.Baja
+2025,Jeddah,1149,bortoleto,BOR,20,18,4,4,lar.Baja,lle.Baja
+2025,Jeddah,1149,tsunoda,TSU,8,19,2,4,lar.Media_alta,lle.Baja
+2025,Jeddah,1149,gasly,GAS,9,20,2,4,lar.Media_alta,lle.Baja
+2025,Miami,1150,piastri,PIA,4,1,1,1,lar.Alta,lle.Alta
+2025,Miami,1150,norris,NOR,2,2,1,1,lar.Alta,lle.Alta
+2025,Miami,1150,russell,RUS,5,3,1,1,lar.Alta,lle.Alta
+2025,Miami,1150,max_verstappen,VER,1,4,1,1,lar.Alta,lle.Alta
+2025,Miami,1150,albon,ALB,7,5,2,1,lar.Media_alta,lle.Alta
+2025,Miami,1150,antonelli,ANT,3,6,1,2,lar.Alta,lle.Media_alta
+2025,Miami,1150,leclerc,LEC,8,7,2,2,lar.Media_alta,lle.Media_alta
+2025,Miami,1150,hamilton,HAM,12,8,3,2,lar.Media_baja,lle.Media_alta
+2025,Miami,1150,sainz,SAI,6,9,2,2,lar.Media_alta,lle.Media_alta
+2025,Miami,1150,tsunoda,TSU,10,10,2,2,lar.Media_alta,lle.Media_alta
+2025,Miami,1150,ocon,OCO,9,12,2,3,lar.Media_alta,lle.Media_baja
+2025,Miami,1150,gasly,GAS,20,13,4,3,lar.Baja,lle.Media_baja
+2025,Miami,1150,hulkenberg,HUL,16,14,4,3,lar.Baja,lle.Media_baja
+2025,Miami,1150,alonso,ALO,17,15,4,3,lar.Baja,lle.Media_baja
+2025,Miami,1150,stroll,STR,18,16,4,4,lar.Baja,lle.Baja
+2025,Miami,1150,lawson,LAW,15,17,3,4,lar.Media_baja,lle.Baja
+2025,Miami,1150,bortoleto,BOR,13,18,3,4,lar.Media_baja,lle.Baja
+2025,Miami,1150,bearman,BEA,19,19,4,4,lar.Baja,lle.Baja
+2025,Miami,1150,doohan,DOO,14,20,3,4,lar.Media_baja,lle.Baja
+2025,Imola,1151,max_verstappen,VER,2,1,1,1,lar.Alta,lle.Alta
+2025,Imola,1151,norris,NOR,4,2,1,1,lar.Alta,lle.Alta
+2025,Imola,1151,piastri,PIA,1,3,1,1,lar.Alta,lle.Alta
+2025,Imola,1151,hamilton,HAM,12,4,3,1,lar.Media_baja,lle.Alta
+2025,Imola,1151,albon,ALB,7,5,2,1,lar.Media_alta,lle.Alta
+2025,Imola,1151,leclerc,LEC,11,6,3,2,lar.Media_baja,lle.Media_alta
+2025,Imola,1151,russell,RUS,3,7,1,2,lar.Alta,lle.Media_alta
+2025,Imola,1151,sainz,SAI,6,8,2,2,lar.Media_alta,lle.Media_alta
+2025,Imola,1151,tsunoda,TSU,20,10,4,2,lar.Baja,lle.Media_alta
+2025,Imola,1151,alonso,ALO,5,11,1,3,lar.Alta,lle.Media_baja
+2025,Imola,1151,hulkenberg,HUL,17,12,4,3,lar.Baja,lle.Media_baja
+2025,Imola,1151,gasly,GAS,10,13,2,3,lar.Media_alta,lle.Media_baja
+2025,Imola,1151,lawson,LAW,15,14,3,3,lar.Media_baja,lle.Media_baja
+2025,Imola,1151,stroll,STR,8,15,2,3,lar.Media_alta,lle.Media_baja
+2025,Imola,1151,colapinto,COL,16,16,4,4,lar.Baja,lle.Baja
+2025,Imola,1151,bearman,BEA,19,17,4,4,lar.Baja,lle.Baja
+2025,Imola,1151,bortoleto,BOR,14,18,3,4,lar.Media_baja,lle.Baja
+2025,Imola,1151,antonelli,ANT,13,19,3,4,lar.Media_baja,lle.Baja
+2025,Imola,1151,ocon,OCO,18,20,4,4,lar.Baja,lle.Baja
+2025,Monte-Carlo,1152,norris,NOR,1,1,1,1,lar.Alta,lle.Alta
+2025,Monte-Carlo,1152,leclerc,LEC,2,2,1,1,lar.Alta,lle.Alta
+2025,Monte-Carlo,1152,piastri,PIA,3,3,1,1,lar.Alta,lle.Alta
+2025,Monte-Carlo,1152,max_verstappen,VER,4,4,1,1,lar.Alta,lle.Alta
+2025,Monte-Carlo,1152,hamilton,HAM,7,5,2,1,lar.Media_alta,lle.Alta
+2025,Monte-Carlo,1152,ocon,OCO,8,7,2,2,lar.Media_alta,lle.Media_alta
+2025,Monte-Carlo,1152,lawson,LAW,9,8,2,2,lar.Media_alta,lle.Media_alta
+2025,Monte-Carlo,1152,albon,ALB,10,9,2,2,lar.Media_alta,lle.Media_alta
+2025,Monte-Carlo,1152,sainz,SAI,11,10,3,2,lar.Media_baja,lle.Media_alta
+2025,Monte-Carlo,1152,russell,RUS,14,11,3,3,lar.Media_baja,lle.Media_baja
+2025,Monte-Carlo,1152,bearman,BEA,20,12,4,3,lar.Baja,lle.Media_baja
+2025,Monte-Carlo,1152,colapinto,COL,18,13,4,3,lar.Baja,lle.Media_baja
+2025,Monte-Carlo,1152,bortoleto,BOR,16,14,4,3,lar.Baja,lle.Media_baja
+2025,Monte-Carlo,1152,stroll,STR,19,15,4,3,lar.Baja,lle.Media_baja
+2025,Monte-Carlo,1152,hulkenberg,HUL,13,16,3,4,lar.Media_baja,lle.Baja
+2025,Monte-Carlo,1152,tsunoda,TSU,12,17,3,4,lar.Media_baja,lle.Baja
+2025,Monte-Carlo,1152,antonelli,ANT,15,18,3,4,lar.Media_baja,lle.Baja
+2025,Monte-Carlo,1152,alonso,ALO,6,19,2,4,lar.Media_alta,lle.Baja
+2025,Monte-Carlo,1152,gasly,GAS,17,20,4,4,lar.Baja,lle.Baja
+2025,Montmeló,1153,piastri,PIA,1,1,1,1,lar.Alta,lle.Alta
+2025,Montmeló,1153,norris,NOR,2,2,1,1,lar.Alta,lle.Alta
+2025,Montmeló,1153,leclerc,LEC,7,3,2,1,lar.Media_alta,lle.Alta
+2025,Montmeló,1153,russell,RUS,4,4,1,1,lar.Alta,lle.Alta
+2025,Montmeló,1153,hulkenberg,HUL,15,5,3,1,lar.Media_baja,lle.Alta
+2025,Montmeló,1153,hamilton,HAM,5,6,1,2,lar.Alta,lle.Media_alta
+2025,Montmeló,1153,gasly,GAS,8,8,2,2,lar.Media_alta,lle.Media_alta
+2025,Montmeló,1153,alonso,ALO,10,9,2,2,lar.Media_alta,lle.Media_alta
+2025,Montmeló,1153,max_verstappen,VER,3,10,1,2,lar.Alta,lle.Media_alta
+2025,Montmeló,1153,lawson,LAW,13,11,3,3,lar.Media_baja,lle.Media_baja
+2025,Montmeló,1153,bortoleto,BOR,12,12,3,3,lar.Media_baja,lle.Media_baja
+2025,Montmeló,1153,tsunoda,TSU,19,13,4,3,lar.Baja,lle.Media_baja
+2025,Montmeló,1153,sainz,SAI,17,14,4,3,lar.Baja,lle.Media_baja
+2025,Montmeló,1153,colapinto,COL,18,15,4,3,lar.Baja,lle.Media_baja
+2025,Montmeló,1153,ocon,OCO,16,16,4,4,lar.Baja,lle.Baja
+2025,Montmeló,1153,bearman,BEA,14,17,3,4,lar.Media_baja,lle.Baja
+2025,Montmeló,1153,antonelli,ANT,6,18,2,4,lar.Media_alta,lle.Baja
+2025,Montmeló,1153,albon,ALB,11,19,3,4,lar.Media_baja,lle.Baja
+2025,Montreal,1154,russell,RUS,1,1,1,1,lar.Alta,lle.Alta
+2025,Montreal,1154,max_verstappen,VER,2,2,1,1,lar.Alta,lle.Alta
+2025,Montreal,1154,antonelli,ANT,4,3,1,1,lar.Alta,lle.Alta
+2025,Montreal,1154,piastri,PIA,3,4,1,1,lar.Alta,lle.Alta
+2025,Montreal,1154,leclerc,LEC,8,5,2,1,lar.Media_alta,lle.Alta
+2025,Montreal,1154,hamilton,HAM,5,6,1,2,lar.Alta,lle.Media_alta
+2025,Montreal,1154,alonso,ALO,6,7,2,2,lar.Media_alta,lle.Media_alta
+2025,Montreal,1154,hulkenberg,HUL,11,8,3,2,lar.Media_baja,lle.Media_alta
+2025,Montreal,1154,ocon,OCO,14,9,3,2,lar.Media_baja,lle.Media_alta
+2025,Montreal,1154,sainz,SAI,16,10,4,2,lar.Baja,lle.Media_alta
+2025,Montreal,1154,bearman,BEA,13,11,3,3,lar.Media_baja,lle.Media_baja
+2025,Montreal,1154,tsunoda,TSU,18,12,4,3,lar.Baja,lle.Media_baja
+2025,Montreal,1154,colapinto,COL,10,13,2,3,lar.Media_alta,lle.Media_baja
+2025,Montreal,1154,bortoleto,BOR,15,14,3,3,lar.Media_baja,lle.Media_baja
+2025,Montreal,1154,gasly,GAS,20,15,4,3,lar.Baja,lle.Media_baja
+2025,Montreal,1154,stroll,STR,17,17,4,4,lar.Baja,lle.Baja
+2025,Montreal,1154,norris,NOR,7,18,2,4,lar.Media_alta,lle.Baja
+2025,Montreal,1154,lawson,LAW,19,19,4,4,lar.Baja,lle.Baja
+2025,Montreal,1154,albon,ALB,9,20,2,4,lar.Media_alta,lle.Baja
+2025,Spielberg,1155,norris,NOR,1,1,1,1,lar.Alta,lle.Alta
+2025,Spielberg,1155,piastri,PIA,3,2,1,1,lar.Alta,lle.Alta
+2025,Spielberg,1155,leclerc,LEC,2,3,1,1,lar.Alta,lle.Alta
+2025,Spielberg,1155,hamilton,HAM,4,4,1,1,lar.Alta,lle.Alta
+2025,Spielberg,1155,russell,RUS,5,5,1,1,lar.Alta,lle.Alta
+2025,Spielberg,1155,lawson,LAW,6,6,2,2,lar.Media_alta,lle.Media_alta
+2025,Spielberg,1155,alonso,ALO,11,7,3,2,lar.Media_baja,lle.Media_alta
+2025,Spielberg,1155,bortoleto,BOR,8,8,2,2,lar.Media_alta,lle.Media_alta
+2025,Spielberg,1155,hulkenberg,HUL,20,9,4,2,lar.Baja,lle.Media_alta
+2025,Spielberg,1155,ocon,OCO,17,10,4,2,lar.Baja,lle.Media_alta
+2025,Spielberg,1155,bearman,BEA,15,11,3,3,lar.Media_baja,lle.Media_baja
+2025,Spielberg,1155,gasly,GAS,10,13,2,3,lar.Media_alta,lle.Media_baja
+2025,Spielberg,1155,stroll,STR,16,14,4,3,lar.Baja,lle.Media_baja
+2025,Spielberg,1155,colapinto,COL,14,15,3,3,lar.Media_baja,lle.Media_baja
+2025,Spielberg,1155,tsunoda,TSU,18,16,4,4,lar.Baja,lle.Baja
+2025,Spielberg,1155,albon,ALB,12,17,3,4,lar.Media_baja,lle.Baja
+2025,Spielberg,1155,max_verstappen,VER,7,18,2,4,lar.Media_alta,lle.Baja
+2025,Spielberg,1155,antonelli,ANT,9,19,2,4,lar.Media_alta,lle.Baja
+2025,Spielberg,1155,sainz,SAI,19,20,4,4,lar.Baja,lle.Baja
+2025,Silverstone,1156,norris,NOR,3,1,1,1,lar.Alta,lle.Alta
+2025,Silverstone,1156,piastri,PIA,2,2,1,1,lar.Alta,lle.Alta
+2025,Silverstone,1156,hulkenberg,HUL,19,3,4,1,lar.Baja,lle.Alta
+2025,Silverstone,1156,hamilton,HAM,5,4,1,1,lar.Alta,lle.Alta
+2025,Silverstone,1156,max_verstappen,VER,1,5,1,1,lar.Alta,lle.Alta
+2025,Silverstone,1156,gasly,GAS,8,6,2,2,lar.Media_alta,lle.Media_alta
+2025,Silverstone,1156,stroll,STR,17,7,4,2,lar.Baja,lle.Media_alta
+2025,Silverstone,1156,albon,ALB,13,8,3,2,lar.Media_baja,lle.Media_alta
+2025,Silverstone,1156,alonso,ALO,7,9,2,2,lar.Media_alta,lle.Media_alta
+2025,Silverstone,1156,russell,RUS,4,10,1,2,lar.Alta,lle.Media_alta
+2025,Silverstone,1156,bearman,BEA,18,11,4,3,lar.Baja,lle.Media_baja
+2025,Silverstone,1156,sainz,SAI,9,12,2,3,lar.Media_alta,lle.Media_baja
+2025,Silverstone,1156,ocon,OCO,14,13,3,3,lar.Media_baja,lle.Media_baja
+2025,Silverstone,1156,leclerc,LEC,6,14,2,3,lar.Media_alta,lle.Media_baja
+2025,Silverstone,1156,tsunoda,TSU,11,15,3,3,lar.Media_baja,lle.Media_baja
+2025,Silverstone,1156,antonelli,ANT,10,16,2,4,lar.Media_alta,lle.Baja
+2025,Silverstone,1156,bortoleto,BOR,16,18,4,4,lar.Baja,lle.Baja
+2025,Silverstone,1156,lawson,LAW,15,19,3,4,lar.Media_baja,lle.Baja
+2025,Silverstone,1156,colapinto,COL,20,20,4,4,lar.Baja,lle.Baja
+2025,Spa,1157,piastri,PIA,2,1,1,1,lar.Alta,lle.Alta
+2025,Spa,1157,norris,NOR,1,2,1,1,lar.Alta,lle.Alta
+2025,Spa,1157,leclerc,LEC,3,3,1,1,lar.Alta,lle.Alta
+2025,Spa,1157,max_verstappen,VER,4,4,1,1,lar.Alta,lle.Alta
+2025,Spa,1157,russell,RUS,6,5,2,1,lar.Media_alta,lle.Alta
+2025,Spa,1157,albon,ALB,5,6,1,2,lar.Alta,lle.Media_alta
+2025,Spa,1157,hamilton,HAM,18,7,4,2,lar.Baja,lle.Media_alta
+2025,Spa,1157,lawson,LAW,9,8,2,2,lar.Media_alta,lle.Media_alta
+2025,Spa,1157,bortoleto,BOR,10,9,2,2,lar.Media_alta,lle.Media_alta
+2025,Spa,1157,gasly,GAS,13,10,3,2,lar.Media_baja,lle.Media_alta
+2025,Spa,1157,bearman,BEA,12,11,3,3,lar.Media_baja,lle.Media_baja
+2025,Spa,1157,hulkenberg,HUL,14,12,3,3,lar.Media_baja,lle.Media_baja
+2025,Spa,1157,tsunoda,TSU,7,13,2,3,lar.Media_alta,lle.Media_baja
+2025,Spa,1157,stroll,STR,16,14,4,3,lar.Baja,lle.Media_baja
+2025,Spa,1157,ocon,OCO,11,15,3,3,lar.Media_baja,lle.Media_baja
+2025,Spa,1157,antonelli,ANT,19,16,4,4,lar.Baja,lle.Baja
+2025,Spa,1157,alonso,ALO,20,17,4,4,lar.Baja,lle.Baja
+2025,Spa,1157,sainz,SAI,17,18,4,4,lar.Baja,lle.Baja
+2025,Spa,1157,colapinto,COL,15,19,3,4,lar.Media_baja,lle.Baja
+2025,Budapest,1158,norris,NOR,3,1,1,1,lar.Alta,lle.Alta
+2025,Budapest,1158,piastri,PIA,2,2,1,1,lar.Alta,lle.Alta
+2025,Budapest,1158,russell,RUS,4,3,1,1,lar.Alta,lle.Alta
+2025,Budapest,1158,leclerc,LEC,1,4,1,1,lar.Alta,lle.Alta
+2025,Budapest,1158,alonso,ALO,5,5,1,1,lar.Alta,lle.Alta
+2025,Budapest,1158,bortoleto,BOR,7,6,2,2,lar.Media_alta,lle.Media_alta
+2025,Budapest,1158,stroll,STR,6,7,2,2,lar.Media_alta,lle.Media_alta
+2025,Budapest,1158,lawson,LAW,9,8,2,2,lar.Media_alta,lle.Media_alta
+2025,Budapest,1158,max_verstappen,VER,8,9,2,2,lar.Media_alta,lle.Media_alta
+2025,Budapest,1158,antonelli,ANT,15,10,3,2,lar.Media_baja,lle.Media_alta
+2025,Budapest,1158,hamilton,HAM,12,12,3,3,lar.Media_baja,lle.Media_baja
+2025,Budapest,1158,hulkenberg,HUL,18,13,4,3,lar.Baja,lle.Media_baja
+2025,Budapest,1158,sainz,SAI,13,14,3,3,lar.Media_baja,lle.Media_baja
+2025,Budapest,1158,albon,ALB,19,15,4,3,lar.Baja,lle.Media_baja
+2025,Budapest,1158,ocon,OCO,17,16,4,4,lar.Baja,lle.Baja
+2025,Budapest,1158,tsunoda,TSU,20,17,4,4,lar.Baja,lle.Baja
+2025,Budapest,1158,colapinto,COL,14,18,3,4,lar.Media_baja,lle.Baja
+2025,Budapest,1158,gasly,GAS,16,19,4,4,lar.Baja,lle.Baja
+2025,Budapest,1158,bearman,BEA,11,20,3,4,lar.Media_baja,lle.Baja
+2025,Zandvoort,1159,piastri,PIA,1,1,1,1,lar.Alta,lle.Alta
+2025,Zandvoort,1159,max_verstappen,VER,3,2,1,1,lar.Alta,lle.Alta
+2025,Zandvoort,1159,russell,RUS,5,4,1,1,lar.Alta,lle.Alta
+2025,Zandvoort,1159,albon,ALB,15,5,3,1,lar.Media_baja,lle.Alta
+2025,Zandvoort,1159,bearman,BEA,20,6,4,2,lar.Baja,lle.Media_alta
+2025,Zandvoort,1159,stroll,STR,19,7,4,2,lar.Baja,lle.Media_alta
+2025,Zandvoort,1159,alonso,ALO,10,8,2,2,lar.Media_alta,lle.Media_alta
+2025,Zandvoort,1159,tsunoda,TSU,12,9,3,2,lar.Media_baja,lle.Media_alta
+2025,Zandvoort,1159,ocon,OCO,18,10,4,2,lar.Baja,lle.Media_alta
+2025,Zandvoort,1159,colapinto,COL,16,11,4,3,lar.Baja,lle.Media_baja
+2025,Zandvoort,1159,lawson,LAW,8,12,2,3,lar.Media_alta,lle.Media_baja
+2025,Zandvoort,1159,sainz,SAI,9,13,2,3,lar.Media_alta,lle.Media_baja
+2025,Zandvoort,1159,hulkenberg,HUL,17,14,4,3,lar.Baja,lle.Media_baja
+2025,Zandvoort,1159,bortoleto,BOR,13,15,3,3,lar.Media_baja,lle.Media_baja
+2025,Zandvoort,1159,antonelli,ANT,11,16,3,4,lar.Media_baja,lle.Baja
+2025,Zandvoort,1159,gasly,GAS,14,17,3,4,lar.Media_baja,lle.Baja
+2025,Zandvoort,1159,norris,NOR,2,18,1,4,lar.Alta,lle.Baja
+2025,Zandvoort,1159,leclerc,LEC,6,19,2,4,lar.Media_alta,lle.Baja
+2025,Zandvoort,1159,hamilton,HAM,7,20,2,4,lar.Media_alta,lle.Baja
+2025,Monza,1160,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2025,Monza,1160,norris,NOR,2,2,1,1,lar.Alta,lle.Alta
+2025,Monza,1160,piastri,PIA,3,3,1,1,lar.Alta,lle.Alta
+2025,Monza,1160,leclerc,LEC,4,4,1,1,lar.Alta,lle.Alta
+2025,Monza,1160,russell,RUS,5,5,1,1,lar.Alta,lle.Alta
+2025,Monza,1160,hamilton,HAM,10,6,2,2,lar.Media_alta,lle.Media_alta
+2025,Monza,1160,albon,ALB,14,7,3,2,lar.Media_baja,lle.Media_alta
+2025,Monza,1160,bortoleto,BOR,7,8,2,2,lar.Media_alta,lle.Media_alta
+2025,Monza,1160,antonelli,ANT,6,9,2,2,lar.Media_alta,lle.Media_alta
+2025,Monza,1160,sainz,SAI,13,11,3,3,lar.Media_baja,lle.Media_baja
+2025,Monza,1160,bearman,BEA,11,12,3,3,lar.Media_baja,lle.Media_baja
+2025,Monza,1160,tsunoda,TSU,9,13,2,3,lar.Media_alta,lle.Media_baja
+2025,Monza,1160,lawson,LAW,18,14,4,3,lar.Baja,lle.Media_baja
+2025,Monza,1160,ocon,OCO,15,15,3,3,lar.Media_baja,lle.Media_baja
+2025,Monza,1160,gasly,GAS,20,16,4,4,lar.Baja,lle.Baja
+2025,Monza,1160,colapinto,COL,17,17,4,4,lar.Baja,lle.Baja
+2025,Monza,1160,stroll,STR,16,18,4,4,lar.Baja,lle.Baja
+2025,Monza,1160,alonso,ALO,8,19,2,4,lar.Media_alta,lle.Baja
+2025,Monza,1160,hulkenberg,HUL,12,20,3,4,lar.Media_baja,lle.Baja
+2025,Baku,1161,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2025,Baku,1161,russell,RUS,5,2,1,1,lar.Alta,lle.Alta
+2025,Baku,1161,sainz,SAI,2,3,1,1,lar.Alta,lle.Alta
+2025,Baku,1161,antonelli,ANT,4,4,1,1,lar.Alta,lle.Alta
+2025,Baku,1161,lawson,LAW,3,5,1,1,lar.Alta,lle.Alta
+2025,Baku,1161,tsunoda,TSU,6,6,2,2,lar.Media_alta,lle.Media_alta
+2025,Baku,1161,norris,NOR,7,7,2,2,lar.Media_alta,lle.Media_alta
+2025,Baku,1161,hamilton,HAM,12,8,3,2,lar.Media_baja,lle.Media_alta
+2025,Baku,1161,leclerc,LEC,10,9,2,2,lar.Media_alta,lle.Media_alta
+2025,Baku,1161,bortoleto,BOR,13,11,3,3,lar.Media_baja,lle.Media_baja
+2025,Baku,1161,bearman,BEA,15,12,3,3,lar.Media_baja,lle.Media_baja
+2025,Baku,1161,albon,ALB,19,13,4,3,lar.Baja,lle.Media_baja
+2025,Baku,1161,ocon,OCO,20,14,4,3,lar.Baja,lle.Media_baja
+2025,Baku,1161,alonso,ALO,11,15,3,3,lar.Media_baja,lle.Media_baja
+2025,Baku,1161,hulkenberg,HUL,17,16,4,4,lar.Baja,lle.Baja
+2025,Baku,1161,stroll,STR,14,17,3,4,lar.Media_baja,lle.Baja
+2025,Baku,1161,gasly,GAS,18,18,4,4,lar.Baja,lle.Baja
+2025,Baku,1161,colapinto,COL,16,19,4,4,lar.Baja,lle.Baja
+2025,Baku,1161,piastri,PIA,9,20,2,4,lar.Media_alta,lle.Baja
+2025,Marina Bay,1162,russell,RUS,1,1,1,1,lar.Alta,lle.Alta
+2025,Marina Bay,1162,max_verstappen,VER,2,2,1,1,lar.Alta,lle.Alta
+2025,Marina Bay,1162,norris,NOR,5,3,1,1,lar.Alta,lle.Alta
+2025,Marina Bay,1162,piastri,PIA,3,4,1,1,lar.Alta,lle.Alta
+2025,Marina Bay,1162,antonelli,ANT,4,5,1,1,lar.Alta,lle.Alta
+2025,Marina Bay,1162,leclerc,LEC,7,6,2,2,lar.Media_alta,lle.Media_alta
+2025,Marina Bay,1162,alonso,ALO,10,7,2,2,lar.Media_alta,lle.Media_alta
+2025,Marina Bay,1162,hamilton,HAM,6,8,2,2,lar.Media_alta,lle.Media_alta
+2025,Marina Bay,1162,bearman,BEA,9,9,2,2,lar.Media_alta,lle.Media_alta
+2025,Marina Bay,1162,sainz,SAI,18,10,4,2,lar.Baja,lle.Media_alta
+2025,Marina Bay,1162,tsunoda,TSU,13,12,3,3,lar.Media_baja,lle.Media_baja
+2025,Marina Bay,1162,stroll,STR,15,13,3,3,lar.Media_baja,lle.Media_baja
+2025,Marina Bay,1162,albon,ALB,20,14,4,3,lar.Baja,lle.Media_baja
+2025,Marina Bay,1162,lawson,LAW,12,15,3,3,lar.Media_baja,lle.Media_baja
+2025,Marina Bay,1162,colapinto,COL,16,16,4,4,lar.Baja,lle.Baja
+2025,Marina Bay,1162,bortoleto,BOR,14,17,3,4,lar.Media_baja,lle.Baja
+2025,Marina Bay,1162,ocon,OCO,17,18,4,4,lar.Baja,lle.Baja
+2025,Marina Bay,1162,gasly,GAS,19,19,4,4,lar.Baja,lle.Baja
+2025,Marina Bay,1162,hulkenberg,HUL,11,20,3,4,lar.Media_baja,lle.Baja
+2025,Austin,1163,max_verstappen,VER,1,1,1,1,lar.Alta,lle.Alta
+2025,Austin,1163,norris,NOR,2,2,1,1,lar.Alta,lle.Alta
+2025,Austin,1163,leclerc,LEC,3,3,1,1,lar.Alta,lle.Alta
+2025,Austin,1163,hamilton,HAM,5,4,1,1,lar.Alta,lle.Alta
+2025,Austin,1163,piastri,PIA,6,5,2,1,lar.Media_alta,lle.Alta
+2025,Austin,1163,russell,RUS,4,6,1,2,lar.Alta,lle.Media_alta
+2025,Austin,1163,tsunoda,TSU,13,7,3,2,lar.Media_baja,lle.Media_alta
+2025,Austin,1163,hulkenberg,HUL,11,8,3,2,lar.Media_baja,lle.Media_alta
+2025,Austin,1163,bearman,BEA,8,9,2,2,lar.Media_alta,lle.Media_alta
+2025,Austin,1163,alonso,ALO,10,10,2,2,lar.Media_alta,lle.Media_alta
+2025,Austin,1163,lawson,LAW,12,11,3,3,lar.Media_baja,lle.Media_baja
+2025,Austin,1163,stroll,STR,19,12,4,3,lar.Baja,lle.Media_baja
+2025,Austin,1163,antonelli,ANT,7,13,2,3,lar.Media_alta,lle.Media_baja
+2025,Austin,1163,albon,ALB,18,14,4,3,lar.Baja,lle.Media_baja
+2025,Austin,1163,ocon,OCO,17,15,4,3,lar.Baja,lle.Media_baja
+2025,Austin,1163,colapinto,COL,15,17,3,4,lar.Media_baja,lle.Baja
+2025,Austin,1163,bortoleto,BOR,16,18,4,4,lar.Baja,lle.Baja
+2025,Austin,1163,gasly,GAS,14,19,3,4,lar.Media_baja,lle.Baja
+2025,Austin,1163,sainz,SAI,9,20,2,4,lar.Media_alta,lle.Baja
+2025,Mexico City,1164,norris,NOR,1,1,1,1,lar.Alta,lle.Alta
+2025,Mexico City,1164,leclerc,LEC,2,2,1,1,lar.Alta,lle.Alta
+2025,Mexico City,1164,max_verstappen,VER,5,3,1,1,lar.Alta,lle.Alta
+2025,Mexico City,1164,bearman,BEA,9,4,2,1,lar.Media_alta,lle.Alta
+2025,Mexico City,1164,piastri,PIA,7,5,2,1,lar.Media_alta,lle.Alta
+2025,Mexico City,1164,antonelli,ANT,6,6,2,2,lar.Media_alta,lle.Media_alta
+2025,Mexico City,1164,russell,RUS,4,7,1,2,lar.Alta,lle.Media_alta
+2025,Mexico City,1164,hamilton,HAM,3,8,1,2,lar.Alta,lle.Media_alta
+2025,Mexico City,1164,ocon,OCO,11,9,3,2,lar.Media_baja,lle.Media_alta
+2025,Mexico City,1164,bortoleto,BOR,16,10,4,2,lar.Baja,lle.Media_alta
+2025,Mexico City,1164,tsunoda,TSU,10,11,2,3,lar.Media_alta,lle.Media_baja
+2025,Mexico City,1164,albon,ALB,17,12,4,3,lar.Baja,lle.Media_baja
+2025,Mexico City,1164,stroll,STR,19,14,4,3,lar.Baja,lle.Media_baja
+2025,Mexico City,1164,gasly,GAS,18,15,4,3,lar.Baja,lle.Media_baja
+2025,Mexico City,1164,colapinto,COL,20,16,4,4,lar.Baja,lle.Baja
+2025,Mexico City,1164,sainz,SAI,12,17,3,4,lar.Media_baja,lle.Baja
+2025,Mexico City,1164,alonso,ALO,14,18,3,4,lar.Media_baja,lle.Baja
+2025,Mexico City,1164,hulkenberg,HUL,13,19,3,4,lar.Media_baja,lle.Baja
+2025,Mexico City,1164,lawson,LAW,15,20,3,4,lar.Media_baja,lle.Baja
